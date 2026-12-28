@@ -1,4 +1,3 @@
-import pandas as pd
 import numpy as np
 import lightgbm as lgb
 
@@ -8,55 +7,26 @@ from mapie.metrics.regression import (
     regression_mean_width_score
 )
 
-INPUT_PATH = "data/processed/m5_features.csv"
-
-FEATURES = [
-    "price",
-    "lag_1",
-    "lag_7",
-    "lag_28",
-    "rolling_7",
-    "rolling_28",
-    "wday",
-    "month",
-    "year",
-    "snap_CA",
-    "snap_TX",
-    "snap_WI"
-]
-
-TARGET = "units_sold"
+from src import config, dataio
+from src.split import train_calibration_test_masks
 
 
 def main():
 
-    df = pd.read_csv(INPUT_PATH)
+    df = dataio.load_features().sort_values("date").reset_index(drop=True)
 
-    df["date"] = pd.to_datetime(df["date"])
+    train, calibration, test = (
+        df[mask] for mask in train_calibration_test_masks(df["date"])
+    )
 
-    df = df.sort_values("date").reset_index(drop=True)
+    X_train = train[config.FEATURES]
+    y_train = train[config.TARGET]
 
-    # 70% Train / 15% Calibration / 15% Test
-    train_end = df["date"].quantile(0.70)
-    calibration_end = df["date"].quantile(0.85)
+    X_calibration = calibration[config.FEATURES]
+    y_calibration = calibration[config.TARGET]
 
-    train = df[df["date"] <= train_end]
-
-    calibration = df[
-        (df["date"] > train_end) &
-        (df["date"] <= calibration_end)
-    ]
-
-    test = df[df["date"] > calibration_end]
-
-    X_train = train[FEATURES]
-    y_train = train[TARGET]
-
-    X_calibration = calibration[FEATURES]
-    y_calibration = calibration[TARGET]
-
-    X_test = test[FEATURES]
-    y_test = test[TARGET].values
+    X_test = test[config.FEATURES]
+    y_test = test[config.TARGET].values
 
     print("Train:", len(train))
     print("Calibration:", len(calibration))
@@ -75,12 +45,7 @@ def main():
         model = lgb.LGBMRegressor(
             objective="quantile",
             alpha=alpha,
-            n_estimators=500,
-            learning_rate=0.05,
-            num_leaves=31,
-            random_state=42,
-            n_jobs=-1,
-            verbosity=-1
+            **config.LGBM_PARAMS
         )
 
         model.fit(X_train, y_train)
@@ -153,12 +118,7 @@ def main():
     model = lgb.LGBMRegressor(
         objective="quantile",
         alpha=0.5,
-        n_estimators=500,
-        learning_rate=0.05,
-        num_leaves=31,
-        random_state=42,
-        n_jobs=-1,
-        verbosity=-1
+        **config.LGBM_PARAMS
     )
 
     conformal_model = ConformalizedQuantileRegressor(

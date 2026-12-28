@@ -1,84 +1,25 @@
-import pandas as pd
-import numpy as np
 import lightgbm as lgb
-import joblib
-from sklearn.metrics import mean_absolute_error, mean_squared_error
 
-INPUT_PATH = "data/processed/m5_features.csv"
+from src import config, dataio
+from src.models.metrics import point_metrics
+from src.split import train_test_masks
+
+MODEL_NAME = "lightgbm_demand"
 
 
 def train_lightgbm():
+    df = dataio.load_features()
+    train, test = train_test_masks(df["date"])
+    X, y = df[config.FEATURES], df[config.TARGET]
 
-    print("Loading feature dataset...")
+    print(f"Training LightGBM on {train.sum()} rows, testing on {test.sum()}...")
+    model = lgb.LGBMRegressor(objective="regression", **config.LGBM_PARAMS)
+    model.fit(X[train], y[train])
+    dataio.save_model(model, MODEL_NAME)
 
-    df = pd.read_csv(INPUT_PATH)
-    df["date"] = pd.to_datetime(df["date"])
-
-    print("Dataset shape:", df.shape)
-
-    features = [
-        "price",
-        "lag_1",
-        "lag_7",
-        "lag_28",
-        "rolling_7",
-        "rolling_28",
-        "wday",
-        "month",
-        "year",
-        "snap_CA",
-        "snap_TX",
-        "snap_WI"
-    ]
-
-    target = "units_sold"
-
-    X = df[features]
-    y = df[target]
-
-    split_date = df["date"].quantile(0.8)
-
-    train_mask = df["date"] <= split_date
-    test_mask = df["date"] > split_date
-
-    X_train = X[train_mask]
-    X_test = X[test_mask]
-
-    y_train = y[train_mask]
-    y_test = y[test_mask]
-
-    print("Training rows:", len(X_train))
-    print("Testing rows:", len(X_test))
-    print("Split date:", split_date)
-
-    print("\nTraining LightGBM...")
-
-    model = lgb.LGBMRegressor(
-        objective="regression",
-        n_estimators=500,
-        learning_rate=0.05,
-        num_leaves=31,
-        random_state=42,
-        n_jobs=-1
-    )
-
-    model.fit(
-        X_train,
-        y_train
-    )
-
-    joblib.dump(model, "models/lightgbm_demand.pkl")
-    print("Model saved to models/lightgbm_demand.pkl")
-
-    predictions = model.predict(X_test)
-
-    mae = mean_absolute_error(y_test, predictions)
-    rmse = np.sqrt(mean_squared_error(y_test, predictions))
-
-    print("\nLightGBM Results")
-    print("----------------")
-    print("MAE :", mae)
-    print("RMSE:", rmse)
+    metrics = point_metrics(y[test], model.predict(X[test]))
+    print(f"LightGBM           MAE {metrics['mae']:.3f}  RMSE {metrics['rmse']:.3f}")
+    return metrics
 
 
 if __name__ == "__main__":

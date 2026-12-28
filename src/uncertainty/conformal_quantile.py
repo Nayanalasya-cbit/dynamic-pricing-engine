@@ -1,60 +1,26 @@
-import pandas as pd
-import numpy as np
 import lightgbm as lgb
 
 from mapie.regression import ConformalizedQuantileRegressor
 from mapie.metrics.regression import regression_coverage_score
 from mapie.metrics.regression import regression_mean_width_score
 
-INPUT_PATH = "data/processed/m5_features.csv"
-OUTPUT_PATH = "data/processed/conformal_predictions.csv"
+from src import config, dataio
+from src.split import train_calibration_test_masks
 
-
-FEATURES = [
-    "price",
-    "lag_1",
-    "lag_7",
-    "lag_28",
-    "rolling_7",
-    "rolling_28",
-    "wday",
-    "month",
-    "year",
-    "snap_CA",
-    "snap_TX",
-    "snap_WI"
-]
-
-TARGET = "units_sold"
+OUTPUT_PATH = config.CONFORMAL_PREDICTIONS_PATH
 
 
 def train_conformal_model():
 
     print("Loading feature dataset...")
 
-    df = pd.read_csv(INPUT_PATH)
-
-    df["date"] = pd.to_datetime(df["date"])
-
-    df = df.sort_values("date").reset_index(drop=True)
+    df = dataio.load_features().sort_values("date").reset_index(drop=True)
 
     print("Dataset shape:", df.shape)
 
-    train_end = df["date"].quantile(0.70)
-    calibration_end = df["date"].quantile(0.85)
-
-    train_mask = df["date"] <= train_end
-
-    calibration_mask = (
-        (df["date"] > train_end) &
-        (df["date"] <= calibration_end)
+    train, calibration, test = (
+        df[mask] for mask in train_calibration_test_masks(df["date"])
     )
-
-    test_mask = df["date"] > calibration_end
-
-    train = df[train_mask]
-    calibration = df[calibration_mask]
-    test = df[test_mask]
 
     print("\nData split")
     print("----------------")
@@ -64,29 +30,24 @@ def train_conformal_model():
 
     print("\nDates")
     print("----------------")
-    print("Training end:", train_end)
-    print("Calibration end:", calibration_end)
+    print("Training end:", config.CONFORMAL_TRAIN_END)
+    print("Calibration end:", config.CALIBRATION_END)
 
-    X_train = train[FEATURES]
-    y_train = train[TARGET]
+    X_train = train[config.FEATURES]
+    y_train = train[config.TARGET]
 
-    X_calibration = calibration[FEATURES]
-    y_calibration = calibration[TARGET]
+    X_calibration = calibration[config.FEATURES]
+    y_calibration = calibration[config.TARGET]
 
-    X_test = test[FEATURES]
-    y_test = test[TARGET]
+    X_test = test[config.FEATURES]
+    y_test = test[config.TARGET]
 
     print("\nTraining quantile model...")
 
     model = lgb.LGBMRegressor(
         objective="quantile",
         alpha=0.5,
-        n_estimators=500,
-        learning_rate=0.05,
-        num_leaves=31,
-        random_state=42,
-        n_jobs=-1,
-        verbosity=-1
+        **config.LGBM_PARAMS
     )
 
     print("Creating conformalized quantile regressor...")
@@ -153,7 +114,7 @@ def train_conformal_model():
     results["lower_bound"] = lower
     results["upper_bound"] = upper
 
-    results.to_csv(
+    results.to_parquet(
         OUTPUT_PATH,
         index=False
     )

@@ -1,38 +1,15 @@
 import numpy as np
 import pandas as pd
-import joblib
 
-
-DATA_PATH = "data/processed/m5_features.csv"
-
-FEATURES = [
-    "price",
-    "lag_1",
-    "lag_7",
-    "lag_28",
-    "rolling_7",
-    "rolling_28",
-    "wday",
-    "month",
-    "year",
-    "snap_CA",
-    "snap_TX",
-    "snap_WI"
-]
+from src import dataio
+from src.config import FEATURES
 
 
 def price_sensitivity(product_id, candidate_prices):
 
-    df = pd.read_csv(DATA_PATH, parse_dates=["date"])
+    latest = dataio.latest_row(product_id)
 
-    product_data = df[df["id"] == product_id].copy()
-
-    if product_data.empty:
-        raise ValueError(f"Product {product_id} not found")
-
-    latest = product_data.iloc[-1]
-
-    model = joblib.load("models/quantile_p50.pkl")
+    model = dataio.load_model("quantile_p50")
 
     rows = []
 

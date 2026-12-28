@@ -1,0 +1,86 @@
+{
+  "prepare": {
+    "rows": 920744,
+    "series": 500
+  },
+  "features": {
+    "rows": 906744
+  },
+  "baseline": {
+    "linear_regression": {
+      "mae": 5.742321724053636,
+      "rmse": 9.771255753912103
+    },
+    "rolling_7": {
+      "mae": 5.910843499197433,
+      "rmse": 10.322926271671449
+    }
+  },
+  "models": {
+    "mae": 5.359351576482085,
+    "rmse": 9.17777181813838
+  },
+  "quantiles": {
+    "pinball_p10": 0.9714244088308491,
+    "pinball_p50": 2.584195771656798,
+    "pinball_p90": 1.5076162333602983,
+    "coverage": 0.8286404494382023,
+    "crossings": 1717
+  },
+  "response": {
+    "before_after": {
+      "elasticity": -1.72776826582381,
+      "ci_low": -2.1275370392135873,
+      "ci_high": -1.3279994924340328,
+      "events": 326,
+      "items": 78
+    },
+    "cross_store": {
+      "elasticity": -1.5127663629602621,
+      "ci_low": -2.055731843534561,
+      "ci_high": -0.9698008823859633,
+      "events": 90713,
+      "items": 98
+    },
+    "placebo": {
+      "elasticity": -0.06915080951287712,
+      "ci_low": -0.24167185878675945,
+      "ci_high": 0.10337023976100519,
+      "events": 454,
+      "items": 90
+    },
+    "time_holdout": {
+      "events": 30,
+      "items": 16,
+      "rmse": 0.43603086675754515,
+      "rmse_no_effect": 0.5200519820901776,
+      "improvement": 0.16156291722019256
+    },
+    "time_holdout_lightgbm": {
+      "events": 30,
+      "items": 16,
+      "rmse": 0.5183394574929931,
+      "rmse_no_effect": 0.5200519820901776,
+      "improvement": 0.0032929873477290927
+    },
+    "new_item_cv": {
+      "events": 326,
+      "items": 78,
+      "rmse": 0.2623270287657697,
+      "rmse_no_effect": 0.33122594733939514,
+      "improvement": 0.20801183943185242
+    },
+    "saved": {
+      "series": 500,
+      "median_elasticity": -1.72505854679396,
+      "min_elasticity": -2.8352531664478287,
+      "max_elasticity": -0.47973471406543255,
+      "share_negative": 1.0,
+      "series_by_evidence": {
+        "item": 314,
+        "department": 174,
+        "overall": 12
+      }
+    }
+  }
+}

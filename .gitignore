@@ -25,3 +25,7 @@ data/processed/
 # OS
 .DS_Store
 Thumbs.db
+
+# Packaging
+*.egg-info/
+build/

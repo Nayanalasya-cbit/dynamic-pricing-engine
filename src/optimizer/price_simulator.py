@@ -1,35 +1,12 @@
 import pandas as pd
-import joblib
 
-DATA_PATH = "data/processed/m5_features.csv"
-MODEL_PATH = "models/lightgbm_demand.pkl"
-
-FEATURES = [
-    "price",
-    "lag_1",
-    "lag_7",
-    "lag_28",
-    "rolling_7",
-    "rolling_28",
-    "wday",
-    "month",
-    "year",
-    "snap_CA",
-    "snap_TX",
-    "snap_WI"
-]
+from src import dataio
+from src.config import FEATURES
 
 
 def simulate_prices(product_id, prices, cost_ratio=0.70):
 
-    df = pd.read_csv(DATA_PATH, parse_dates=["date"])
-
-    product_data = df[df["id"] == product_id].copy()
-
-    if product_data.empty:
-        raise ValueError(f"Product {product_id} not found")
-
-    latest = product_data.iloc[-1]
+    latest = dataio.latest_row(product_id)
 
     rows = []
 
@@ -40,7 +17,7 @@ def simulate_prices(product_id, prices, cost_ratio=0.70):
 
     simulation_data = pd.DataFrame(rows).reset_index(drop=True)
 
-    model = joblib.load(MODEL_PATH)
+    model = dataio.load_model("lightgbm_demand")
 
     X_simulation = simulation_data[FEATURES]
 

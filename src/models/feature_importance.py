@@ -1,41 +1,26 @@
-
-import joblib
 import pandas as pd
 
-MODEL_PATH = "models/lightgbm_demand.pkl"
+from src import config, dataio
 
-FEATURES = [
-    "price",
-    "lag_1",
-    "lag_7",
-    "lag_28",
-    "rolling_7",
-    "rolling_28",
-    "wday",
-    "month",
-    "year",
-    "snap_CA",
-    "snap_TX",
-    "snap_WI",
-]
 
-model = joblib.load(MODEL_PATH)
+def main():
+    model = dataio.load_model("lightgbm_demand")
+    importance = pd.DataFrame({
+        "feature": config.FEATURES,
+        "importance": model.feature_importances_,
+    })
+    importance["importance_pct"] = (
+        importance["importance"] / importance["importance"].sum() * 100
+    )
 
-importance = pd.DataFrame({
-    "feature": FEATURES,
-    "importance": model.feature_importances_,
-})
+    print("\nLightGBM Feature Importance (number of splits)")
+    print("=" * 55)
+    print(
+        importance.sort_values("importance", ascending=False)
+        .round(2)
+        .to_string(index=False)
+    )
 
-importance["importance_pct"] = (
-    importance["importance"]
-    / importance["importance"].sum()
-    * 100
-)
 
-importance = importance.sort_values(
-    "importance", ascending=False
-)
-
-print("\nLightGBM Feature Importance")
-print("=" * 55)
-print(importance.round(2).to_string(index=False))
+if __name__ == "__main__":
+    main()

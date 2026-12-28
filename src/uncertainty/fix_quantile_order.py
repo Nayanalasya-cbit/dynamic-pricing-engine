@@ -1,12 +1,12 @@
 import pandas as pd
 import numpy as np
 
-INPUT_PATH = "data/processed/quantile_predictions.csv"
+from src import config
 
 
 def main():
 
-    df = pd.read_csv(INPUT_PATH)
+    df = pd.read_parquet(config.QUANTILE_PREDICTIONS_PATH)
 
     p10 = df["p10"].values
     p50 = df["p50"].values

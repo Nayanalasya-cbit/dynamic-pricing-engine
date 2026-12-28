@@ -1,23 +1,7 @@
 import pandas as pd
-import numpy as np
-import joblib
 
-DATA_PATH = "data/processed/m5_features.csv"
-
-FEATURES = [
-    "price",
-    "lag_1",
-    "lag_7",
-    "lag_28",
-    "rolling_7",
-    "rolling_28",
-    "wday",
-    "month",
-    "year",
-    "snap_CA",
-    "snap_TX",
-    "snap_WI"
-]
+from src import dataio
+from src.config import FEATURES
 
 
 def simulate_risk(
@@ -26,21 +10,14 @@ def simulate_risk(
     cost_ratio=0.70,
     risk_aversion=0.5
 ):
-    df = pd.read_csv(DATA_PATH, parse_dates=["date"])
-
-    product_data = df[df["id"] == product_id].copy()
-
-    if product_data.empty:
-        raise ValueError(f"Product {product_id} not found")
-
-    latest = product_data.iloc[-1]
+    latest = dataio.latest_row(product_id)
 
     current_price = latest["price"]
     unit_cost = current_price * cost_ratio
 
-    p10_model = joblib.load("models/quantile_p10.pkl")
-    p50_model = joblib.load("models/quantile_p50.pkl")
-    p90_model = joblib.load("models/quantile_p90.pkl")
+    p10_model = dataio.load_model("quantile_p10")
+    p50_model = dataio.load_model("quantile_p50")
+    p90_model = dataio.load_model("quantile_p90")
 
     rows = []
 
