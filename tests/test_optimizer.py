@@ -18,13 +18,14 @@ ANY_ENDING = tuple(range(10))
 # Limits wide enough that only the profit curve matters.
 FREE = PricingRules(
     max_price_change=0.9, max_volume_loss=0.99, min_margin=0.01,
-    history_tolerance=10, price_endings=ANY_ENDING, risk_weight=0,
+    history_tolerance=10, max_drift=10, price_endings=ANY_ENDING, risk_weight=0,
 )
 
 
 def product(**overrides):
     row = {
-        "id": "A", "dept_id": "D", "current_price": 2.00, "baseline_units": 100.0,
+        "id": "A", "dept_id": "D", "current_price": 2.00, "reference_price": 2.00,
+        "baseline_units": 100.0,
         "history_min": 1.50, "history_max": 2.50, "days_at_price": 200,
         "zero_days": 0, "elasticity": -1.8, "std_error": 0.2,
         "price_changes": 5, "unit_cost": 1.40,
@@ -50,6 +51,7 @@ def test_recommendations_respect_every_rule(seed):
     price = rng.uniform(0.3, 9, n).round(2)
     table = pd.DataFrame({
         "dept_id": "D", "current_price": price,
+        "reference_price": price * rng.uniform(0.85, 1.15, n),
         "baseline_units": rng.uniform(5, 500, n),
         "history_min": price * rng.uniform(0.7, 1, n),
         "history_max": price * rng.uniform(1, 1.3, n),
@@ -95,6 +97,17 @@ def test_names_the_rule_that_stopped_a_price_rise(overrides, rule):
     assert (r["action"], r["reason"]) == ("raise", f"limited by {rule}")
 
 
+def test_hold_names_the_limit_when_there_is_no_room_to_move():
+    r = solve(reference_price=1.80)
+    assert (r["action"], r["reason"]) == ("hold", "already at limit: yearly drift")
+
+
+def test_assumed_cost_does_not_follow_a_price_rise():
+    before = solve(unit_cost=np.nan)
+    after = solve(unit_cost=np.nan, current_price=2.10)
+    assert before["unit_cost"] == after["unit_cost"] == pytest.approx(1.40)
+
+
 def test_cheaper_products_get_lower_prices():
     assert solve(unit_cost=0.40, elasticity=-3.0)["action"] == "lower"
 
@@ -106,7 +119,7 @@ def test_price_below_minimum_margin_is_raised():
 
 
 def test_result_does_not_depend_on_the_rest_of_the_batch():
-    a, b = product(), product(id="B", current_price=3.0, history_max=4.0)
+    a, b = product(), product(id="B", current_price=3.0, reference_price=3.0, history_max=4.0)
     shocks = {k: np.array([0.8, 1.2]) for k in "AB"}
     alone = recommend(b, shocks).iloc[0]
     together = recommend(pd.concat([a, b]), shocks).iloc[1]
@@ -114,8 +127,8 @@ def test_result_does_not_depend_on_the_rest_of_the_batch():
 
 
 def test_volume_floor_bound_is_exact():
-    rules = PricingRules(max_price_change=0.9, history_tolerance=10)
-    _, _, high, rule = price_bounds(2.0, 1.0, -2.0, 1.0, 3.0, rules)
+    rules = PricingRules(max_price_change=0.9, history_tolerance=10, max_drift=10)
+    _, _, high, rule = price_bounds(2.0, 1.0, -2.0, 1.0, 3.0, 2.0, rules)
     assert rule == "volume floor"
     assert (high / 2.0) ** -2.0 == pytest.approx(0.90)
 

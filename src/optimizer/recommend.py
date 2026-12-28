@@ -45,11 +45,12 @@ def recommend_one(p, shocks, rules):
     """
     current = p.current_price
     assumed = not np.isfinite(p.unit_cost)
-    cost = current * rules.cost_ratio if assumed else p.unit_cost
+    cost = p.reference_price * rules.cost_ratio if assumed else p.unit_cost
     elasticity = min(p.elasticity, 0.0)
 
     low, low_rule, high, high_rule = price_bounds(
-        current, cost, elasticity, p.history_min, p.history_max, rules
+        current, cost, elasticity, p.history_min, p.history_max,
+        p.reference_price, rules
     )
     hold = reason_to_hold(p, rules)
     if hold is None and low > high + EPS:
@@ -84,6 +85,13 @@ def recommend_one(p, shocks, rules):
     limited_by = ""
     if hold is None and best == now:
         hold = "current price is best"
+        # Sign of the profit slope at the current price: would a change help if
+        # the rules left room for one?
+        slope = current + (current - cost) * elasticity
+        if slope > 0 and now == len(prices) - 1:
+            hold = f"already at limit: {high_rule}"
+        elif slope < 0 and now == 0:
+            hold = f"already at limit: {low_rule}"
     elif hold is None:
         # An out-of-range current price must move even without a profit gain.
         forced = current < low - EPS or current > high + EPS
@@ -129,6 +137,7 @@ def recommend_one(p, shocks, rules):
         "gain_probability": p_gain if not hold else np.nan,
         "history_min": p.history_min,
         "history_max": p.history_max,
+        "reference_price": p.reference_price,
     }
 
 

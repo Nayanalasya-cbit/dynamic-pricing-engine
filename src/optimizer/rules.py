@@ -10,10 +10,13 @@ EPS = 1e-9
 @dataclass(frozen=True)
 class PricingRules:
     # M5 has no costs. Without a cost file, unit cost is ASSUMED to be this
-    # share of the current price, so every profit figure depends on it.
+    # share of the reference price (the median price over the last year), so
+    # every profit figure depends on it. It must not follow the current price:
+    # each rise would then raise the assumed cost and justify another rise.
     cost_ratio: float = 0.70
 
     max_price_change: float = 0.10    # per decision, up or down
+    max_drift: float = 0.10           # total distance from the reference price
     max_volume_loss: float = 0.10     # expected units given up by a price rise
     min_margin: float = 0.10          # (price - cost) / price
     history_tolerance: float = 0.05   # how far outside past prices we may go
@@ -36,20 +39,25 @@ class PricingRules:
                      "min_margin", "tail"):
             if not 0 < getattr(self, name) < 1:
                 raise ValueError(f"{name} must be between 0 and 1.")
-        if self.history_tolerance < 0 or not 0 <= self.risk_weight <= 1:
+        if min(self.history_tolerance, self.max_drift) < 0 or not 0 <= self.risk_weight <= 1:
             raise ValueError("Invalid history_tolerance or risk_weight.")
 
 
-def price_bounds(current, cost, elasticity, history_min, history_max, rules):
+def price_bounds(
+    current, cost, elasticity, history_min, history_max, reference, rules
+):
     """Tightest lower and upper price, and the rule responsible for each."""
     lower = {
         "max weekly change": current * (1 - rules.max_price_change),
         "price history": history_min * (1 - rules.history_tolerance),
+        # A price already beyond the drift limit is not forced back.
+        "yearly drift": min(current, reference * (1 - rules.max_drift)),
         "minimum margin": cost / (1 - rules.min_margin),
     }
     upper = {
         "max weekly change": current * (1 + rules.max_price_change),
         "price history": history_max * (1 + rules.history_tolerance),
+        "yearly drift": max(current, reference * (1 + rules.max_drift)),
     }
     if elasticity < -EPS:
         # Solve (price / current) ^ elasticity = 1 - max_volume_loss.

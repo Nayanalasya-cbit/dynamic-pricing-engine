@@ -1,501 +1,501 @@
-id,dept_id,action,reason,current_price,price,price_change,elasticity,price_changes_seen,baseline_units,expected_units,unit_cost,cost_assumed,profit_now,profit_expected,profit_low,profit_high,gain_probability,history_min,history_max
-FOODS_1_004_CA_3_validation,FOODS_1,hold,possible stockout,1.5,1.5,0.0,-0.4797,2,0.0,0.0,1.05,True,0.0,0.0,0.0,0.0,,1.5,1.96
-FOODS_1_004_WI_2_validation,FOODS_1,hold,possible stockout,1.96,1.96,0.0,-0.4797,2,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96
-FOODS_1_012_CA_2_validation,FOODS_1,hold,not enough evidence,5.64,5.64,0.0,-0.8505,0,102.0,102.0,3.948,True,173.1486,173.1486,116.2744,223.3272,,5.09,6.08
-FOODS_1_018_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,58.25,58.25,0.686,True,17.1419,17.1419,8.4015,27.1997,,0.98,1.0
-FOODS_1_032_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,10.0,10.0,0.686,True,2.9086,2.9086,0.9943,4.8237,,0.98,1.0
-FOODS_1_032_TX_2_validation,FOODS_1,hold,not enough evidence,0.94,0.94,0.0,-0.8505,0,30.0,30.0,0.658,True,8.283,8.283,3.3862,14.5789,,0.92,0.98
-FOODS_1_032_WI_3_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,41.75,41.75,0.686,True,12.4996,12.4996,4.4173,18.9978,,0.98,1.0
-FOODS_1_043_CA_2_validation,FOODS_1,hold,possible stockout,1.96,1.96,0.0,-0.8505,0,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96
-FOODS_1_043_CA_3_validation,FOODS_1,hold,possible stockout,1.96,1.96,0.0,-0.8505,0,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96
-FOODS_1_046_TX_2_validation,FOODS_1,raise,limited by price history,0.94,1.0,0.0638,-0.9139,1,55.75,52.6851,0.658,True,15.8696,18.1721,7.2622,30.7232,0.9948,0.92,0.98
-FOODS_1_046_WI_2_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.9139,1,28.5,26.9936,0.686,True,8.5092,9.6654,5.1654,14.1058,0.996,0.98,1.0
-FOODS_1_085_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,62.0,62.0,0.686,True,18.4703,18.4703,11.1975,25.8409,,0.98,1.0
-FOODS_1_085_WI_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,84.75,84.75,0.686,True,25.4249,25.4249,15.0792,37.5824,,0.98,1.0
-FOODS_1_085_WI_2_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,86.75,86.75,0.686,True,25.5622,25.5622,15.279,41.71,,0.98,1.0
-FOODS_1_161_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,32.25,32.25,0.686,True,9.4488,9.4488,5.0563,15.7609,,0.98,1.0
-FOODS_1_204_WI_2_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,115.25,115.25,0.686,True,34.7222,34.7222,5.9825,54.8396,,0.98,1.0
-FOODS_1_218_CA_1_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,60.25,58.2164,0.686,True,17.6738,20.4406,10.9784,30.3831,0.999,0.98,1.0
-FOODS_1_218_CA_2_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,73.5,71.0192,0.686,True,21.7074,25.1085,11.3057,41.5111,0.9995,0.98,1.0
-FOODS_1_218_CA_3_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,65.5,63.2892,0.686,True,19.3484,22.3601,11.9667,34.5111,0.9995,0.98,1.0
-FOODS_1_218_TX_2_validation,FOODS_1,raise,limited by price history,0.94,1.0,0.0638,-0.5778,2,93.25,89.975,0.658,True,26.6369,30.9489,15.8815,51.4225,1.0,0.92,0.98
-FOODS_1_218_TX_3_validation,FOODS_1,raise,limited by price history,0.94,1.0,0.0638,-0.5778,2,95.5,92.1459,0.658,True,27.0395,31.4384,18.1188,42.6377,0.9995,0.92,0.98
-FOODS_1_218_WI_2_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,82.75,79.9569,0.686,True,24.31,28.1005,7.1071,45.1719,0.9995,0.98,1.0
-FOODS_1_218_WI_3_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,53.5,51.6942,0.686,True,15.5753,18.0053,9.2038,26.1082,0.9995,0.98,1.0
-FOODS_2_019_CA_1_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.9704,3,114.75,109.7698,2.394,True,118.0515,130.5435,97.2379,162.8613,0.9985,2.98,3.42
-FOODS_2_019_CA_3_validation,FOODS_2,raise,limited by price history,3.42,3.6,0.0526,-0.9704,3,66.25,63.033,2.394,True,68.1666,76.2121,57.3514,100.7818,0.998,2.98,3.43
-FOODS_2_021_CA_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,44.75,42.4198,0.658,True,12.6671,14.5675,6.8604,21.5308,1.0,0.64,0.98
-FOODS_2_021_TX_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,20.0,18.9586,0.658,True,5.624,6.4593,0.2836,10.6575,0.9995,0.58,0.98
-FOODS_2_021_TX_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,53.75,50.9512,0.658,True,15.1395,17.4047,10.4079,26.6926,1.0,0.58,0.98
-FOODS_2_021_WI_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,123.75,117.3062,0.658,True,35.9786,41.3703,20.4032,74.9921,1.0,0.72,0.98
-FOODS_2_021_WI_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,43.5,41.2349,0.658,True,12.1687,13.9694,5.1227,26.3116,1.0,0.64,0.98
-FOODS_2_128_CA_3_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,30.75,28.4071,0.658,True,8.5795,9.6211,2.21,13.894,0.998,0.64,0.98
-FOODS_2_128_TX_2_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,36.75,33.9499,0.658,True,10.3648,11.6025,6.8811,16.5763,0.9969,0.58,0.98
-FOODS_2_128_TX_3_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,61.25,56.5832,0.658,True,17.2592,19.3637,12.5189,27.8759,0.9979,0.58,0.98
-FOODS_2_128_WI_2_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,191.5,176.9091,0.658,True,54.1272,60.6977,0.0,122.0877,0.9976,0.72,0.98
-FOODS_2_128_WI_3_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,51.25,47.3451,0.658,True,14.5565,16.2979,5.7257,28.0699,0.9963,0.64,0.98
-FOODS_2_181_CA_3_validation,FOODS_2,raise,limited by price history,2.0,2.18,0.09,-1.0114,2,75.0,68.7397,1.4,True,44.9321,53.5998,37.4707,72.0111,0.998,1.97,2.08
-FOODS_2_181_TX_1_validation,FOODS_2,raise,limited by max weekly change,1.78,1.94,0.0899,-1.0114,2,143.0,131.0773,1.246,True,75.9596,90.2891,46.5056,133.9597,1.0,1.76,2.0
-FOODS_2_181_TX_2_validation,FOODS_2,raise,limited by max weekly change,1.78,1.94,0.0899,-1.0114,2,57.25,52.4768,1.246,True,30.4134,36.29,22.9139,47.4225,0.9985,1.76,2.0
-FOODS_2_181_TX_3_validation,FOODS_2,raise,limited by max weekly change,1.78,1.94,0.0899,-1.0114,2,55.75,51.1018,1.246,True,30.0246,35.8764,24.7363,47.9039,0.999,1.76,2.0
-FOODS_2_197_CA_1_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.9751,4,139.75,133.6565,2.394,True,143.4871,158.5679,112.3884,209.1211,0.9975,2.98,3.42
-FOODS_2_197_CA_3_validation,FOODS_2,raise,limited by price history,3.42,3.6,0.0526,-0.9751,4,73.25,69.6766,2.394,True,75.003,83.779,61.048,113.0615,0.999,2.98,3.43
-FOODS_2_244_CA_1_validation,FOODS_2,raise,limited by price history,5.94,6.2,0.0438,-1.0815,1,39.5,37.7116,4.158,True,70.7246,77.3668,46.4896,118.4386,0.9985,5.48,5.94
-FOODS_2_244_CA_3_validation,FOODS_2,raise,limited by price history,5.94,6.2,0.0438,-1.0815,1,70.5,67.3081,4.158,True,125.9067,137.5764,83.0998,224.4613,0.9975,5.28,5.94
-FOODS_2_276_CA_1_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.948,7,81.0,77.5639,2.394,True,83.0648,91.9154,60.3827,123.6259,0.9995,2.98,3.42
-FOODS_2_276_CA_3_validation,FOODS_2,raise,limited by price history,3.42,3.6,0.0526,-0.948,7,61.5,58.5809,2.394,True,63.3227,70.8109,47.3953,99.2147,0.999,2.98,3.43
-FOODS_2_276_TX_3_validation,FOODS_2,raise,limited by max weekly change,2.98,3.27,0.0973,-0.948,7,42.5,38.9182,2.086,True,37.939,46.0216,31.2336,68.2204,0.9995,2.88,3.28
-FOODS_2_276_WI_3_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.948,7,41.75,39.9789,2.394,True,42.4813,46.9793,28.3232,69.9697,1.0,2.67,3.42
-FOODS_2_326_TX_1_validation,FOODS_2,hold,not enough evidence,0.84,0.84,0.0,-1.1029,0,54.0,54.0,0.588,True,13.5356,13.5356,7.4835,20.7404,,0.84,0.92
-FOODS_2_326_TX_2_validation,FOODS_2,hold,not enough evidence,0.84,0.84,0.0,-1.1029,0,36.5,36.5,0.588,True,9.3779,9.3779,5.3726,14.7147,,0.84,0.92
-FOODS_2_326_WI_2_validation,FOODS_2,hold,not enough evidence,1.0,1.0,0.0,-1.1029,0,304.75,304.75,0.7,True,92.0493,92.0493,59.449,148.3201,,0.94,1.0
-FOODS_2_326_WI_3_validation,FOODS_2,hold,not enough evidence,1.0,1.0,0.0,-1.1029,0,100.75,100.75,0.7,True,30.2473,30.2473,18.707,39.3886,,0.94,1.0
-FOODS_2_347_CA_1_validation,FOODS_2,raise,limited by price history,2.24,2.34,0.0446,-1.3322,1,68.75,64.864,1.568,True,46.1718,50.0306,32.9053,68.5586,0.9929,1.97,2.24
-FOODS_2_347_CA_3_validation,FOODS_2,raise,limited by price history,2.24,2.34,0.0446,-1.3322,1,83.0,78.3085,1.568,True,56.0389,60.8195,45.0533,78.8201,0.9975,1.97,2.24
-FOODS_2_360_CA_1_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,63.5,59.4381,0.658,True,17.9175,20.3301,12.0036,29.5798,1.0,0.64,0.98
-FOODS_2_360_CA_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,131.75,123.3223,0.658,True,37.2663,42.2942,22.7485,61.739,1.0,0.64,0.98
-FOODS_2_360_TX_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,79.25,74.1806,0.658,True,22.1089,25.0885,11.2655,35.0195,1.0,0.58,0.98
-FOODS_2_360_TX_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,116.5,109.0478,0.658,True,33.0374,37.5122,22.1309,55.0299,1.0,0.58,0.98
-FOODS_2_360_WI_1_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,119.0,111.3879,0.658,True,33.3592,37.8899,23.0826,52.9693,0.9995,0.64,0.98
-FOODS_2_360_WI_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,465.5,435.7232,0.658,True,133.717,151.6463,70.2378,238.7657,1.0,0.64,0.98
-FOODS_2_360_WI_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,156.5,146.4891,0.658,True,43.6947,49.6032,21.3585,78.9553,1.0,0.64,0.98
-FOODS_2_371_CA_3_validation,FOODS_2,raise,limited by volume floor,2.0,2.14,0.07,-1.3025,1,44.5,40.7463,1.4,True,26.5587,29.9751,22.7113,38.9581,0.996,1.97,2.28
-FOODS_3_007_CA_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5426,1,60.25,60.25,0.175,True,4.5137,4.5137,2.0151,8.0495,,0.2,0.25
-FOODS_3_007_TX_1_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5426,1,17.0,17.0,0.175,True,1.2691,1.2691,0.4977,1.8405,,0.05,0.25
-FOODS_3_007_TX_2_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5426,1,64.0,64.0,0.175,True,4.8699,4.8699,1.7772,7.3277,,0.05,0.25
-FOODS_3_007_WI_2_validation,FOODS_3,hold,recent price change,0.25,0.25,0.0,-1.5426,1,220.0,220.0,0.175,True,16.4414,16.4414,7.9234,28.4612,,0.2,0.25
-FOODS_3_007_WI_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5426,1,103.25,103.25,0.175,True,7.6023,7.6023,2.0708,13.0097,,0.2,0.25
-FOODS_3_030_CA_1_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.6983,3,59.25,55.3832,1.036,True,26.0426,27.6569,0.0,50.5277,0.9918,1.0,1.48
-FOODS_3_030_TX_1_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.6983,3,57.75,54.0288,0.875,True,21.8829,23.223,13.502,33.2776,0.9949,0.88,1.38
-FOODS_3_030_TX_2_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.6983,3,133.5,124.8977,0.875,True,49.6297,52.6281,38.4045,67.385,0.9941,0.88,1.38
-FOODS_3_030_TX_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.6983,3,134.25,125.5994,0.875,True,50.1609,53.2022,36.9251,69.019,0.9927,0.88,1.38
-FOODS_3_042_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6269,3,96.5,91.145,1.176,True,48.5647,51.3316,40.1459,61.9859,0.9945,1.48,1.68
-FOODS_3_042_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6269,3,64.75,61.1569,1.176,True,32.4261,34.2958,25.4341,42.9455,0.9965,1.48,1.68
-FOODS_3_064_CA_1_validation,FOODS_3,hold,not enough evidence,1.18,1.18,0.0,-1.7711,0,182.75,182.75,0.826,True,64.7102,64.7102,52.0451,81.7199,,1.0,1.48
-FOODS_3_080_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,129.75,122.2687,1.176,True,65.0187,68.5987,57.1597,84.8964,0.993,1.48,1.68
-FOODS_3_080_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,99.75,93.9984,1.176,True,50.2759,53.0138,38.7478,65.3213,0.993,1.48,1.68
-FOODS_3_080_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,91.25,85.9886,1.176,True,45.8995,48.4109,41.2446,56.6659,0.997,1.48,1.68
-FOODS_3_080_CA_4_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,48.75,45.9391,1.176,True,24.7003,26.0368,17.0779,34.7817,0.9925,1.48,1.68
-FOODS_3_080_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,40.25,37.9292,1.176,True,20.5155,21.6413,16.2804,27.1584,0.994,1.48,1.68
-FOODS_3_080_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,111.75,105.3065,1.176,True,56.094,59.1595,48.4008,70.9737,0.993,1.48,1.68
-FOODS_3_080_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,60.0,56.5404,1.176,True,30.3135,31.9594,24.6585,39.1548,0.9945,1.48,1.68
-FOODS_3_080_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,80.25,75.6228,1.176,True,40.4806,42.666,31.8189,53.6891,0.9935,1.48,1.68
-FOODS_3_080_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,56.75,53.4778,1.176,True,28.6585,30.2393,22.6569,37.5931,0.995,1.48,1.68
-FOODS_3_086_CA_3_validation,FOODS_3,hold,current price is best,1.0,1.0,0.0,-2.8353,1,92.0,92.0,0.7,True,27.1522,27.1522,13.6641,45.1646,,1.0,1.28
-FOODS_3_086_WI_3_validation,FOODS_3,hold,current price is best,1.0,1.0,0.0,-2.8353,1,182.0,182.0,0.7,True,56.3432,56.3432,33.1733,76.5851,,1.0,1.48
-FOODS_3_090_CA_1_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.1021,11,355.75,321.0726,1.12,True,169.2838,178.2798,57.3066,234.4753,0.9983,1.0,1.6
-FOODS_3_090_CA_2_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.1021,11,339.75,306.6322,1.12,True,162.0449,170.5271,0.0,233.8576,0.9994,1.0,1.6
-FOODS_3_090_CA_3_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.1021,11,772.5,697.1991,1.12,True,364.1974,383.4487,7.9298,558.6149,0.9985,1.0,1.6
-FOODS_3_090_CA_4_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.1021,11,186.5,168.3206,1.12,True,90.839,95.6033,25.5757,126.1324,0.9994,1.0,1.6
-FOODS_3_090_TX_1_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.1021,11,361.5,328.4501,1.05,True,162.136,170.2166,0.0,232.9735,1.0,0.99,1.5
-FOODS_3_090_TX_2_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.1021,11,432.0,392.5047,1.05,True,194.7034,204.4744,71.0194,283.7165,1.0,1.0,1.5
-FOODS_3_090_TX_3_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.1021,11,430.75,391.369,1.05,True,193.4069,203.0085,0.0,271.9505,1.0,1.0,1.5
-FOODS_3_090_WI_1_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.1021,11,149.75,136.9346,0.966,True,62.6387,65.584,25.7438,92.4176,1.0,1.0,1.48
-FOODS_3_090_WI_2_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.1021,11,196.25,179.4552,0.966,True,82.4039,86.3088,39.5275,117.5568,0.9994,1.0,1.48
-FOODS_3_090_WI_3_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.1021,11,564.5,516.1908,0.966,True,235.2536,246.3148,87.3867,336.5067,1.0,1.0,1.48
-FOODS_3_093_TX_1_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,26.5,26.5,1.316,True,14.8588,14.8588,9.8527,18.2035,,1.88,1.97
-FOODS_3_099_CA_1_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,101.0,93.1323,1.792,True,77.5553,82.6971,63.4197,102.8182,0.9885,2.38,2.56
-FOODS_3_099_CA_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,79.25,73.0766,1.792,True,60.6398,64.7607,51.3565,78.8629,0.99,2.38,2.56
-FOODS_3_099_TX_1_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,69.0,63.625,1.792,True,53.2161,56.7565,39.5545,75.9794,0.989,2.38,2.56
-FOODS_3_099_TX_2_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,104.75,96.5902,1.792,True,81.7069,87.1414,59.2367,123.2994,0.9884,2.38,2.56
-FOODS_3_099_TX_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,63.75,58.784,1.792,True,49.2961,52.6178,36.9869,68.4525,0.991,2.38,2.56
-FOODS_3_099_WI_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,67.5,62.2419,1.792,True,51.7239,55.1336,37.5751,70.7224,0.9865,2.38,2.56
-FOODS_3_107_CA_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.64,0.0645,-1.6412,1,67.25,60.6917,1.736,True,49.9554,54.7758,43.4224,68.5645,0.991,2.28,2.68
-FOODS_3_109_CA_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,26.75,26.75,0.7,True,8.0246,8.0246,5.1033,13.1578,,1.0,1.0
-FOODS_3_109_TX_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,33.25,33.25,0.7,True,10.1178,10.1178,5.8353,15.7716,,0.88,1.0
-FOODS_3_109_TX_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,43.0,43.0,0.7,True,12.8892,12.8892,6.1694,21.7429,,1.0,1.0
-FOODS_3_109_WI_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,88.0,88.0,0.7,True,25.8621,25.8621,11.1279,43.0139,,1.0,1.0
-FOODS_3_109_WI_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,135.0,135.0,0.7,True,39.6168,39.6168,19.5265,68.0585,,1.0,1.0
-FOODS_3_117_TX_1_validation,FOODS_3,hold,possible stockout,1.88,1.88,0.0,-1.7711,0,8.25,8.25,1.316,True,4.6202,4.6202,2.6283,6.7427,,1.88,1.97
-FOODS_3_117_TX_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,29.0,29.0,1.316,True,16.3002,16.3002,8.2109,21.2753,,1.88,1.97
-FOODS_3_120_CA_1_validation,FOODS_3,hold,not enough evidence,4.98,4.98,0.0,-1.7711,0,267.75,267.75,3.486,True,399.4465,399.4465,145.2934,626.1961,,4.98,4.98
-FOODS_3_120_CA_3_validation,FOODS_3,hold,not enough evidence,4.98,4.98,0.0,-1.7711,0,469.25,469.25,3.486,True,701.7107,701.7107,475.8562,917.6754,,3.98,4.98
-FOODS_3_120_WI_3_validation,FOODS_3,hold,not enough evidence,4.98,4.98,0.0,-1.7711,0,238.25,238.25,3.486,True,358.6032,358.6032,279.0712,446.6662,,4.98,4.98
-FOODS_3_133_CA_3_validation,FOODS_3,hold,not enough evidence,0.8,0.8,0.0,-1.7711,0,51.25,51.25,0.56,True,12.2957,12.2957,7.3084,17.5267,,0.78,0.88
-FOODS_3_134_WI_2_validation,FOODS_3,raise,limited by price history,6.98,7.3,0.0458,-1.7906,1,188.25,173.7307,4.886,True,388.287,413.6319,169.7947,714.9482,0.9894,6.48,6.98
-FOODS_3_136_TX_1_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.847,3,51.5,47.136,3.136,True,67.5884,72.0832,0.0,105.7959,0.985,2.4,4.48
-FOODS_3_150_CA_3_validation,FOODS_3,raise,limited by volume floor,1.98,2.08,0.0505,-2.0056,2,64.75,58.6575,1.386,True,38.3766,40.5806,30.796,51.1236,0.9775,1.97,2.28
-FOODS_3_150_TX_1_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,72.0,64.8921,1.316,True,40.4464,42.9402,20.4849,62.1553,0.979,1.88,1.97
-FOODS_3_150_TX_2_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,54.5,49.1197,1.316,True,31.1182,33.0463,24.5983,45.3239,0.9835,1.88,1.97
-FOODS_3_150_TX_3_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,77.5,69.8492,1.316,True,44.1606,46.8483,30.0537,66.5599,0.977,1.88,2.28
-FOODS_3_150_WI_2_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,153.0,137.8958,1.316,True,86.4973,91.8107,61.1381,131.8283,0.9745,1.88,2.28
-FOODS_3_150_WI_3_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,86.75,78.186,1.316,True,49.2519,52.2861,28.3747,80.3041,0.9795,1.88,2.28
-FOODS_3_154_TX_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,25.75,25.75,2.086,True,23.7428,23.7428,3.5095,56.1255,,2.98,2.98
-FOODS_3_154_WI_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,170.5,170.5,2.086,True,151.6782,151.6782,39.1193,305.882,,2.98,2.98
-FOODS_3_154_WI_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,80.0,80.0,2.086,True,72.2829,72.2829,38.7936,113.8368,,2.98,2.98
-FOODS_3_202_CA_1_validation,FOODS_3,raise,limited by price history,4.68,4.9,0.047,-1.8992,8,113.0,103.5594,3.276,True,158.3759,168.083,0.0,231.663,0.9831,3.98,4.68
-FOODS_3_202_CA_3_validation,FOODS_3,raise,limited by price history,4.68,4.9,0.047,-1.8992,8,181.5,166.3365,3.276,True,256.609,272.4877,23.8911,395.7573,0.9885,3.0,4.68
-FOODS_3_202_CA_4_validation,FOODS_3,raise,limited by price history,4.68,4.9,0.047,-1.8992,8,94.75,86.8341,3.276,True,133.6667,141.8508,0.0,210.3539,0.9882,3.98,4.68
-FOODS_3_202_TX_1_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.8992,8,179.75,164.1075,3.136,True,241.4856,256.9008,0.0,361.1398,0.9787,2.0,4.48
-FOODS_3_202_TX_2_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.8992,8,133.75,122.1106,3.136,True,181.1159,192.4692,1.3827,299.624,0.9847,2.0,4.48
-FOODS_3_202_TX_3_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.8992,8,208.75,190.5838,3.136,True,282.62,300.2273,0.0,397.0295,0.9821,2.4,4.48
-FOODS_3_202_WI_3_validation,FOODS_3,raise,limited by price history,4.44,4.64,0.045,-1.8992,8,140.75,129.4517,3.108,True,186.5565,197.4206,1.6803,267.0803,0.9758,3.94,4.44
-FOODS_3_219_WI_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.7144,1,68.75,64.222,1.036,True,30.9257,32.81,0.0,44.1887,0.9913,1.0,1.48
-FOODS_3_226_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,44.5,42.0505,1.176,True,22.5742,23.8544,17.8034,31.6056,0.9955,1.48,1.68
-FOODS_3_226_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,113.5,107.2524,1.176,True,56.92,60.1984,46.2113,73.2393,0.996,1.48,1.68
-FOODS_3_226_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,84.5,79.8487,1.176,True,42.4728,44.9452,36.3517,53.2381,0.9915,1.48,1.68
-FOODS_3_226_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,95.5,90.2432,1.176,True,48.2444,51.0013,38.0058,66.3676,0.995,1.48,1.68
-FOODS_3_226_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,255.5,241.4361,1.176,True,128.8279,136.2248,112.1096,164.7874,0.995,1.48,1.68
-FOODS_3_226_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,314.0,296.716,1.176,True,158.4143,167.5394,134.1529,199.8321,0.9945,1.48,1.68
-FOODS_3_226_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,321.25,303.5669,1.176,True,162.4276,171.8345,143.5534,209.7377,0.997,1.48,1.68
-FOODS_3_227_TX_2_validation,FOODS_3,raise,limited by volume floor,2.68,2.84,0.0597,-1.6574,1,58.5,53.1395,1.876,True,46.8446,51.0603,31.5131,71.344,0.9877,2.48,2.72
-FOODS_3_228_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,46.25,43.7449,1.176,True,23.2737,24.6321,18.5586,30.9447,0.996,1.48,1.68
-FOODS_3_228_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,51.0,48.2376,1.176,True,25.6146,27.1122,18.0642,33.3392,0.994,1.48,1.68
-FOODS_3_228_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,51.5,48.7105,1.176,True,25.9859,27.501,19.496,34.6995,0.993,1.48,1.68
-FOODS_3_228_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,77.25,73.0658,1.176,True,39.0404,41.3481,31.8807,51.4918,0.9955,1.48,1.68
-FOODS_3_228_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,38.0,35.9418,1.176,True,19.2586,20.3881,14.6218,28.7313,0.9955,1.48,1.68
-FOODS_3_234_CA_1_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,42.75,42.75,0.175,True,3.1584,3.1584,0.0,6.3558,,0.2,0.25
-FOODS_3_234_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,80.0,80.0,0.175,True,6.026,6.026,3.3535,10.2344,,0.2,0.25
-FOODS_3_234_TX_1_validation,FOODS_3,hold,recent price change,0.25,0.25,0.0,-1.7711,0,28.75,28.75,0.175,True,2.1892,2.1892,0.5811,3.3617,,0.05,0.25
-FOODS_3_234_TX_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,95.5,95.5,0.175,True,7.3245,7.3245,0.0,15.8497,,0.05,0.25
-FOODS_3_234_TX_3_validation,FOODS_3,hold,possible stockout,0.25,0.25,0.0,-1.7711,0,0.25,0.25,0.175,True,0.0187,0.0187,0.0048,0.0279,,0.05,0.25
-FOODS_3_234_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,64.25,64.25,0.175,True,4.8194,4.8194,2.6716,7.8178,,0.2,0.25
-FOODS_3_234_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,166.25,166.25,0.175,True,12.502,12.502,6.9137,19.7101,,0.2,0.25
-FOODS_3_245_CA_3_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,42.0,42.0,1.736,True,31.2375,31.2375,17.6674,46.8222,,1.98,2.48
-FOODS_3_252_CA_1_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,262.75,246.8319,1.106,True,123.9646,131.3259,104.478,160.9052,0.994,1.48,1.58
-FOODS_3_252_CA_2_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,240.75,226.1647,1.106,True,115.1489,121.8494,88.7616,146.9851,0.9915,1.48,1.58
-FOODS_3_252_CA_3_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,321.0,301.553,1.106,True,151.7805,160.6691,118.4477,201.8081,0.993,1.48,1.58
-FOODS_3_252_CA_4_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,117.75,110.6164,1.106,True,55.8481,59.1187,37.2452,87.6924,0.995,1.48,1.58
-FOODS_3_252_TX_1_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,211.25,198.4519,1.106,True,100.2059,106.15,77.8809,156.0347,0.992,1.48,1.58
-FOODS_3_252_TX_2_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,343.0,322.2201,1.106,True,163.8927,173.5076,135.2039,217.3725,0.993,1.48,1.58
-FOODS_3_252_TX_3_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,228.75,214.8917,1.106,True,108.5223,114.901,87.5143,149.6223,0.993,1.48,1.58
-FOODS_3_252_WI_1_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,48.25,45.3269,1.106,True,22.6611,23.9874,15.3597,33.3665,0.994,1.48,1.58
-FOODS_3_252_WI_3_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,131.25,123.2985,1.106,True,61.2822,64.8396,44.1844,89.6071,0.993,1.48,1.58
-FOODS_3_263_CA_1_validation,FOODS_3,raise,limited by volume floor,2.5,2.64,0.056,-1.6988,1,42.75,38.9706,1.75,True,31.9164,34.5834,21.0403,46.2217,0.988,2.5,2.78
-FOODS_3_263_CA_3_validation,FOODS_3,raise,limited by volume floor,2.5,2.64,0.056,-1.6988,1,124.75,113.7212,1.75,True,93.6727,101.3497,80.6544,133.4619,0.9895,1.25,2.78
-FOODS_3_281_CA_1_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,57.75,53.7857,0.875,True,21.5352,22.7476,15.4002,33.2725,0.9984,1.0,1.38
-FOODS_3_281_CA_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,134.25,125.0342,0.875,True,49.7661,52.5072,29.3442,71.4384,0.9985,0.84,1.38
-FOODS_3_281_WI_2_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,101.75,94.7652,0.875,True,38.6043,40.7588,19.8528,61.2572,0.9984,1.0,1.38
-FOODS_3_281_WI_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,57.25,53.32,0.875,True,21.4962,22.6841,13.7249,30.5741,0.9979,1.0,1.38
-FOODS_3_282_CA_1_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7434,1,158.0,145.8723,1.792,True,121.5837,129.8418,76.0717,173.6329,0.9885,2.5,2.56
-FOODS_3_282_CA_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7434,1,296.25,273.5107,1.792,True,226.0542,241.2419,92.8614,346.8473,0.9865,1.98,2.56
-FOODS_3_288_CA_3_validation,FOODS_3,hold,not enough evidence,1.5,1.5,0.0,-1.7711,0,244.25,244.25,1.05,True,110.4054,110.4054,56.9983,163.119,,1.18,1.5
-FOODS_3_288_WI_2_validation,FOODS_3,hold,not enough evidence,1.45,1.45,0.0,-1.7711,0,148.25,148.25,1.015,True,64.6406,64.6406,32.4837,124.5122,,1.45,1.5
-FOODS_3_295_CA_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,176.75,162.3489,0.56,True,41.6983,44.637,18.5489,67.0215,0.9905,0.78,0.88
-FOODS_3_295_CA_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,122.75,112.7487,0.56,True,29.8151,31.9837,22.6526,44.0073,0.9916,0.5,0.88
-FOODS_3_295_TX_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,92.25,84.7337,0.56,True,22.2897,23.9055,12.122,35.5942,0.9917,0.59,0.88
-FOODS_3_295_WI_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,64.25,59.0151,0.56,True,15.3456,16.4605,7.857,26.2956,0.9911,0.78,0.88
-FOODS_3_295_WI_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,82.25,75.5485,0.56,True,19.768,21.2108,11.7742,29.6478,0.9906,0.78,0.88
-FOODS_3_313_CA_3_validation,FOODS_3,raise,limited by price history,1.97,2.04,0.0355,-1.8696,1,94.0,88.0598,1.379,True,55.9285,58.5984,40.9887,81.5425,0.9835,1.5,1.97
-FOODS_3_318_CA_1_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,81.0,75.0605,1.036,True,36.9252,38.8424,0.0,61.9804,0.9954,1.0,1.48
-FOODS_3_318_CA_2_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,82.5,76.4506,1.036,True,36.3609,38.2578,0.0,61.9996,0.9971,1.0,1.48
-FOODS_3_318_CA_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,156.75,145.256,1.036,True,69.4838,73.0986,2.3731,121.6517,0.9973,1.0,1.48
-FOODS_3_318_CA_4_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,68.75,63.7088,1.036,True,30.7387,32.3472,0.0,49.669,0.9959,1.0,1.48
-FOODS_3_318_TX_2_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,52.75,48.882,1.036,True,23.3033,24.5136,0.0,37.405,0.9959,1.0,1.48
-FOODS_3_318_TX_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,59.75,55.3687,1.036,True,26.9928,28.3929,1.6374,43.1655,0.9983,1.0,1.48
-FOODS_3_318_WI_1_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,86.5,80.1572,1.036,True,38.1288,40.1265,0.0,61.1073,0.9972,1.0,1.48
-FOODS_3_318_WI_2_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,232.5,215.4516,1.036,True,104.4146,109.8789,0.0,156.6667,0.996,1.0,1.48
-FOODS_3_318_WI_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,161.75,149.8894,1.036,True,72.4346,76.1917,0.0,112.4445,0.9965,1.0,1.48
-FOODS_3_319_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.9331,1,9.5,9.5,0.7,True,2.794,2.794,0.0,5.0125,,0.88,1.06
-FOODS_3_319_CA_2_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.9331,1,12.75,12.75,0.616,True,3.3675,3.3675,0.0,5.1597,,0.88,1.18
-FOODS_3_319_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.9331,1,18.25,18.25,0.616,True,4.7785,4.7785,0.058,7.6427,,0.88,1.18
-FOODS_3_319_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.9331,1,1.25,1.25,0.7,True,0.3783,0.3783,0.104,0.6,,1.0,1.18
-FOODS_3_319_TX_1_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,1.25,1.25,0.658,True,0.3508,0.3508,0.0,0.7968,,0.66,1.0
-FOODS_3_319_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,6.5,6.5,0.658,True,1.8462,1.8462,0.0,4.0439,,0.79,1.0
-FOODS_3_319_TX_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,1.25,1.25,0.658,True,0.3577,0.3577,0.0,0.624,,0.64,1.18
-FOODS_3_319_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,11.25,11.25,0.658,True,3.1717,3.1717,0.0,6.1062,,0.94,1.18
-FOODS_3_327_CA_3_validation,FOODS_3,raise,limited by price history,3.28,3.44,0.0488,-1.7601,1,14.0,12.8742,2.296,True,13.8791,14.8493,8.7413,21.2949,0.9915,2.98,3.28
-FOODS_3_329_CA_1_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,92.5,92.5,2.086,True,82.2248,82.2248,40.8035,106.089,,2.98,2.98
-FOODS_3_329_CA_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,206.75,206.75,2.086,True,183.6391,183.6391,99.0168,245.3229,,1.98,2.98
-FOODS_3_329_TX_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,122.5,122.5,2.086,True,110.3564,110.3564,68.2311,158.0407,,2.98,2.98
-FOODS_3_329_WI_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,116.0,116.0,2.086,True,104.4666,104.4666,66.8649,153.8511,,2.98,2.98
-FOODS_3_329_WI_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,136.0,136.0,2.086,True,122.127,122.127,62.0206,186.3947,,2.98,2.98
-FOODS_3_348_CA_3_validation,FOODS_3,hold,not enough evidence,0.8,0.8,0.0,-1.7711,0,83.5,83.5,0.56,True,19.9388,19.9388,13.0433,29.5234,,0.68,0.88
-FOODS_3_351_CA_1_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.4555,3,62.0,56.6602,0.658,True,17.5208,19.3983,12.6736,26.5267,0.9973,0.94,1.18
-FOODS_3_351_CA_3_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.4555,3,57.5,52.5478,0.658,True,16.1789,17.9504,10.7138,24.6893,0.9995,0.75,1.18
-FOODS_3_362_CA_1_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,116.5,116.5,1.792,True,89.5343,89.5343,43.7156,127.8916,,2.5,2.56
-FOODS_3_362_CA_3_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,269.5,269.5,1.792,True,202.2578,202.2578,84.1338,306.6854,,1.98,2.56
-FOODS_3_362_TX_2_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,82.75,82.75,1.792,True,63.5275,63.5275,20.4044,87.9703,,2.5,2.56
-FOODS_3_376_CA_1_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,32.75,32.75,0.7,True,9.9278,9.9278,5.6028,13.3367,,1.0,1.0
-FOODS_3_376_CA_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,40.0,40.0,0.7,True,12.2359,12.2359,5.1709,17.8793,,1.0,1.0
-FOODS_3_376_TX_1_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,68.75,68.75,0.7,True,20.4591,20.4591,12.4265,32.1804,,1.0,1.0
-FOODS_3_376_TX_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,67.0,67.0,0.7,True,19.7795,19.7795,12.0753,25.854,,1.0,1.0
-FOODS_3_376_TX_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,67.5,67.5,0.7,True,19.8226,19.8226,9.9331,35.1711,,1.0,1.0
-FOODS_3_376_WI_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,287.75,287.75,0.7,True,86.0308,86.0308,44.9741,130.1554,,1.0,1.0
-FOODS_3_376_WI_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,186.75,186.75,0.7,True,56.5682,56.5682,19.841,102.8646,,1.0,1.0
-FOODS_3_377_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,61.5,57.8543,1.176,True,31.0036,32.6346,24.0369,42.152,0.9925,1.48,1.68
-FOODS_3_377_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,85.0,79.9613,1.176,True,42.7602,45.03,37.0109,54.724,0.992,1.48,1.68
-FOODS_3_377_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,92.0,86.5463,1.176,True,46.612,49.0784,34.5918,60.587,0.9935,1.48,1.68
-FOODS_3_377_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,187.5,176.3851,1.176,True,94.453,99.4831,83.2875,117.1594,0.9945,1.48,1.68
-FOODS_3_377_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,293.75,276.3367,1.176,True,148.7383,156.6666,128.181,193.1568,0.9945,1.48,1.68
-FOODS_3_377_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,36.0,33.8659,1.176,True,18.1701,19.1345,13.9552,24.9868,0.9935,1.48,1.68
-FOODS_3_389_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,54.5,51.3635,1.176,True,27.4323,28.9333,22.0108,38.8478,0.995,1.48,1.68
-FOODS_3_389_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,127.5,120.1622,1.176,True,64.3411,67.8845,50.5604,86.7947,0.9935,1.48,1.68
-FOODS_3_389_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,117.25,110.5021,1.176,True,58.69,61.8711,45.6226,79.6533,0.994,1.48,1.68
-FOODS_3_389_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,67.25,63.3797,1.176,True,33.7565,35.6332,25.8181,46.2686,0.995,1.48,1.68
-FOODS_3_404_CA_3_validation,FOODS_3,hold,recent price change,0.88,0.88,0.0,-1.882,1,12.0,12.0,0.616,True,3.1321,3.1321,0.1308,5.3394,,0.88,1.18
-FOODS_3_404_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.882,1,1.75,1.75,0.658,True,0.5061,0.5061,0.0,0.8094,,0.49,1.0
-FOODS_3_406_CA_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.8214,1,113.5,103.8489,0.56,True,27.0087,28.8495,13.3874,50.6834,0.9857,0.78,0.88
-FOODS_3_406_CA_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.8214,1,108.5,99.2741,0.56,True,26.2448,28.0252,17.7165,40.8871,0.9805,0.68,0.88
-FOODS_3_406_TX_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.8214,1,47.5,43.461,0.56,True,11.3305,12.1133,6.7567,19.0257,0.9884,0.38,0.88
-FOODS_3_412_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,51.25,51.25,0.175,True,3.8353,3.8353,1.8541,5.9869,,0.2,0.25
-FOODS_3_412_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,98.5,98.5,0.175,True,7.4323,7.4323,0.27,11.8057,,0.2,0.25
-FOODS_3_412_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,68.0,68.0,0.175,True,5.2196,5.2196,0.766,9.2768,,0.2,0.25
-FOODS_3_435_WI_1_validation,FOODS_3,raise,limited by volume floor,1.48,1.54,0.0405,-2.2046,3,93.0,85.1988,1.036,True,41.643,43.3016,0.0,73.2511,0.9764,1.0,1.48
-FOODS_3_435_WI_2_validation,FOODS_3,raise,limited by volume floor,1.48,1.54,0.0405,-2.2046,3,132.75,121.6145,1.036,True,58.8847,61.2542,0.0,94.4584,0.9792,1.0,1.48
-FOODS_3_435_WI_3_validation,FOODS_3,raise,limited by volume floor,1.48,1.54,0.0405,-2.2046,3,91.25,83.5956,1.036,True,40.3674,41.9958,0.0,61.1358,0.9744,1.0,1.48
-FOODS_3_444_TX_2_validation,FOODS_3,hold,possible stockout,6.98,6.98,0.0,-1.7711,0,0.0,0.0,4.886,True,0.0,0.0,0.0,0.0,,4.0,6.98
-FOODS_3_446_CA_2_validation,FOODS_3,raise,limited by price history,1.18,1.2,0.0169,-1.6369,1,32.5,31.618,0.826,True,11.4943,11.81,6.2853,16.9153,0.9984,1.0,1.18
-FOODS_3_454_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,35.5,35.5,0.175,True,2.5631,2.5631,0.5918,4.5677,,0.2,0.25
-FOODS_3_454_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,71.25,71.25,0.175,True,5.409,5.409,0.0456,10.6,,0.2,0.25
-FOODS_3_455_CA_1_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,59.5,59.5,1.736,True,44.2654,44.2654,32.8831,57.1284,,1.98,2.48
-FOODS_3_455_CA_3_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,48.75,48.75,1.736,True,35.9469,35.9469,17.9019,48.9751,,1.98,2.48
-FOODS_3_455_TX_1_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,84.75,84.75,1.736,True,63.2954,63.2954,31.2102,105.6866,,1.28,2.48
-FOODS_3_455_TX_2_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,54.5,54.5,1.736,True,40.0683,40.0683,27.3997,54.8245,,0.98,2.48
-FOODS_3_458_CA_3_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,133.5,122.6916,1.386,True,79.0329,83.7331,61.0302,107.7483,0.9765,1.84,1.98
-FOODS_3_458_TX_3_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,68.75,63.1839,1.386,True,40.8757,43.2672,26.6867,64.82,0.982,1.84,1.98
-FOODS_3_458_WI_2_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,98.75,90.755,1.386,True,58.2793,61.7156,45.1089,76.1204,0.982,1.84,1.98
-FOODS_3_458_WI_3_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,89.75,82.4837,1.386,True,53.2888,56.3466,44.8236,66.7534,0.974,1.5,1.98
-FOODS_3_462_CA_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,47.75,47.75,0.7,True,14.4094,14.4094,8.1605,22.1264,,1.0,1.0
-FOODS_3_462_TX_1_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,62.75,62.75,0.7,True,18.8014,18.8014,11.9954,25.6464,,1.0,1.0
-FOODS_3_462_TX_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,59.25,59.25,0.7,True,17.616,17.616,12.3756,23.6765,,1.0,1.0
-FOODS_3_462_TX_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,37.75,37.75,0.7,True,11.2894,11.2894,6.5377,17.4422,,1.0,1.0
-FOODS_3_462_WI_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,204.75,204.75,0.7,True,62.5895,62.5895,29.6805,103.3436,,1.0,1.0
-FOODS_3_462_WI_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,88.25,88.25,0.7,True,27.2669,27.2669,13.4068,41.837,,1.0,1.0
-FOODS_3_468_CA_3_validation,FOODS_3,raise,limited by price history,1.18,1.2,0.0169,-1.9802,1,32.0,30.9525,0.826,True,11.3292,11.5813,6.5026,15.0768,0.9886,1.0,1.18
-FOODS_3_473_CA_1_validation,FOODS_3,raise,limited by price history,4.18,4.38,0.0478,-1.7755,1,57.0,52.461,2.926,True,71.1102,75.9254,57.2836,95.4416,0.988,3.58,4.18
-FOODS_3_474_CA_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,46.0,46.0,1.316,True,25.9289,25.9289,11.7728,46.4006,,1.78,1.88
-FOODS_3_491_CA_1_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.148,7,78.75,70.9147,1.12,True,37.5187,39.4146,0.0,53.807,0.9978,1.0,1.6
-FOODS_3_491_CA_2_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.148,7,66.5,59.8835,1.12,True,32.3141,33.9738,5.7551,51.2037,0.9973,1.0,1.6
-FOODS_3_491_CA_3_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.148,7,67.75,61.0092,1.12,True,32.0155,33.6323,9.7382,50.5077,0.9985,1.0,1.6
-FOODS_3_491_CA_4_validation,FOODS_3,raise,limited by price history,1.6,1.68,0.05,-2.148,7,62.25,56.0564,1.12,True,29.8095,31.3028,0.0,46.9989,0.995,1.0,1.6
-FOODS_3_491_TX_2_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.148,7,46.0,41.7071,1.05,True,20.5912,21.557,0.0,31.8037,0.9961,1.0,1.5
-FOODS_3_491_WI_1_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.148,7,127.5,116.3612,0.966,True,53.1856,55.5702,0.0,78.1912,0.9972,1.0,1.48
-FOODS_3_491_WI_3_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.148,7,92.5,84.4189,0.966,True,38.3499,40.0886,0.0,57.6551,0.9961,1.0,1.48
-FOODS_3_498_CA_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.7199,1,62.25,62.25,0.175,True,4.5826,4.5826,2.3632,8.136,,0.2,0.25
-FOODS_3_498_WI_2_validation,FOODS_3,hold,possible stockout,0.25,0.25,0.0,-1.7199,1,122.5,122.5,0.175,True,9.3549,9.3549,3.9011,16.1583,,0.2,0.25
-FOODS_3_498_WI_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.7199,1,127.0,127.0,0.175,True,9.6119,9.6119,3.9708,18.2507,,0.2,0.25
-FOODS_3_499_CA_3_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,260.5,260.5,1.792,True,199.4033,199.4033,88.3224,287.8048,,2.5,2.56
-FOODS_3_501_CA_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,192.0,176.8038,0.56,True,46.6033,50.0762,16.2871,89.3716,0.9868,0.78,0.88
-FOODS_3_501_CA_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,118.25,108.8909,0.56,True,28.1572,30.249,17.5357,38.0906,0.9889,0.78,0.88
-FOODS_3_501_TX_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,83.25,76.661,0.56,True,19.8644,21.3357,11.8321,32.8897,0.9895,0.38,0.88
-FOODS_3_501_WI_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,48.0,44.201,0.56,True,11.5682,12.432,7.6328,18.3283,0.9896,0.78,0.88
-FOODS_3_501_WI_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,60.75,55.9418,0.56,True,14.6483,15.7321,9.6331,21.1324,0.9932,0.78,0.88
-FOODS_3_516_TX_2_validation,FOODS_3,raise,limited by price history,3.78,3.94,0.0423,-1.4874,1,65.0,61.113,2.646,True,73.7582,79.1031,54.5061,107.5869,0.9975,2.98,3.78
-FOODS_3_524_CA_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7711,0,3.25,3.25,0.7,True,0.9774,0.9774,0.2956,1.8321,,0.88,1.18
-FOODS_3_526_CA_3_validation,FOODS_3,hold,not enough evidence,1.98,1.98,0.0,-1.7711,0,42.75,42.75,1.386,True,25.3584,25.3584,12.9966,50.2126,,1.98,1.98
-FOODS_3_541_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,0.25,0.25,0.7,True,0.0753,0.0753,0.0,0.1291,,1.0,1.06
-FOODS_3_541_CA_2_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,13.5,13.5,0.7,True,4.0548,4.0548,0.0,6.0634,,1.0,1.18
-FOODS_3_541_CA_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,15.25,15.25,0.7,True,4.5758,4.5758,0.0,6.9574,,0.88,1.18
-FOODS_3_541_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,0.0,0.0,0.7,True,0.0,0.0,0.0,0.0,,1.0,1.18
-FOODS_3_541_TX_1_validation,FOODS_3,hold,possible stockout,0.69,0.69,0.0,-1.7273,1,4.0,4.0,0.483,True,0.8213,0.8213,0.0,1.4773,,0.66,1.0
-FOODS_3_541_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7273,1,4.5,4.5,0.658,True,1.289,1.289,0.0,2.9006,,0.94,1.0
-FOODS_3_541_TX_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7273,1,2.0,2.0,0.658,True,0.5306,0.5306,0.0,1.0299,,0.66,1.18
-FOODS_3_541_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7273,1,1.25,1.25,0.658,True,0.3528,0.3528,0.0,0.6996,,0.94,1.18
-FOODS_3_547_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,60.5,60.5,0.175,True,4.6058,4.6058,1.5877,8.6467,,0.2,0.25
-FOODS_3_547_TX_1_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,25.25,25.25,0.175,True,1.8845,1.8845,0.2855,3.6197,,0.05,0.25
-FOODS_3_547_TX_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,54.25,54.25,0.175,True,4.141,4.141,1.6366,8.835,,0.05,0.25
-FOODS_3_547_TX_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,47.25,47.25,0.175,True,3.5059,3.5059,1.195,5.8672,,0.05,0.25
-FOODS_3_547_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,79.75,79.75,0.175,True,5.9947,5.9947,0.0,13.3037,,0.2,0.25
-FOODS_3_547_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,82.0,82.0,0.175,True,6.1088,6.1088,3.1317,10.6486,,0.2,0.25
-FOODS_3_555_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,134.0,126.337,1.176,True,67.7017,71.4287,59.0565,87.753,0.9935,1.48,1.68
-FOODS_3_555_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,141.5,133.4081,1.176,True,72.0985,76.1192,56.8295,95.2741,0.998,1.48,1.68
-FOODS_3_555_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,216.0,203.6476,1.176,True,109.0632,115.1568,93.0896,135.0187,0.9915,1.48,1.68
-FOODS_3_555_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,201.0,189.5054,1.176,True,101.3216,106.9728,80.83,132.9857,0.9945,1.48,1.68
-FOODS_3_555_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,293.75,276.9514,1.176,True,148.7384,156.9681,124.5018,189.753,0.994,1.48,1.68
-FOODS_3_555_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,195.25,184.0843,1.176,True,98.4872,103.9255,76.2486,134.0494,0.992,1.48,1.68
-FOODS_3_555_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,66.0,62.2257,1.176,True,33.462,35.3137,27.6899,43.022,0.995,1.48,1.68
-FOODS_3_555_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,166.75,157.2141,1.176,True,83.4867,88.1447,70.6354,105.3337,0.9945,1.48,1.68
-FOODS_3_555_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,191.0,180.0773,1.176,True,96.0279,101.3635,77.181,118.6425,0.9965,1.48,1.68
-FOODS_3_570_CA_3_validation,FOODS_3,hold,not enough evidence,1.78,1.78,0.0,-1.7711,0,43.75,43.75,1.246,True,23.4575,23.4575,17.2732,31.0106,,1.5,1.78
-FOODS_3_574_TX_2_validation,FOODS_3,hold,not enough evidence,5.98,5.98,0.0,-1.7711,0,40.5,40.5,4.186,True,72.0172,72.0172,21.1337,102.7721,,5.98,6.48
-FOODS_3_580_CA_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.322,1,46.75,46.75,0.175,True,3.5214,3.5214,1.3405,6.8052,,0.2,0.25
-FOODS_3_580_TX_2_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.322,1,21.75,21.75,0.175,True,1.6552,1.6552,0.1025,3.1632,,0.05,0.25
-FOODS_3_580_WI_2_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.322,1,119.5,119.5,0.175,True,8.8965,8.8965,2.0185,14.1793,,0.2,0.25
-FOODS_3_580_WI_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.322,1,37.5,37.5,0.175,True,2.8311,2.8311,1.1994,4.7971,,0.2,0.25
-FOODS_3_586_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,268.75,253.8573,1.176,True,134.7971,142.5643,114.1908,168.932,0.9965,1.48,1.68
-FOODS_3_586_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,229.25,216.5462,1.176,True,115.4057,122.0508,84.3327,139.4654,0.996,1.48,1.68
-FOODS_3_586_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,468.5,442.5382,1.176,True,235.6493,249.1375,205.6905,297.9089,0.994,1.48,1.68
-FOODS_3_586_CA_4_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,114.0,107.6827,1.176,True,56.9142,60.1757,43.2063,82.4933,0.9975,1.48,1.68
-FOODS_3_586_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,377.5,356.5809,1.176,True,188.4453,199.2596,161.2892,239.2439,0.9945,1.48,1.68
-FOODS_3_586_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,532.0,502.5193,1.176,True,266.2902,281.2703,220.3112,330.897,0.9925,1.48,1.68
-FOODS_3_586_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,407.75,385.1546,1.176,True,206.0315,217.8948,164.8449,265.7701,0.9965,1.48,1.68
-FOODS_3_586_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,100.75,95.167,1.176,True,50.9775,53.8781,41.8416,62.965,0.9945,1.48,1.68
-FOODS_3_586_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,112.25,106.0297,1.176,True,56.6568,59.912,49.7244,72.889,0.998,1.48,1.68
-FOODS_3_586_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,219.5,207.3365,1.176,True,110.6323,117.0067,91.1049,144.3218,0.997,1.48,1.68
-FOODS_3_587_CA_1_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,160.75,144.8438,1.736,True,119.7354,139.7075,106.9827,179.4015,1.0,2.48,2.68
-FOODS_3_587_CA_2_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,106.75,96.1871,1.736,True,79.2966,92.6474,59.623,124.5539,0.999,2.48,2.68
-FOODS_3_587_CA_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,248.75,224.1363,1.736,True,187.0891,218.7437,162.6759,262.5138,0.999,1.98,2.68
-FOODS_3_587_CA_4_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,109.75,98.8903,1.736,True,82.0329,95.9489,74.4947,120.6686,1.0,2.48,2.68
-FOODS_3_587_TX_1_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,163.25,147.0965,1.736,True,121.9427,142.5658,100.7773,200.1701,1.0,1.87,2.68
-FOODS_3_587_TX_2_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,198.75,179.0837,1.736,True,147.5085,172.3973,116.9758,250.937,1.0,1.87,2.68
-FOODS_3_587_TX_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,142.25,128.1744,1.736,True,105.8895,123.5015,89.9609,157.4473,1.0,1.87,2.68
-FOODS_3_587_WI_2_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,247.75,223.2352,1.736,True,185.0032,216.3455,132.5988,326.848,0.9995,2.48,2.68
-FOODS_3_587_WI_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,238.0,214.45,1.736,True,176.8505,206.5173,125.8225,281.8164,1.0,2.48,2.68
-FOODS_3_594_CA_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7711,0,2.25,2.25,0.7,True,0.6727,0.6727,0.0,1.2112,,0.88,1.18
-FOODS_3_607_CA_1_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,78.0,71.9045,1.736,True,58.357,62.4657,41.2373,82.0196,0.99,1.98,2.48
-FOODS_3_607_CA_3_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,91.5,84.3496,1.736,True,69.0319,73.9587,37.5429,111.452,0.9885,1.98,2.48
-FOODS_3_607_TX_1_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,102.25,94.2595,1.736,True,75.7136,81.1171,50.6417,106.2518,0.991,0.98,2.48
-FOODS_3_607_TX_2_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,104.5,96.3337,1.736,True,79.1158,84.7946,45.9251,121.4796,0.9915,0.98,2.48
-FOODS_3_607_TX_3_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,60.5,55.7721,1.736,True,45.2196,48.3371,28.1569,71.7369,0.988,0.98,2.48
-FOODS_3_607_WI_3_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,55.0,50.7019,1.736,True,40.9379,43.9265,29.0925,60.7534,0.9905,1.94,2.48
-FOODS_3_635_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7251,1,2.75,2.75,0.7,True,0.8497,0.8497,0.0,2.6517,,1.0,1.06
-FOODS_3_635_CA_2_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7251,1,11.5,11.5,0.616,True,3.0335,3.0335,0.0279,4.5557,,0.88,1.18
-FOODS_3_635_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7251,1,28.25,28.25,0.616,True,7.4935,7.4935,0.1649,11.4095,,0.78,1.18
-FOODS_3_635_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7251,1,3.25,3.25,0.7,True,0.9916,0.9916,0.0,1.7244,,1.0,1.18
-FOODS_3_635_TX_1_validation,FOODS_3,hold,possible stockout,0.69,0.69,0.0,-1.7251,1,7.0,7.0,0.483,True,1.4931,1.4931,0.0,2.9042,,0.49,1.0
-FOODS_3_635_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7251,1,5.25,5.25,0.658,True,1.4822,1.4822,0.0,2.9047,,0.94,1.0
-FOODS_3_635_TX_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7251,1,0.25,0.25,0.658,True,0.068,0.068,0.0,0.1336,,0.59,1.18
-FOODS_3_635_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7251,1,4.75,4.75,0.658,True,1.3353,1.3353,0.0,3.1474,,0.94,1.18
-FOODS_3_664_TX_1_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,39.5,39.5,1.316,True,22.6664,22.6664,7.1696,32.1585,,1.88,1.97
-FOODS_3_664_WI_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,88.75,88.75,1.316,True,50.6166,50.6166,19.8143,92.1412,,1.88,2.28
-FOODS_3_668_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,54.75,51.7671,1.176,True,27.3743,28.9671,21.3464,37.0609,0.9965,1.48,1.68
-FOODS_3_668_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,47.75,45.1484,1.176,True,23.9758,25.3835,19.0264,31.5399,0.9965,1.48,1.68
-FOODS_3_668_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,83.0,78.4779,1.176,True,41.8534,44.2965,37.4638,50.6664,0.9975,1.48,1.68
-FOODS_3_668_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,64.25,60.7495,1.176,True,32.5571,34.4546,26.9613,42.131,0.997,1.48,1.68
-FOODS_3_672_TX_2_validation,FOODS_3,raise,limited by price history,2.64,2.77,0.0492,-1.6163,1,71.25,65.9239,1.848,True,56.4867,60.8346,22.3263,103.7759,0.995,1.97,2.64
-FOODS_3_681_CA_1_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,133.5,121.0953,0.7,True,40.7412,41.8828,22.1226,64.8163,0.9635,1.0,1.48
-FOODS_3_681_CA_3_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,241.75,219.2868,0.7,True,70.7021,72.7212,32.9064,101.8042,0.964,1.0,1.28
-FOODS_3_681_TX_1_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,300.25,272.3511,0.7,True,89.7043,92.2743,50.2078,148.8201,0.964,1.0,1.38
-FOODS_3_681_TX_2_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,100.75,91.3884,0.7,True,30.3917,31.2488,16.2012,53.5708,0.9685,1.0,1.38
-FOODS_3_681_TX_3_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,110.75,100.4592,0.7,True,32.8838,33.795,18.9635,51.8476,0.965,1.0,1.38
-FOODS_3_681_WI_3_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,329.75,299.11,0.7,True,100.4732,103.2614,69.0265,150.128,0.9625,1.0,1.48
-FOODS_3_694_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,77.0,72.5942,1.176,True,38.5206,40.6513,30.6206,49.8676,0.9955,1.48,1.68
-FOODS_3_694_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,140.0,131.9894,1.176,True,70.4837,74.3699,62.7203,86.5098,0.9945,1.48,1.68
-FOODS_3_694_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,135.5,127.7469,1.176,True,67.3675,71.0319,52.292,90.362,0.9945,1.48,1.68
-FOODS_3_694_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,126.75,119.4975,1.176,True,63.8781,67.4176,49.9303,86.5801,0.992,1.48,1.68
-FOODS_3_694_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,170.5,160.7442,1.176,True,85.44,90.1401,67.824,112.2005,0.9925,1.48,1.68
-FOODS_3_694_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,143.25,135.0534,1.176,True,72.3259,76.3398,61.2675,92.0264,0.994,1.48,1.68
-FOODS_3_694_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,258.0,243.2376,1.176,True,130.5432,137.7464,112.6371,165.8027,0.994,1.48,1.68
-FOODS_3_694_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,312.75,294.8548,1.176,True,157.2203,165.9908,135.2382,191.8973,0.992,1.48,1.68
-FOODS_3_697_CA_3_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,81.0,81.0,2.1,True,72.3835,72.3835,53.0633,91.053,,2.98,3.58
-FOODS_3_702_CA_1_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,75.5,75.5,2.1,True,68.2551,68.2551,27.4945,97.4858,,2.98,3.28
-FOODS_3_702_CA_3_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,50.5,50.5,2.1,True,45.6062,45.6062,24.9124,72.9065,,2.98,3.28
-FOODS_3_711_CA_1_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,10.5,10.5,0.175,True,0.828,0.828,0.0123,1.9081,,0.2,0.25
-FOODS_3_711_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,65.5,65.5,0.175,True,4.9563,4.9563,1.8807,8.7716,,0.2,0.25
-FOODS_3_711_TX_2_validation,FOODS_3,hold,possible stockout,0.25,0.25,0.0,-1.7711,0,28.5,28.5,0.175,True,2.1268,2.1268,0.722,3.707,,0.05,0.25
-FOODS_3_711_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,62.5,62.5,0.175,True,4.5615,4.5615,0.0821,9.0754,,0.2,0.25
-FOODS_3_711_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,79.0,79.0,0.175,True,5.9917,5.9917,1.6218,9.2498,,0.2,0.25
-FOODS_3_714_CA_1_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,131.25,131.25,1.106,True,61.6949,61.6949,46.9817,74.3408,,1.48,1.58
-FOODS_3_714_CA_2_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,116.75,116.75,1.106,True,55.2009,55.2009,36.827,84.1931,,1.48,1.58
-FOODS_3_714_CA_3_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,222.75,222.75,1.106,True,105.1712,105.1712,81.0025,135.1176,,1.48,1.58
-FOODS_3_714_CA_4_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,47.0,47.0,1.106,True,22.1912,22.1912,17.6886,27.4919,,1.48,1.58
-FOODS_3_714_TX_1_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,140.0,140.0,1.106,True,66.2214,66.2214,41.6802,94.819,,1.48,1.58
-FOODS_3_714_TX_2_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,157.0,157.0,1.106,True,74.9758,74.9758,54.6541,104.9512,,1.48,1.58
-FOODS_3_714_TX_3_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,158.25,158.25,1.106,True,75.8223,75.8223,50.0665,103.6649,,1.48,1.58
-FOODS_3_714_WI_1_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,119.5,119.5,1.106,True,56.7778,56.7778,40.1771,70.868,,1.48,1.58
-FOODS_3_714_WI_2_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,143.5,143.5,1.106,True,68.616,68.616,46.4204,86.8025,,1.48,1.58
-FOODS_3_714_WI_3_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,139.5,139.5,1.106,True,66.2924,66.2924,51.4736,89.9221,,1.48,1.58
-FOODS_3_723_CA_1_validation,FOODS_3,raise,limited by volume floor,1.6,1.67,0.0437,-2.314,10,79.5,72.0003,1.12,True,38.342,39.8045,0.0,57.8305,0.9966,1.0,1.6
-FOODS_3_723_CA_3_validation,FOODS_3,raise,limited by volume floor,1.6,1.67,0.0437,-2.314,10,181.5,164.378,1.12,True,86.2681,89.4989,4.5232,145.7413,0.9944,1.0,1.6
-FOODS_3_723_TX_1_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,118.5,111.4988,1.05,True,53.2941,54.6107,12.8923,73.3751,0.9967,1.0,1.5
-FOODS_3_723_TX_2_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,139.75,131.4933,1.05,True,62.7099,64.2455,0.0,94.0305,0.9978,1.0,1.5
-FOODS_3_723_TX_3_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,114.25,107.4999,1.05,True,51.7799,53.0479,17.2803,71.9275,0.9978,1.0,1.5
-FOODS_3_723_WI_2_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,200.25,188.4188,1.05,True,91.5688,93.821,54.5588,143.9944,0.9989,1.0,1.5
-FOODS_3_723_WI_3_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,193.75,182.3029,1.05,True,87.1817,89.3262,0.0,122.7513,0.9983,1.0,1.5
-FOODS_3_734_CA_3_validation,FOODS_3,raise,limited by price history,1.78,1.84,0.0337,-1.7938,3,45.5,42.873,1.246,True,24.7176,25.876,18.5766,33.4139,0.9915,1.18,1.78
-FOODS_3_734_TX_2_validation,FOODS_3,raise,limited by price history,1.78,1.84,0.0337,-1.7938,3,26.25,24.7344,1.246,True,13.9224,14.6017,5.1299,22.5337,0.993,0.98,1.78
-FOODS_3_739_CA_1_validation,FOODS_3,hold,not enough evidence,1.5,1.5,0.0,-1.7711,0,101.5,101.5,1.05,True,45.8978,45.8978,22.6375,65.2706,,1.5,1.5
-FOODS_3_739_CA_3_validation,FOODS_3,hold,not enough evidence,1.5,1.5,0.0,-1.7711,0,170.75,170.75,1.05,True,75.9152,75.9152,42.3378,113.0344,,1.25,1.5
-FOODS_3_741_CA_1_validation,FOODS_3,hold,not enough evidence,1.35,1.35,0.0,-1.7711,0,116.0,116.0,0.945,True,47.2104,47.2104,34.3682,62.5992,,1.24,1.58
-FOODS_3_741_CA_3_validation,FOODS_3,hold,not enough evidence,1.35,1.35,0.0,-1.7711,0,100.5,100.5,0.945,True,41.0603,41.0603,24.2122,59.2044,,1.0,1.58
-FOODS_3_741_TX_2_validation,FOODS_3,hold,not enough evidence,1.35,1.35,0.0,-1.7711,0,24.75,24.75,0.945,True,10.1372,10.1372,5.3615,15.7069,,1.24,1.58
-FOODS_3_744_CA_1_validation,FOODS_3,raise,limited by price history,2.28,2.38,0.0439,-1.8401,1,66.75,61.6804,1.596,True,45.6332,48.3514,35.846,63.1739,0.993,1.98,2.28
-FOODS_3_744_CA_3_validation,FOODS_3,raise,limited by price history,2.28,2.38,0.0439,-1.8401,1,95.5,88.2469,1.596,True,65.2159,69.1314,49.275,87.0197,0.99,1.68,2.28
-FOODS_3_746_CA_3_validation,FOODS_3,hold,not enough evidence,1.98,1.98,0.0,-1.7711,0,90.0,90.0,1.386,True,53.3473,53.3473,39.298,66.2145,,1.68,1.98
-FOODS_3_752_CA_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5369,1,106.25,106.25,0.175,True,8.0294,8.0294,4.1618,13.3854,,0.2,0.25
-FOODS_3_752_TX_1_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5369,1,26.0,26.0,0.175,True,1.9705,1.9705,0.7954,3.372,,0.05,0.25
-FOODS_3_752_TX_2_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5369,1,62.5,62.5,0.175,True,4.7335,4.7335,2.6983,7.8078,,0.05,0.25
-FOODS_3_752_WI_2_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5369,1,192.5,192.5,0.175,True,14.254,14.254,7.9239,19.318,,0.2,0.25
-FOODS_3_752_WI_3_validation,FOODS_3,hold,current price is best,0.25,0.25,0.0,-1.5369,1,90.25,90.25,0.175,True,7.0449,7.0449,1.2454,13.9634,,0.2,0.25
-FOODS_3_755_CA_1_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.5153,3,78.75,71.7018,0.658,True,22.4095,24.7689,15.4194,36.3399,0.9984,0.94,1.18
-FOODS_3_755_CA_3_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.5153,3,42.75,38.9238,0.658,True,11.9288,13.1774,7.867,21.0831,0.9989,0.8,1.18
-FOODS_3_756_CA_3_validation,FOODS_3,raise,limited by volume floor,2.5,2.68,0.072,-1.3812,3,93.0,84.4845,1.75,True,69.5299,78.3828,58.2917,101.3326,0.998,2.48,2.88
-FOODS_3_757_CA_3_validation,FOODS_3,raise,limited by volume floor,2.68,2.8,0.0448,-1.8472,1,61.75,56.9504,1.876,True,49.4776,52.4637,24.3103,81.7715,0.981,1.97,3.18
-FOODS_3_764_CA_1_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,59.5,59.5,2.086,True,53.0568,53.0568,26.9699,91.9852,,2.98,2.98
-FOODS_3_764_CA_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,104.0,104.0,2.086,True,91.0458,91.0458,55.9118,133.8481,,2.74,2.98
-FOODS_3_764_TX_1_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,40.75,40.75,2.086,True,36.5495,36.5495,18.2373,54.8857,,2.98,2.98
-FOODS_3_764_TX_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,49.0,49.0,2.086,True,44.1893,44.1893,25.0717,66.0296,,2.98,2.98
-FOODS_3_764_WI_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,50.5,50.5,2.086,True,45.6391,45.6391,25.0883,82.0946,,2.98,2.98
-FOODS_3_767_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7711,0,4.25,4.25,0.616,True,1.1149,1.1149,0.0959,2.2683,,0.88,1.18
-FOODS_3_769_CA_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.9767,2,33.5,31.001,0.875,True,12.7046,13.3269,9.5633,18.7898,0.98,0.84,1.38
-FOODS_3_785_CA_1_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,27.0,27.0,2.1,True,24.4303,24.4303,0.0,44.2257,,2.98,3.98
-FOODS_3_785_CA_3_validation,FOODS_3,hold,recent price change,3.0,3.0,0.0,-1.7711,0,28.25,28.25,2.1,True,25.6027,25.6027,0.9018,51.8037,,2.5,3.98
-FOODS_3_800_TX_1_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,49.5,49.5,1.316,True,27.9032,27.9032,15.5982,44.9506,,1.88,1.97
-FOODS_3_800_TX_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,33.25,33.25,1.316,True,18.8565,18.8565,15.0754,28.6046,,1.88,1.97
-FOODS_3_800_WI_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,63.25,63.25,1.316,True,35.7387,35.7387,19.6969,45.3965,,1.88,2.28
-FOODS_3_804_CA_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,124.5,124.5,1.316,True,70.8991,70.8991,49.8085,91.9274,,1.88,1.88
-FOODS_3_804_CA_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,76.25,76.25,1.316,True,43.7282,43.7282,29.6092,56.7191,,1.88,1.88
-FOODS_3_804_TX_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,152.0,152.0,1.316,True,86.0766,86.0766,65.3354,111.3694,,1.88,1.88
-FOODS_3_804_TX_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,99.5,99.5,1.316,True,56.2189,56.2189,32.1149,84.9273,,1.88,1.88
-FOODS_3_804_WI_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,167.5,167.5,1.316,True,94.6128,94.6128,63.0978,133.1633,,1.88,1.88
-FOODS_3_804_WI_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,41.75,41.75,1.316,True,23.4835,23.4835,14.2754,35.4003,,1.88,1.88
-FOODS_3_808_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,9.75,9.75,0.7,True,2.8953,2.8953,0.0,5.8184,,1.0,1.06
-FOODS_3_808_CA_2_validation,FOODS_3,hold,recent price change,0.88,0.88,0.0,-1.7277,1,12.75,12.75,0.616,True,3.3305,3.3305,0.0,5.4822,,0.88,1.18
-FOODS_3_808_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7277,1,28.0,28.0,0.616,True,7.5111,7.5111,0.1131,10.9658,,0.78,1.18
-FOODS_3_808_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,3.75,3.75,0.7,True,1.1407,1.1407,0.0,1.6484,,1.0,1.18
-FOODS_3_808_TX_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,1.5,1.5,0.7,True,0.4533,0.4533,0.0,0.7879,,0.66,1.0
-FOODS_3_808_TX_2_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,6.75,6.75,0.7,True,2.0139,2.0139,0.0,4.5834,,0.94,1.0
-FOODS_3_808_TX_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,0.0,0.0,0.7,True,0.0,0.0,0.0,0.0,,0.66,1.18
-FOODS_3_808_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7277,1,11.25,11.25,0.658,True,3.1941,3.1941,0.0,5.8449,,0.94,1.18
-FOODS_3_811_CA_3_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,98.25,90.2977,1.316,True,55.4656,59.1586,34.0092,85.6371,0.9895,1.78,1.88
-FOODS_3_811_TX_1_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,107.25,98.5692,1.316,True,59.7825,63.7079,18.4875,119.3527,0.9888,1.78,1.88
-FOODS_3_811_TX_2_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,163.75,150.4962,1.316,True,91.9695,97.9426,24.2388,152.8565,0.9853,1.78,1.88
-FOODS_3_811_TX_3_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,146.5,134.6424,1.316,True,82.9719,88.4432,36.5412,176.3441,0.9877,1.78,1.88
-FOODS_3_811_WI_2_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,282.5,259.6346,1.316,True,155.9981,166.3901,56.4097,293.3823,0.9857,1.78,1.88
-FOODS_3_816_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,47.75,47.75,0.175,True,3.5804,3.5804,1.1623,8.0137,,0.2,0.25
-FOODS_3_816_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,56.25,56.25,0.175,True,4.2837,4.2837,0.2611,9.686,,0.2,0.25
-HOBBIES_1_008_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,59.25,59.25,0.336,True,8.5358,8.5358,3.5381,11.6702,,0.42,0.5
-HOBBIES_1_015_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.7,0.7,0.0,-1.3238,0,38.0,38.0,0.49,True,7.9286,7.9286,4.2999,12.3203,,0.68,0.72
-HOBBIES_1_234_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.3,0.3,0.0,-1.3238,0,162.0,162.0,0.21,True,14.5241,14.5241,7.8662,20.4757,,0.3,0.3
-HOBBIES_1_254_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.7,0.7,0.0,-1.3238,0,103.75,103.75,0.49,True,21.8314,21.8314,12.9059,31.1509,,0.68,0.72
-HOBBIES_1_256_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,31.75,31.75,0.336,True,4.5382,4.5382,2.4192,7.2012,,0.42,0.5
-HOBBIES_1_268_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,91.0,91.0,0.336,True,13.2799,13.2799,7.3357,20.962,,0.42,0.5
-HOBBIES_1_268_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,26.25,26.25,0.336,True,3.8789,3.8789,2.2904,5.5678,,0.42,0.5
-HOBBIES_1_341_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,26.75,26.75,0.336,True,3.8965,3.8965,2.1041,5.9995,,0.42,0.5
-HOBBIES_1_348_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,46.25,46.25,0.336,True,6.7957,6.7957,3.2511,11.6403,,0.42,0.5
-HOBBIES_1_348_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,37.5,37.5,0.336,True,5.3718,5.3718,2.6907,8.2596,,0.39,0.5
-HOBBIES_1_371_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,76.5,76.5,0.336,True,11.0203,11.0203,5.599,15.2501,,0.42,0.5
-HOBBIES_1_371_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,42.25,42.25,0.336,True,6.1037,6.1037,3.6789,8.0873,,0.42,0.5
-HOUSEHOLD_1_019_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,113.5,113.5,0.679,True,32.8877,32.8877,23.3589,43.6585,,0.97,0.98
-HOUSEHOLD_1_040_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,4.94,4.94,0.0,-1.4477,0,57.25,57.25,3.458,True,84.8959,84.8959,65.0733,103.6189,,3.97,4.94
-HOUSEHOLD_1_083_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,50.0,50.0,0.679,True,14.3957,14.3957,9.0922,20.3524,,0.97,0.98
-HOUSEHOLD_1_083_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,47.0,47.0,0.679,True,13.7462,13.7462,8.5726,21.551,,0.97,0.98
-HOUSEHOLD_1_083_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,39.5,39.5,0.679,True,11.5411,11.5411,8.1256,16.0506,,0.97,0.98
-HOUSEHOLD_1_083_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,38.5,38.5,0.679,True,11.2553,11.2553,7.1697,15.1496,,0.97,0.98
-HOUSEHOLD_1_110_CA_3_validation,HOUSEHOLD_1,raise,limited by price history,3.97,4.14,0.0428,-1.408,1,135.0,127.2609,2.779,True,160.3301,172.5131,141.6651,202.661,0.9715,3.5,3.97
-HOUSEHOLD_1_110_WI_2_validation,HOUSEHOLD_1,raise,limited by price history,3.97,4.14,0.0428,-1.408,1,172.25,162.3755,2.779,True,206.0779,221.9928,163.7897,295.5739,0.9685,3.5,3.97
-HOUSEHOLD_1_114_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,23.25,23.25,0.679,True,6.7998,6.7998,0.7247,11.9257,,0.97,0.97
-HOUSEHOLD_1_118_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,162.75,162.75,0.679,True,47.1727,47.1727,37.2023,55.9279,,0.97,0.97
-HOUSEHOLD_1_118_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,45.0,45.0,0.679,True,13.1514,13.1514,9.9535,17.4187,,0.97,0.97
-HOUSEHOLD_1_151_CA_3_validation,HOUSEHOLD_1,hold,possible stockout,0.5,0.5,0.0,-1.3611,1,0.0,0.0,0.35,True,0.0,0.0,0.0,0.0,,0.5,0.93
-HOUSEHOLD_1_173_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,88.75,88.75,0.679,True,26.0775,26.0775,14.9484,39.2699,,0.97,0.97
-HOUSEHOLD_1_179_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,46.75,46.75,0.686,True,14.0919,14.0919,6.0052,20.5351,,0.84,0.98
-HOUSEHOLD_1_198_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,85.0,85.0,0.679,True,24.8745,24.8745,16.4518,35.114,,0.97,0.98
-HOUSEHOLD_1_234_CA_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,45.0,45.0,0.679,True,13.0799,13.0799,9.4983,17.8921,,0.97,0.97
-HOUSEHOLD_1_234_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,53.25,53.25,0.679,True,15.4005,15.4005,9.7241,20.6283,,0.97,0.97
-HOUSEHOLD_1_234_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,77.5,77.5,0.679,True,22.4775,22.4775,14.5139,32.307,,0.97,0.97
-HOUSEHOLD_1_234_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,17.75,17.75,0.679,True,5.1982,5.1982,2.387,7.3939,,0.97,0.97
-HOUSEHOLD_1_272_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,9.97,9.97,0.0,-1.4477,0,64.25,64.25,6.979,True,195.1191,195.1191,2.5497,304.7452,,8.94,9.97
-HOUSEHOLD_1_277_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,64.25,64.25,0.679,True,18.6871,18.6871,11.2342,26.3317,,0.97,0.98
-HOUSEHOLD_1_303_CA_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,56.25,56.25,0.686,True,16.4215,16.4215,7.6606,23.2313,,0.94,0.98
-HOUSEHOLD_1_303_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,84.75,84.75,0.686,True,25.1109,25.1109,9.9593,41.4303,,0.84,0.98
-HOUSEHOLD_1_303_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,53.75,53.75,0.658,True,15.4018,15.4018,1.0643,30.5183,,0.94,0.94
-HOUSEHOLD_1_327_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,62.5,62.5,0.686,True,18.7799,18.7799,10.3348,27.7433,,0.84,0.98
-HOUSEHOLD_1_327_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,28.0,28.0,0.658,True,8.1111,8.1111,3.0846,16.5592,,0.94,0.94
-HOUSEHOLD_1_327_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,48.75,48.75,0.658,True,13.5471,13.5471,0.8166,27.9654,,0.94,0.94
-HOUSEHOLD_1_334_CA_3_validation,HOUSEHOLD_1,raise,limited by price history,0.97,1.0,0.0309,-1.4532,1,161.25,154.2684,0.679,True,47.1201,49.6737,35.2629,64.1836,0.971,0.97,0.98
-HOUSEHOLD_1_334_TX_1_validation,HOUSEHOLD_1,raise,limited by price history,0.96,1.0,0.0417,-1.4532,1,74.25,69.9735,0.672,True,21.3905,22.9368,13.7075,32.0738,0.967,0.96,0.98
-HOUSEHOLD_1_334_TX_2_validation,HOUSEHOLD_1,raise,limited by price history,0.96,1.0,0.0417,-1.4532,1,103.75,97.7745,0.672,True,29.5349,31.6953,17.0275,48.6483,0.975,0.96,0.98
-HOUSEHOLD_1_334_TX_3_validation,HOUSEHOLD_1,raise,limited by price history,0.96,1.0,0.0417,-1.4532,1,76.25,71.8583,0.672,True,22.1763,23.7505,12.9487,36.8044,0.9725,0.96,0.98
-HOUSEHOLD_1_334_WI_2_validation,HOUSEHOLD_1,raise,limited by price history,0.97,1.0,0.0309,-1.4532,1,149.75,143.2663,0.679,True,43.6497,46.0996,29.6577,66.2957,0.9795,0.97,0.98
-HOUSEHOLD_1_339_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,83.75,83.75,0.679,True,24.2315,24.2315,15.8314,32.5474,,0.97,0.98
-HOUSEHOLD_1_351_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,81.25,81.25,0.679,True,23.8057,23.8057,15.8857,31.538,,0.97,0.98
-HOUSEHOLD_1_373_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,3.42,3.42,0.0,-1.4477,0,52.75,52.75,2.394,True,54.448,54.448,37.0311,74.1431,,3.22,3.42
-HOUSEHOLD_1_409_WI_2_validation,HOUSEHOLD_1,hold,not enough evidence,2.94,2.94,0.0,-1.4477,0,86.75,86.75,2.058,True,75.6997,75.6997,48.1859,109.7227,,2.94,3.28
-HOUSEHOLD_1_418_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,143.25,143.25,0.679,True,41.9946,41.9946,22.222,68.82,,0.97,0.98
-HOUSEHOLD_1_427_WI_2_validation,HOUSEHOLD_1,hold,possible stockout,5.96,5.96,0.0,-1.4477,0,0.0,0.0,4.172,True,0.0,0.0,0.0,0.0,,5.96,5.96
-HOUSEHOLD_1_439_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,28.0,28.0,0.686,True,8.4429,8.4429,4.409,12.3679,,0.94,0.98
-HOUSEHOLD_1_441_WI_3_validation,HOUSEHOLD_1,raise,limited by volume floor,2.77,2.97,0.0722,-1.4839,1,40.75,36.745,1.939,True,33.2555,37.2116,11.6989,58.7052,0.9619,2.77,2.97
-HOUSEHOLD_1_447_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,133.25,133.25,0.679,True,38.9383,38.9383,26.0599,49.7811,,0.97,0.98
-HOUSEHOLD_1_459_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,190.0,190.0,0.679,True,55.367,55.367,40.9203,76.2712,,0.97,0.98
-HOUSEHOLD_1_459_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.96,0.96,0.0,-1.4477,0,18.5,18.5,0.672,True,5.342,5.342,1.5817,8.8846,,0.96,0.98
-HOUSEHOLD_1_459_WI_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,205.5,205.5,0.679,True,58.8968,58.8968,36.7002,81.4699,,0.97,0.98
-HOUSEHOLD_1_465_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,204.5,204.5,0.679,True,60.3861,60.3861,36.2827,86.2361,,0.97,0.98
-HOUSEHOLD_1_474_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,74.5,74.5,0.679,True,21.856,21.856,10.9429,31.943,,0.97,0.97
-HOUSEHOLD_1_506_CA_3_validation,HOUSEHOLD_1,raise,limited by price history,3.88,4.07,0.049,-1.7235,1,63.25,58.2473,2.716,True,73.5661,78.8591,54.3399,107.945,0.943,3.17,3.88
-HOUSEHOLD_1_521_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,63.0,63.0,0.686,True,18.5103,18.5103,8.6523,29.4754,,0.84,0.98
-HOUSEHOLD_1_521_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,49.25,49.25,0.658,True,14.0726,14.0726,4.4759,24.6299,,0.94,0.94
-HOUSEHOLD_1_521_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,48.5,48.5,0.658,True,13.5269,13.5269,4.1544,27.1644,,0.94,0.94
-HOUSEHOLD_1_521_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,53.25,53.25,0.658,True,14.8889,14.8889,6.7895,27.6025,,0.94,0.97
-HOUSEHOLD_1_535_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,6.97,6.97,0.0,-1.4477,0,133.75,133.75,4.879,True,278.1232,278.1232,200.7444,324.2971,,5.97,6.97
+id,dept_id,action,reason,current_price,price,price_change,elasticity,price_changes_seen,baseline_units,expected_units,unit_cost,cost_assumed,profit_now,profit_expected,profit_low,profit_high,gain_probability,history_min,history_max,reference_price
+FOODS_1_004_CA_3_validation,FOODS_1,hold,possible stockout,1.5,1.5,0.0,-0.4797,2,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96,1.96
+FOODS_1_004_WI_2_validation,FOODS_1,hold,possible stockout,1.96,1.96,0.0,-0.4797,2,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96,1.96
+FOODS_1_012_CA_2_validation,FOODS_1,hold,not enough evidence,5.64,5.64,0.0,-0.8505,0,102.0,102.0,3.892,True,178.8793,178.8793,120.1227,230.7187,,5.09,6.08,5.56
+FOODS_1_018_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,58.25,58.25,0.686,True,17.1419,17.1419,8.4015,27.1997,,0.98,1.0,0.98
+FOODS_1_032_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,10.0,10.0,0.686,True,2.9086,2.9086,0.9943,4.8237,,0.98,1.0,0.98
+FOODS_1_032_TX_2_validation,FOODS_1,hold,not enough evidence,0.94,0.94,0.0,-0.8505,0,30.0,30.0,0.658,True,8.283,8.283,3.3862,14.5789,,0.92,0.98,0.94
+FOODS_1_032_WI_3_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,41.75,41.75,0.686,True,12.4996,12.4996,4.4173,18.9978,,0.98,1.0,0.98
+FOODS_1_043_CA_2_validation,FOODS_1,hold,possible stockout,1.96,1.96,0.0,-0.8505,0,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96,1.96
+FOODS_1_043_CA_3_validation,FOODS_1,hold,possible stockout,1.96,1.96,0.0,-0.8505,0,0.0,0.0,1.372,True,0.0,0.0,0.0,0.0,,1.5,1.96,1.96
+FOODS_1_046_TX_2_validation,FOODS_1,raise,limited by price history,0.94,1.0,0.0638,-0.9139,1,55.75,52.6851,0.658,True,15.8696,18.1721,7.2622,30.7232,0.9948,0.92,0.98,0.94
+FOODS_1_046_WI_2_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.9139,1,28.5,26.9936,0.686,True,8.5092,9.6654,5.1654,14.1058,0.996,0.98,1.0,0.98
+FOODS_1_085_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,62.0,62.0,0.686,True,18.4703,18.4703,11.1975,25.8409,,0.98,1.0,0.98
+FOODS_1_085_WI_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,84.75,84.75,0.686,True,25.4249,25.4249,15.0792,37.5824,,0.98,1.0,0.98
+FOODS_1_085_WI_2_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,86.75,86.75,0.686,True,25.5622,25.5622,15.279,41.71,,0.98,1.0,0.98
+FOODS_1_161_CA_1_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,32.25,32.25,0.686,True,9.4488,9.4488,5.0563,15.7609,,0.98,1.0,0.98
+FOODS_1_204_WI_2_validation,FOODS_1,hold,not enough evidence,0.98,0.98,0.0,-0.8505,0,115.25,115.25,0.686,True,34.7222,34.7222,5.9825,54.8396,,0.98,1.0,0.98
+FOODS_1_218_CA_1_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,60.25,58.2164,0.686,True,17.6738,20.4406,10.9784,30.3831,0.999,0.98,1.0,0.98
+FOODS_1_218_CA_2_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,73.5,71.0192,0.686,True,21.7074,25.1085,11.3057,41.5111,0.9995,0.98,1.0,0.98
+FOODS_1_218_CA_3_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,65.5,63.2892,0.686,True,19.3484,22.3601,11.9667,34.5111,0.9995,0.98,1.0,0.98
+FOODS_1_218_TX_2_validation,FOODS_1,raise,limited by price history,0.94,1.0,0.0638,-0.5778,2,93.25,89.975,0.658,True,26.6369,30.9489,15.8815,51.4225,1.0,0.92,0.98,0.94
+FOODS_1_218_TX_3_validation,FOODS_1,raise,limited by price history,0.94,1.0,0.0638,-0.5778,2,95.5,92.1459,0.658,True,27.0395,31.4384,18.1188,42.6377,0.9995,0.92,0.98,0.94
+FOODS_1_218_WI_2_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,82.75,79.9569,0.686,True,24.31,28.1005,7.1071,45.1719,0.9995,0.98,1.0,0.98
+FOODS_1_218_WI_3_validation,FOODS_1,raise,limited by price history,0.98,1.04,0.0612,-0.5778,2,53.5,51.6942,0.686,True,15.5753,18.0053,9.2038,26.1082,0.9995,0.98,1.0,0.98
+FOODS_2_019_CA_1_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.9704,3,114.75,109.7698,2.394,True,118.0515,130.5435,97.2379,162.8613,0.9985,2.98,3.42,3.42
+FOODS_2_019_CA_3_validation,FOODS_2,raise,limited by price history,3.42,3.6,0.0526,-0.9704,3,66.25,63.033,2.394,True,68.1666,76.2121,57.3514,100.7818,0.998,2.98,3.43,3.42
+FOODS_2_021_CA_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,44.75,42.4198,0.658,True,12.6671,14.5675,6.8604,21.5308,1.0,0.64,0.98,0.94
+FOODS_2_021_TX_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,20.0,18.9586,0.658,True,5.624,6.4593,0.2836,10.6575,0.9995,0.58,0.98,0.94
+FOODS_2_021_TX_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,53.75,50.9512,0.658,True,15.1395,17.4047,10.4079,26.6926,1.0,0.58,0.98,0.94
+FOODS_2_021_WI_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,123.75,117.3062,0.658,True,35.9786,41.3703,20.4032,74.9921,1.0,0.72,0.98,0.94
+FOODS_2_021_WI_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-0.8642,4,43.5,41.2349,0.658,True,12.1687,13.9694,5.1227,26.3116,1.0,0.64,0.98,0.94
+FOODS_2_128_CA_3_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,30.75,28.4071,0.658,True,8.5795,9.6211,2.21,13.894,0.998,0.64,0.98,0.94
+FOODS_2_128_TX_2_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,36.75,33.9499,0.658,True,10.3648,11.6025,6.8811,16.5763,0.9969,0.58,0.98,0.94
+FOODS_2_128_TX_3_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,61.25,56.5832,0.658,True,17.2592,19.3637,12.5189,27.8759,0.9979,0.58,0.98,0.94
+FOODS_2_128_WI_2_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,191.5,176.9091,0.658,True,54.1272,60.6977,0.0,122.0877,0.9976,0.72,0.98,0.94
+FOODS_2_128_WI_3_validation,FOODS_2,raise,limited by volume floor,0.94,1.0,0.0638,-1.2808,3,51.25,47.3451,0.658,True,14.5565,16.2979,5.7257,28.0699,0.9963,0.64,0.98,0.94
+FOODS_2_181_CA_3_validation,FOODS_2,raise,limited by price history,2.0,2.18,0.09,-1.0114,2,75.0,68.7397,1.4,True,44.9321,53.5998,37.4707,72.0111,0.998,1.97,2.08,2.0
+FOODS_2_181_TX_1_validation,FOODS_2,raise,limited by max weekly change,1.78,1.94,0.0899,-1.0114,2,143.0,131.0773,1.246,True,75.9596,90.2891,46.5056,133.9597,1.0,1.76,2.0,1.78
+FOODS_2_181_TX_2_validation,FOODS_2,raise,limited by max weekly change,1.78,1.94,0.0899,-1.0114,2,57.25,52.4768,1.246,True,30.4134,36.29,22.9139,47.4225,0.9985,1.76,2.0,1.78
+FOODS_2_181_TX_3_validation,FOODS_2,raise,limited by max weekly change,1.78,1.94,0.0899,-1.0114,2,55.75,51.1018,1.246,True,30.0246,35.8764,24.7363,47.9039,0.999,1.76,2.0,1.78
+FOODS_2_197_CA_1_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.9751,4,139.75,133.6565,2.394,True,143.4871,158.5679,112.3884,209.1211,0.9975,2.98,3.42,3.42
+FOODS_2_197_CA_3_validation,FOODS_2,raise,limited by price history,3.42,3.6,0.0526,-0.9751,4,73.25,69.6766,2.394,True,75.003,83.779,61.048,113.0615,0.999,2.98,3.43,3.42
+FOODS_2_244_CA_1_validation,FOODS_2,raise,limited by price history,5.94,6.2,0.0438,-1.0815,1,39.5,37.7116,4.158,True,70.7246,77.3668,46.4896,118.4386,0.9985,5.48,5.94,5.94
+FOODS_2_244_CA_3_validation,FOODS_2,raise,limited by price history,5.94,6.2,0.0438,-1.0815,1,70.5,67.3081,4.158,True,125.9067,137.5764,83.0998,224.4613,0.9975,5.28,5.94,5.94
+FOODS_2_276_CA_1_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.948,7,81.0,77.5639,2.394,True,83.0648,91.9154,60.3827,123.6259,0.9995,2.98,3.42,3.42
+FOODS_2_276_CA_3_validation,FOODS_2,raise,limited by price history,3.42,3.6,0.0526,-0.948,7,61.5,58.5809,2.394,True,63.3227,70.8109,47.3953,99.2147,0.999,2.98,3.43,3.42
+FOODS_2_276_TX_3_validation,FOODS_2,raise,limited by yearly drift,2.98,3.14,0.0537,-0.948,7,42.5,40.4441,2.016,True,40.9096,45.3781,31.345,67.1463,0.999,2.88,3.28,2.88
+FOODS_2_276_WI_3_validation,FOODS_2,raise,limited by price history,3.42,3.58,0.0468,-0.948,7,41.75,39.9789,2.394,True,42.4813,46.9793,28.3232,69.9697,1.0,2.67,3.42,3.42
+FOODS_2_326_TX_1_validation,FOODS_2,hold,not enough evidence,0.84,0.84,0.0,-1.1029,0,54.0,54.0,0.588,True,13.5356,13.5356,7.4835,20.7404,,0.84,0.92,0.84
+FOODS_2_326_TX_2_validation,FOODS_2,hold,not enough evidence,0.84,0.84,0.0,-1.1029,0,36.5,36.5,0.588,True,9.3779,9.3779,5.3726,14.7147,,0.84,0.92,0.84
+FOODS_2_326_WI_2_validation,FOODS_2,hold,not enough evidence,1.0,1.0,0.0,-1.1029,0,304.75,304.75,0.7,True,92.0493,92.0493,59.449,148.3201,,0.94,1.0,1.0
+FOODS_2_326_WI_3_validation,FOODS_2,hold,not enough evidence,1.0,1.0,0.0,-1.1029,0,100.75,100.75,0.7,True,30.2473,30.2473,18.707,39.3886,,0.94,1.0,1.0
+FOODS_2_347_CA_1_validation,FOODS_2,hold,already at limit: yearly drift,2.24,2.24,0.0,-1.3322,1,68.75,68.75,1.4,True,57.7148,57.7148,37.7096,78.0961,,1.97,2.24,2.0
+FOODS_2_347_CA_3_validation,FOODS_2,hold,already at limit: yearly drift,2.24,2.24,0.0,-1.3322,1,83.0,83.0,1.4,True,70.0486,70.0486,52.6851,89.2294,,1.97,2.24,2.0
+FOODS_2_360_CA_1_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,63.5,59.4381,0.658,True,17.9175,20.3301,12.0036,29.5798,1.0,0.64,0.98,0.94
+FOODS_2_360_CA_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,131.75,123.3223,0.658,True,37.2663,42.2942,22.7485,61.739,1.0,0.64,0.98,0.94
+FOODS_2_360_TX_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,79.25,74.1806,0.658,True,22.1089,25.0885,11.2655,35.0195,1.0,0.58,0.98,0.94
+FOODS_2_360_TX_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,116.5,109.0478,0.658,True,33.0374,37.5122,22.1309,55.0299,1.0,0.58,0.98,0.94
+FOODS_2_360_WI_1_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,119.0,111.3879,0.658,True,33.3592,37.8899,23.0826,52.9693,0.9995,0.64,0.98,0.94
+FOODS_2_360_WI_2_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,465.5,435.7232,0.658,True,133.717,151.6463,70.2378,238.7657,1.0,0.64,0.98,0.94
+FOODS_2_360_WI_3_validation,FOODS_2,raise,limited by price history,0.94,1.0,0.0638,-1.0684,4,156.5,146.4891,0.658,True,43.6947,49.6032,21.3585,78.9553,1.0,0.64,0.98,0.94
+FOODS_2_371_CA_3_validation,FOODS_2,raise,limited by volume floor,2.0,2.14,0.07,-1.3025,1,44.5,40.7463,1.4,True,26.5587,29.9751,22.7113,38.9581,0.996,1.97,2.28,2.0
+FOODS_3_007_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5426,1,60.25,60.25,0.14,True,6.6201,6.6201,2.9555,11.8059,,0.2,0.25,0.2
+FOODS_3_007_TX_1_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5426,1,17.0,17.0,0.14,True,1.8614,1.8614,0.73,2.6994,,0.05,0.25,0.2
+FOODS_3_007_TX_2_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5426,1,64.0,64.0,0.14,True,7.1426,7.1426,2.6065,10.7474,,0.05,0.25,0.2
+FOODS_3_007_WI_2_validation,FOODS_3,hold,recent price change,0.25,0.25,0.0,-1.5426,1,220.0,220.0,0.14,True,24.114,24.114,11.621,41.7431,,0.2,0.25,0.2
+FOODS_3_007_WI_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5426,1,103.25,103.25,0.14,True,11.15,11.15,3.0372,19.0809,,0.2,0.25,0.2
+FOODS_3_030_CA_1_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.6983,3,59.25,55.3832,1.036,True,26.0426,27.6569,0.0,50.5277,0.9918,1.0,1.48,1.48
+FOODS_3_030_TX_1_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.6983,3,57.75,54.0288,0.966,True,16.5726,18.2506,10.611,26.1523,1.0,0.88,1.38,1.38
+FOODS_3_030_TX_2_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.6983,3,133.5,124.8977,0.966,True,37.5862,41.3595,30.1814,52.9567,1.0,0.88,1.38,1.38
+FOODS_3_030_TX_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.6983,3,134.25,125.5994,0.966,True,37.9885,41.8107,29.0188,54.2408,1.0,0.88,1.38,1.38
+FOODS_3_042_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6269,3,96.5,91.145,1.176,True,48.5647,51.3316,40.1459,61.9859,0.9945,1.48,1.68,1.68
+FOODS_3_042_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6269,3,64.75,61.1569,1.176,True,32.4261,34.2958,25.4341,42.9455,0.9965,1.48,1.68,1.68
+FOODS_3_064_CA_1_validation,FOODS_3,hold,not enough evidence,1.18,1.18,0.0,-1.7711,0,182.75,182.75,0.826,True,64.7102,64.7102,52.0451,81.7199,,1.0,1.48,1.18
+FOODS_3_080_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,129.75,122.2687,1.176,True,65.0187,68.5987,57.1597,84.8964,0.993,1.48,1.68,1.68
+FOODS_3_080_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,99.75,93.9984,1.176,True,50.2759,53.0138,38.7478,65.3213,0.993,1.48,1.68,1.68
+FOODS_3_080_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,91.25,85.9886,1.176,True,45.8995,48.4109,41.2446,56.6659,0.997,1.48,1.68,1.68
+FOODS_3_080_CA_4_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,48.75,45.9391,1.176,True,24.7003,26.0368,17.0779,34.7817,0.9925,1.48,1.68,1.68
+FOODS_3_080_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,40.25,37.9292,1.176,True,20.5155,21.6413,16.2804,27.1584,0.994,1.48,1.68,1.68
+FOODS_3_080_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,111.75,105.3065,1.176,True,56.094,59.1595,48.4008,70.9737,0.993,1.48,1.68,1.68
+FOODS_3_080_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,60.0,56.5404,1.176,True,30.3135,31.9594,24.6585,39.1548,0.9945,1.48,1.68,1.68
+FOODS_3_080_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,80.25,75.6228,1.176,True,40.4806,42.666,31.8189,53.6891,0.9935,1.48,1.68,1.68
+FOODS_3_080_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6924,3,56.75,53.4778,1.176,True,28.6585,30.2393,22.6569,37.5931,0.995,1.48,1.68,1.68
+FOODS_3_086_CA_3_validation,FOODS_3,hold,already at limit: volume floor,1.0,1.0,0.0,-2.8353,1,92.0,92.0,0.7,True,27.1522,27.1522,13.6641,45.1646,,1.0,1.28,1.0
+FOODS_3_086_WI_3_validation,FOODS_3,hold,already at limit: volume floor,1.0,1.0,0.0,-2.8353,1,182.0,182.0,0.7,True,56.3432,56.3432,33.1733,76.5851,,1.0,1.48,1.0
+FOODS_3_090_CA_1_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.1021,11,355.75,337.7555,1.05,True,193.971,197.5654,63.8958,259.7233,0.9901,1.0,1.6,1.5
+FOODS_3_090_CA_2_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.1021,11,339.75,322.5648,1.05,True,185.6765,189.0447,0.0,258.0932,0.9858,1.0,1.6,1.5
+FOODS_3_090_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,1.6,1.6,0.0,-2.1021,11,772.5,772.5,1.036,True,427.9319,427.9319,8.672,624.0071,,1.0,1.6,1.48
+FOODS_3_090_CA_4_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.1021,11,186.5,177.0665,1.05,True,104.0864,105.9798,28.4578,139.228,0.9884,1.0,1.6,1.5
+FOODS_3_090_TX_1_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.1021,11,361.5,328.4501,1.05,True,162.136,170.2166,0.0,232.9735,1.0,0.99,1.5,1.5
+FOODS_3_090_TX_2_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.1021,11,432.0,392.5047,1.05,True,194.7034,204.4744,71.0194,283.7165,1.0,1.0,1.5,1.5
+FOODS_3_090_TX_3_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.1021,11,430.75,391.369,1.05,True,193.4069,203.0085,0.0,271.9505,1.0,1.0,1.5,1.5
+FOODS_3_090_WI_1_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.1021,11,149.75,136.9346,0.966,True,62.6387,65.584,25.7438,92.4176,1.0,1.0,1.48,1.38
+FOODS_3_090_WI_2_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.1021,11,196.25,179.4552,0.966,True,82.4039,86.3088,39.5275,117.5568,0.9994,1.0,1.48,1.38
+FOODS_3_090_WI_3_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.1021,11,564.5,516.1908,0.966,True,235.2536,246.3148,87.3867,336.5067,1.0,1.0,1.48,1.38
+FOODS_3_093_TX_1_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,26.5,26.5,1.344,True,14.1211,14.1211,9.3636,17.2998,,1.88,1.97,1.92
+FOODS_3_099_CA_1_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,101.0,93.1323,1.75,True,81.7966,86.6084,66.4193,107.6812,0.98,2.38,2.56,2.5
+FOODS_3_099_CA_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,79.25,73.0766,1.75,True,63.9561,67.8237,53.7855,82.5929,0.9735,2.38,2.56,2.5
+FOODS_3_099_TX_1_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,69.0,63.625,1.75,True,56.1263,59.441,41.4254,79.573,0.9815,2.38,2.56,2.5
+FOODS_3_099_TX_2_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,104.75,96.5902,1.75,True,86.1752,91.263,62.0384,129.1311,0.981,2.38,2.56,2.5
+FOODS_3_099_TX_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,63.75,58.784,1.75,True,51.992,55.1065,38.7363,71.6901,0.9799,2.38,2.56,2.5
+FOODS_3_099_WI_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7704,2,67.5,62.2419,1.75,True,54.5526,57.7413,39.3523,74.0674,0.9765,2.38,2.56,2.5
+FOODS_3_107_CA_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.64,0.0645,-1.6412,1,67.25,60.6917,1.736,True,49.9554,54.7758,43.4224,68.5645,0.991,2.28,2.68,2.48
+FOODS_3_109_CA_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,26.75,26.75,0.7,True,8.0246,8.0246,5.1033,13.1578,,1.0,1.0,1.0
+FOODS_3_109_TX_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,33.25,33.25,0.7,True,10.1178,10.1178,5.8353,15.7716,,0.88,1.0,1.0
+FOODS_3_109_TX_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,43.0,43.0,0.7,True,12.8892,12.8892,6.1694,21.7429,,1.0,1.0,1.0
+FOODS_3_109_WI_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,88.0,88.0,0.7,True,25.8621,25.8621,11.1279,43.0139,,1.0,1.0,1.0
+FOODS_3_109_WI_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,135.0,135.0,0.7,True,39.6168,39.6168,19.5265,68.0585,,1.0,1.0,1.0
+FOODS_3_117_TX_1_validation,FOODS_3,hold,possible stockout,1.88,1.88,0.0,-1.7711,0,8.25,8.25,1.344,True,4.3909,4.3909,2.4979,6.4079,,1.88,1.97,1.92
+FOODS_3_117_TX_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,29.0,29.0,1.344,True,15.491,15.491,7.8033,20.219,,1.88,1.97,1.92
+FOODS_3_120_CA_1_validation,FOODS_3,hold,not enough evidence,4.98,4.98,0.0,-1.7711,0,267.75,267.75,3.486,True,399.4465,399.4465,145.2934,626.1961,,4.98,4.98,4.98
+FOODS_3_120_CA_3_validation,FOODS_3,hold,not enough evidence,4.98,4.98,0.0,-1.7711,0,469.25,469.25,3.486,True,701.7107,701.7107,475.8562,917.6754,,3.98,4.98,4.98
+FOODS_3_120_WI_3_validation,FOODS_3,hold,not enough evidence,4.98,4.98,0.0,-1.7711,0,238.25,238.25,3.486,True,358.6032,358.6032,279.0712,446.6662,,4.98,4.98,4.98
+FOODS_3_133_CA_3_validation,FOODS_3,hold,not enough evidence,0.8,0.8,0.0,-1.7711,0,51.25,51.25,0.56,True,12.2957,12.2957,7.3084,17.5267,,0.78,0.88,0.8
+FOODS_3_134_WI_2_validation,FOODS_3,raise,limited by price history,6.98,7.3,0.0458,-1.7906,1,188.25,173.7307,4.886,True,388.287,413.6319,169.7947,714.9482,0.9894,6.48,6.98,6.98
+FOODS_3_136_TX_1_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.847,3,51.5,47.136,3.136,True,67.5884,72.0832,0.0,105.7959,0.985,2.4,4.48,4.48
+FOODS_3_150_CA_3_validation,FOODS_3,raise,limited by volume floor,1.98,2.08,0.0505,-2.0056,2,64.75,58.6575,1.386,True,38.3766,40.5806,30.796,51.1236,0.9775,1.97,2.28,1.98
+FOODS_3_150_TX_1_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,72.0,64.8921,1.344,True,38.4384,41.1294,19.621,59.5343,0.988,1.88,1.97,1.92
+FOODS_3_150_TX_2_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,54.5,49.1197,1.344,True,29.5733,31.6528,23.561,43.4127,0.9915,1.88,1.97,1.92
+FOODS_3_150_TX_3_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,77.5,69.8492,1.575,True,23.8812,28.5747,18.331,40.5975,1.0,1.88,2.28,2.25
+FOODS_3_150_WI_2_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,153.0,137.8958,1.526,True,54.2908,62.7742,41.8023,90.1356,1.0,1.88,2.28,2.18
+FOODS_3_150_WI_3_validation,FOODS_3,raise,limited by volume floor,1.88,1.98,0.0532,-2.0056,2,86.75,78.186,1.526,True,30.9134,35.7498,19.4008,54.9067,1.0,1.88,2.28,2.18
+FOODS_3_154_TX_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,25.75,25.75,2.086,True,23.7428,23.7428,3.5095,56.1255,,2.98,2.98,2.98
+FOODS_3_154_WI_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,170.5,170.5,2.086,True,151.6782,151.6782,39.1193,305.882,,2.98,2.98,2.98
+FOODS_3_154_WI_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,80.0,80.0,2.086,True,72.2829,72.2829,38.7936,113.8368,,2.98,2.98,2.98
+FOODS_3_202_CA_1_validation,FOODS_3,raise,limited by price history,4.68,4.9,0.047,-1.8992,8,113.0,103.5594,3.206,True,166.2722,175.3279,0.0,241.6485,0.9718,3.98,4.68,4.58
+FOODS_3_202_CA_3_validation,FOODS_3,raise,limited by price history,4.68,4.9,0.047,-1.8992,8,181.5,166.3365,3.206,True,269.4029,284.2329,24.9209,412.8158,0.975,3.0,4.68,4.58
+FOODS_3_202_CA_4_validation,FOODS_3,raise,limited by price history,4.68,4.9,0.047,-1.8992,8,94.75,86.8341,3.206,True,140.331,147.9651,0.0,219.4208,0.9742,3.98,4.68,4.58
+FOODS_3_202_TX_1_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.8992,8,179.75,164.1075,3.136,True,241.4856,256.9008,0.0,361.1398,0.9787,2.0,4.48,4.48
+FOODS_3_202_TX_2_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.8992,8,133.75,122.1106,3.136,True,181.1159,192.4692,1.3827,299.624,0.9847,2.0,4.48,4.48
+FOODS_3_202_TX_3_validation,FOODS_3,raise,limited by price history,4.48,4.7,0.0491,-1.8992,8,208.75,190.5838,3.136,True,282.62,300.2273,0.0,397.0295,0.9821,2.4,4.48,4.48
+FOODS_3_202_WI_3_validation,FOODS_3,raise,limited by price history,4.44,4.64,0.045,-1.8992,8,140.75,129.4517,3.108,True,186.5565,197.4206,1.6803,267.0803,0.9758,3.94,4.44,4.44
+FOODS_3_219_WI_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.7144,1,68.75,64.222,1.036,True,30.9257,32.81,0.0,44.1887,0.9913,1.0,1.48,1.48
+FOODS_3_226_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,44.5,42.0505,1.176,True,22.5742,23.8544,17.8034,31.6056,0.9955,1.48,1.68,1.68
+FOODS_3_226_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,113.5,107.2524,1.176,True,56.92,60.1984,46.2113,73.2393,0.996,1.48,1.68,1.68
+FOODS_3_226_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,84.5,79.8487,1.176,True,42.4728,44.9452,36.3517,53.2381,0.9915,1.48,1.68,1.68
+FOODS_3_226_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,95.5,90.2432,1.176,True,48.2444,51.0013,38.0058,66.3676,0.995,1.48,1.68,1.68
+FOODS_3_226_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,255.5,241.4361,1.176,True,128.8279,136.2248,112.1096,164.7874,0.995,1.48,1.68,1.68
+FOODS_3_226_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,314.0,296.716,1.176,True,158.4143,167.5394,134.1529,199.8321,0.9945,1.48,1.68,1.68
+FOODS_3_226_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6134,3,321.25,303.5669,1.176,True,162.4276,171.8345,143.5534,209.7377,0.997,1.48,1.68,1.68
+FOODS_3_227_TX_2_validation,FOODS_3,raise,limited by volume floor,2.68,2.84,0.0597,-1.6574,1,58.5,53.1395,1.876,True,46.8446,51.0603,31.5131,71.344,0.9877,2.48,2.72,2.68
+FOODS_3_228_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,46.25,43.7449,1.176,True,23.2737,24.6321,18.5586,30.9447,0.996,1.48,1.68,1.68
+FOODS_3_228_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,51.0,48.2376,1.176,True,25.6146,27.1122,18.0642,33.3392,0.994,1.48,1.68,1.68
+FOODS_3_228_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,51.5,48.7105,1.176,True,25.9859,27.501,19.496,34.6995,0.993,1.48,1.68,1.68
+FOODS_3_228_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,77.25,73.0658,1.176,True,39.0404,41.3481,31.8807,51.4918,0.9955,1.48,1.68,1.68
+FOODS_3_228_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5869,3,38.0,35.9418,1.176,True,19.2586,20.3881,14.6218,28.7313,0.9955,1.48,1.68,1.68
+FOODS_3_234_CA_1_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,42.75,42.75,0.14,True,4.6324,4.6324,0.0,9.3219,,0.2,0.25,0.2
+FOODS_3_234_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,80.0,80.0,0.14,True,8.8381,8.8381,4.9185,15.0105,,0.2,0.25,0.2
+FOODS_3_234_TX_1_validation,FOODS_3,hold,recent price change,0.25,0.25,0.0,-1.7711,0,28.75,28.75,0.14,True,3.2108,3.2108,0.8522,4.9306,,0.05,0.25,0.2
+FOODS_3_234_TX_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,95.5,95.5,0.14,True,10.7425,10.7425,0.0,23.2463,,0.05,0.25,0.2
+FOODS_3_234_TX_3_validation,FOODS_3,hold,possible stockout,0.25,0.25,0.0,-1.7711,0,0.25,0.25,0.14,True,0.0274,0.0274,0.007,0.041,,0.05,0.25,0.2
+FOODS_3_234_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,64.25,64.25,0.14,True,7.0685,7.0685,3.9184,11.4661,,0.2,0.25,0.2
+FOODS_3_234_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,166.25,166.25,0.14,True,18.3363,18.3363,10.1401,28.9082,,0.2,0.25,0.2
+FOODS_3_245_CA_3_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,42.0,42.0,1.736,True,31.2375,31.2375,17.6674,46.8222,,1.98,2.48,2.48
+FOODS_3_252_CA_1_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,262.75,246.8319,1.106,True,123.9646,131.3259,104.478,160.9052,0.994,1.48,1.58,1.58
+FOODS_3_252_CA_2_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,240.75,226.1647,1.106,True,115.1489,121.8494,88.7616,146.9851,0.9915,1.48,1.58,1.58
+FOODS_3_252_CA_3_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,321.0,301.553,1.106,True,151.7805,160.6691,118.4477,201.8081,0.993,1.48,1.58,1.58
+FOODS_3_252_CA_4_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,117.75,110.6164,1.106,True,55.8481,59.1187,37.2452,87.6924,0.995,1.48,1.58,1.58
+FOODS_3_252_TX_1_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,211.25,198.4519,1.106,True,100.2059,106.15,77.8809,156.0347,0.992,1.48,1.58,1.58
+FOODS_3_252_TX_2_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,343.0,322.2201,1.106,True,163.8927,173.5076,135.2039,217.3725,0.993,1.48,1.58,1.58
+FOODS_3_252_TX_3_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,228.75,214.8917,1.106,True,108.5223,114.901,87.5143,149.6223,0.993,1.48,1.58,1.58
+FOODS_3_252_WI_1_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,48.25,45.3269,1.106,True,22.6611,23.9874,15.3597,33.3665,0.994,1.48,1.58,1.58
+FOODS_3_252_WI_3_validation,FOODS_3,raise,limited by price history,1.58,1.64,0.038,-1.6768,1,131.25,123.2985,1.106,True,61.2822,64.8396,44.1844,89.6071,0.993,1.48,1.58,1.58
+FOODS_3_263_CA_1_validation,FOODS_3,raise,limited by volume floor,2.5,2.64,0.056,-1.6988,1,42.75,38.9706,1.946,True,23.5756,26.9673,16.4067,36.0426,1.0,2.5,2.78,2.78
+FOODS_3_263_CA_3_validation,FOODS_3,raise,limited by volume floor,2.5,2.64,0.056,-1.6988,1,124.75,113.7212,1.75,True,93.6727,101.3497,80.6544,133.4619,0.9895,1.25,2.78,2.5
+FOODS_3_281_CA_1_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,57.75,53.7857,0.966,True,16.3093,17.8769,12.1027,26.1483,1.0,1.0,1.38,1.38
+FOODS_3_281_CA_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,134.25,125.0342,0.966,True,37.6896,41.2645,23.0611,56.1422,1.0,0.84,1.38,1.38
+FOODS_3_281_WI_2_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,101.75,94.7652,0.966,True,29.2363,32.0316,15.602,48.1409,1.0,1.0,1.38,1.38
+FOODS_3_281_WI_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.8132,5,57.25,53.32,0.875,True,21.4962,22.6841,13.7249,30.5741,0.9979,1.0,1.38,1.25
+FOODS_3_282_CA_1_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7434,1,158.0,145.8723,1.75,True,128.2328,135.9829,79.6697,181.8453,0.979,2.5,2.56,2.5
+FOODS_3_282_CA_3_validation,FOODS_3,raise,limited by price history,2.56,2.68,0.0469,-1.7434,1,296.25,273.5107,1.75,True,238.4165,252.652,97.2535,363.2522,0.9765,1.98,2.56,2.5
+FOODS_3_288_CA_3_validation,FOODS_3,hold,not enough evidence,1.5,1.5,0.0,-1.7711,0,244.25,244.25,1.05,True,110.4054,110.4054,56.9983,163.119,,1.18,1.5,1.5
+FOODS_3_288_WI_2_validation,FOODS_3,hold,not enough evidence,1.45,1.45,0.0,-1.7711,0,148.25,148.25,1.015,True,64.6406,64.6406,32.4837,124.5122,,1.45,1.5,1.45
+FOODS_3_295_CA_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,176.75,162.3489,0.56,True,41.6983,44.637,18.5489,67.0215,0.9905,0.78,0.88,0.8
+FOODS_3_295_CA_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,122.75,112.7487,0.56,True,29.8151,31.9837,22.6526,44.0073,0.9916,0.5,0.88,0.8
+FOODS_3_295_TX_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,92.25,84.7337,0.56,True,22.2897,23.9055,12.122,35.5942,0.9917,0.59,0.88,0.8
+FOODS_3_295_WI_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,64.25,59.0151,0.56,True,15.3456,16.4605,7.857,26.2956,0.9911,0.78,0.88,0.8
+FOODS_3_295_WI_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.7419,2,82.25,75.5485,0.56,True,19.768,21.2108,11.7742,29.6478,0.9906,0.78,0.88,0.8
+FOODS_3_313_CA_3_validation,FOODS_3,raise,limited by price history,1.97,2.04,0.0355,-1.8696,1,94.0,88.0598,1.379,True,55.9285,58.5984,40.9887,81.5425,0.9835,1.5,1.97,1.97
+FOODS_3_318_CA_1_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,81.0,75.0605,1.036,True,36.9252,38.8424,0.0,61.9804,0.9954,1.0,1.48,1.48
+FOODS_3_318_CA_2_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,82.5,76.4506,1.036,True,36.3609,38.2578,0.0,61.9996,0.9971,1.0,1.48,1.48
+FOODS_3_318_CA_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,156.75,145.256,1.036,True,69.4838,73.0986,2.3731,121.6517,0.9973,1.0,1.48,1.48
+FOODS_3_318_CA_4_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,68.75,63.7088,1.036,True,30.7387,32.3472,0.0,49.669,0.9959,1.0,1.48,1.48
+FOODS_3_318_TX_2_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,52.75,48.882,1.036,True,23.3033,24.5136,0.0,37.405,0.9959,1.0,1.48,1.48
+FOODS_3_318_TX_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,59.75,55.3687,1.036,True,26.9928,28.3929,1.6374,43.1655,0.9983,1.0,1.48,1.48
+FOODS_3_318_WI_1_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,86.5,80.1572,1.036,True,38.1288,40.1265,0.0,61.1073,0.9972,1.0,1.48,1.48
+FOODS_3_318_WI_2_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,232.5,215.4516,1.036,True,104.4146,109.8789,0.0,156.6667,0.996,1.0,1.48,1.48
+FOODS_3_318_WI_3_validation,FOODS_3,raise,limited by price history,1.48,1.54,0.0405,-1.9163,4,161.75,149.8894,1.036,True,72.4346,76.1917,0.0,112.4445,0.9965,1.0,1.48,1.48
+FOODS_3_319_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.9331,1,9.5,9.5,0.7,True,2.794,2.794,0.0,5.0125,,0.88,1.06,1.0
+FOODS_3_319_CA_2_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.9331,1,12.75,12.75,0.7,True,2.296,2.296,0.0,3.518,,0.88,1.18,1.0
+FOODS_3_319_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.9331,1,18.25,18.25,0.7,True,3.2581,3.2581,0.0395,5.2109,,0.88,1.18,1.0
+FOODS_3_319_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.9331,1,1.25,1.25,0.7,True,0.3783,0.3783,0.104,0.6,,1.0,1.18,1.0
+FOODS_3_319_TX_1_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,1.25,1.25,0.658,True,0.3508,0.3508,0.0,0.7968,,0.66,1.0,0.94
+FOODS_3_319_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,6.5,6.5,0.658,True,1.8462,1.8462,0.0,4.0439,,0.79,1.0,0.94
+FOODS_3_319_TX_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,1.25,1.25,0.658,True,0.3577,0.3577,0.0,0.624,,0.64,1.18,0.94
+FOODS_3_319_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.9331,1,11.25,11.25,0.658,True,3.1717,3.1717,0.0,6.1062,,0.94,1.18,0.94
+FOODS_3_327_CA_3_validation,FOODS_3,raise,limited by price history,3.28,3.44,0.0488,-1.7601,1,14.0,12.8742,2.296,True,13.8791,14.8493,8.7413,21.2949,0.9915,2.98,3.28,3.28
+FOODS_3_329_CA_1_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,92.5,92.5,2.086,True,82.2248,82.2248,40.8035,106.089,,2.98,2.98,2.98
+FOODS_3_329_CA_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,206.75,206.75,2.086,True,183.6391,183.6391,99.0168,245.3229,,1.98,2.98,2.98
+FOODS_3_329_TX_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,122.5,122.5,2.086,True,110.3564,110.3564,68.2311,158.0407,,2.98,2.98,2.98
+FOODS_3_329_WI_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,116.0,116.0,2.086,True,104.4666,104.4666,66.8649,153.8511,,2.98,2.98,2.98
+FOODS_3_329_WI_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,136.0,136.0,2.086,True,122.127,122.127,62.0206,186.3947,,2.98,2.98,2.98
+FOODS_3_348_CA_3_validation,FOODS_3,hold,not enough evidence,0.8,0.8,0.0,-1.7711,0,83.5,83.5,0.56,True,19.9388,19.9388,13.0433,29.5234,,0.68,0.88,0.8
+FOODS_3_351_CA_1_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.4555,3,62.0,56.6602,0.658,True,17.5208,19.3983,12.6736,26.5267,0.9973,0.94,1.18,0.94
+FOODS_3_351_CA_3_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.4555,3,57.5,52.5478,0.658,True,16.1789,17.9504,10.7138,24.6893,0.9995,0.75,1.18,0.94
+FOODS_3_362_CA_1_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,116.5,116.5,1.75,True,94.4307,94.4307,46.1063,134.8857,,2.5,2.56,2.5
+FOODS_3_362_CA_3_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,269.5,269.5,1.75,True,213.3187,213.3187,88.7349,323.4572,,1.98,2.56,2.5
+FOODS_3_362_TX_2_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,82.75,82.75,1.75,True,67.0016,67.0016,21.5203,92.7812,,2.5,2.56,2.5
+FOODS_3_376_CA_1_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,32.75,32.75,0.7,True,9.9278,9.9278,5.6028,13.3367,,1.0,1.0,1.0
+FOODS_3_376_CA_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,40.0,40.0,0.7,True,12.2359,12.2359,5.1709,17.8793,,1.0,1.0,1.0
+FOODS_3_376_TX_1_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,68.75,68.75,0.7,True,20.4591,20.4591,12.4265,32.1804,,1.0,1.0,1.0
+FOODS_3_376_TX_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,67.0,67.0,0.7,True,19.7795,19.7795,12.0753,25.854,,1.0,1.0,1.0
+FOODS_3_376_TX_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,67.5,67.5,0.7,True,19.8226,19.8226,9.9331,35.1711,,1.0,1.0,1.0
+FOODS_3_376_WI_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,287.75,287.75,0.7,True,86.0308,86.0308,44.9741,130.1554,,1.0,1.0,1.0
+FOODS_3_376_WI_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,186.75,186.75,0.7,True,56.5682,56.5682,19.841,102.8646,,1.0,1.0,1.0
+FOODS_3_377_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,61.5,57.8543,1.176,True,31.0036,32.6346,24.0369,42.152,0.9925,1.48,1.68,1.68
+FOODS_3_377_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,85.0,79.9613,1.176,True,42.7602,45.03,37.0109,54.724,0.992,1.48,1.68,1.68
+FOODS_3_377_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,92.0,86.5463,1.176,True,46.612,49.0784,34.5918,60.587,0.9935,1.48,1.68,1.68
+FOODS_3_377_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,187.5,176.3851,1.176,True,94.453,99.4831,83.2875,117.1594,0.9945,1.48,1.68,1.68
+FOODS_3_377_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,293.75,276.3367,1.176,True,148.7383,156.6666,128.181,193.1568,0.9945,1.48,1.68,1.68
+FOODS_3_377_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.7414,3,36.0,33.8659,1.176,True,18.1701,19.1345,13.9552,24.9868,0.9935,1.48,1.68,1.68
+FOODS_3_389_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,54.5,51.3635,1.176,True,27.4323,28.9333,22.0108,38.8478,0.995,1.48,1.68,1.68
+FOODS_3_389_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,127.5,120.1622,1.176,True,64.3411,67.8845,50.5604,86.7947,0.9935,1.48,1.68,1.68
+FOODS_3_389_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,117.25,110.5021,1.176,True,58.69,61.8711,45.6226,79.6533,0.994,1.48,1.68,1.68
+FOODS_3_389_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6891,3,67.25,63.3797,1.176,True,33.7565,35.6332,25.8181,46.2686,0.995,1.48,1.68,1.68
+FOODS_3_404_CA_3_validation,FOODS_3,hold,recent price change,0.88,0.88,0.0,-1.882,1,12.0,12.0,0.7,True,2.1355,2.1355,0.0892,3.6405,,0.88,1.18,1.0
+FOODS_3_404_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.882,1,1.75,1.75,0.658,True,0.5061,0.5061,0.0,0.8094,,0.49,1.0,0.94
+FOODS_3_406_CA_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.8214,1,113.5,103.8489,0.56,True,27.0087,28.8495,13.3874,50.6834,0.9857,0.78,0.88,0.8
+FOODS_3_406_CA_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.8214,1,108.5,99.2741,0.56,True,26.2448,28.0252,17.7165,40.8871,0.9805,0.68,0.88,0.8
+FOODS_3_406_TX_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.8214,1,47.5,43.461,0.56,True,11.3305,12.1133,6.7567,19.0257,0.9884,0.38,0.88,0.8
+FOODS_3_412_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,51.25,51.25,0.14,True,5.6251,5.6251,2.7193,8.7808,,0.2,0.25,0.2
+FOODS_3_412_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,98.5,98.5,0.14,True,10.9007,10.9007,0.3961,17.3151,,0.2,0.25,0.2
+FOODS_3_412_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,68.0,68.0,0.14,True,7.6554,7.6554,1.1234,13.6059,,0.2,0.25,0.2
+FOODS_3_435_WI_1_validation,FOODS_3,raise,limited by volume floor,1.48,1.54,0.0405,-2.2046,3,93.0,85.1988,1.036,True,41.643,43.3016,0.0,73.2511,0.9764,1.0,1.48,1.48
+FOODS_3_435_WI_2_validation,FOODS_3,raise,limited by volume floor,1.48,1.54,0.0405,-2.2046,3,132.75,121.6145,1.036,True,58.8847,61.2542,0.0,94.4584,0.9792,1.0,1.48,1.48
+FOODS_3_435_WI_3_validation,FOODS_3,raise,limited by volume floor,1.48,1.54,0.0405,-2.2046,3,91.25,83.5956,1.036,True,40.3674,41.9958,0.0,61.1358,0.9744,1.0,1.48,1.48
+FOODS_3_444_TX_2_validation,FOODS_3,hold,possible stockout,6.98,6.98,0.0,-1.7711,0,0.0,0.0,4.886,True,0.0,0.0,0.0,0.0,,4.0,6.98,6.98
+FOODS_3_446_CA_2_validation,FOODS_3,raise,limited by price history,1.18,1.2,0.0169,-1.6369,1,32.5,31.618,0.826,True,11.4943,11.81,6.2853,16.9153,0.9984,1.0,1.18,1.18
+FOODS_3_454_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,35.5,35.5,0.14,True,3.7593,3.7593,0.8679,6.6992,,0.2,0.25,0.2
+FOODS_3_454_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,71.25,71.25,0.14,True,7.9333,7.9333,0.0669,15.5467,,0.2,0.25,0.2
+FOODS_3_455_CA_1_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,59.5,59.5,1.736,True,44.2654,44.2654,32.8831,57.1284,,1.98,2.48,2.48
+FOODS_3_455_CA_3_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,48.75,48.75,1.736,True,35.9469,35.9469,17.9019,48.9751,,1.98,2.48,2.48
+FOODS_3_455_TX_1_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,84.75,84.75,1.736,True,63.2954,63.2954,31.2102,105.6866,,1.28,2.48,2.48
+FOODS_3_455_TX_2_validation,FOODS_3,hold,not enough evidence,2.48,2.48,0.0,-1.7711,0,54.5,54.5,1.736,True,40.0683,40.0683,27.3997,54.8245,,0.98,2.48,2.48
+FOODS_3_458_CA_3_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,133.5,122.6916,1.386,True,79.0329,83.7331,61.0302,107.7483,0.9765,1.84,1.98,1.98
+FOODS_3_458_TX_3_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,68.75,63.1839,1.386,True,40.8757,43.2672,26.6867,64.82,0.982,1.84,1.98,1.98
+FOODS_3_458_WI_2_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,98.75,90.755,1.386,True,58.2793,61.7156,45.1089,76.1204,0.982,1.84,1.98,1.98
+FOODS_3_458_WI_3_validation,FOODS_3,raise,limited by price history,1.98,2.07,0.0455,-1.8993,1,89.75,82.4837,1.386,True,53.2888,56.3466,44.8236,66.7534,0.974,1.5,1.98,1.98
+FOODS_3_462_CA_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,47.75,47.75,0.7,True,14.4094,14.4094,8.1605,22.1264,,1.0,1.0,1.0
+FOODS_3_462_TX_1_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,62.75,62.75,0.7,True,18.8014,18.8014,11.9954,25.6464,,1.0,1.0,1.0
+FOODS_3_462_TX_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,59.25,59.25,0.7,True,17.616,17.616,12.3756,23.6765,,1.0,1.0,1.0
+FOODS_3_462_TX_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,37.75,37.75,0.7,True,11.2894,11.2894,6.5377,17.4422,,1.0,1.0,1.0
+FOODS_3_462_WI_2_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,204.75,204.75,0.7,True,62.5895,62.5895,29.6805,103.3436,,1.0,1.0,1.0
+FOODS_3_462_WI_3_validation,FOODS_3,hold,not enough evidence,1.0,1.0,0.0,-1.7711,0,88.25,88.25,0.7,True,27.2669,27.2669,13.4068,41.837,,1.0,1.0,1.0
+FOODS_3_468_CA_3_validation,FOODS_3,raise,limited by price history,1.18,1.2,0.0169,-1.9802,1,32.0,30.9525,0.826,True,11.3292,11.5813,6.5026,15.0768,0.9886,1.0,1.18,1.18
+FOODS_3_473_CA_1_validation,FOODS_3,raise,limited by yearly drift,4.18,4.37,0.0455,-1.7755,1,57.0,52.6743,2.786,True,79.0492,83.0464,62.6455,104.4008,0.9615,3.58,4.18,3.98
+FOODS_3_474_CA_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,46.0,46.0,1.316,True,25.9289,25.9289,11.7728,46.4006,,1.78,1.88,1.88
+FOODS_3_491_CA_1_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.148,7,78.75,74.682,1.05,True,42.9902,43.7316,0.0,60.805,0.9682,1.0,1.6,1.5
+FOODS_3_491_CA_2_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.148,7,66.5,63.0648,1.05,True,37.0266,37.6802,6.4121,56.5311,0.9758,1.0,1.6,1.5
+FOODS_3_491_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,1.6,1.6,0.0,-2.148,7,67.75,67.75,1.036,True,37.6182,37.6182,10.852,55.9359,,1.0,1.6,1.48
+FOODS_3_491_CA_4_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.148,7,62.25,59.0343,1.05,True,34.1568,34.7384,0.0,52.1797,0.9688,1.0,1.6,1.5
+FOODS_3_491_TX_2_validation,FOODS_3,raise,limited by price history,1.5,1.57,0.0467,-2.148,7,46.0,41.7071,1.05,True,20.5912,21.557,0.0,31.8037,0.9961,1.0,1.5,1.5
+FOODS_3_491_WI_1_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.148,7,127.5,116.3612,0.966,True,53.1856,55.5702,0.0,78.1912,0.9972,1.0,1.48,1.38
+FOODS_3_491_WI_3_validation,FOODS_3,raise,limited by volume floor,1.38,1.44,0.0435,-2.148,7,92.5,84.4189,0.966,True,38.3499,40.0886,0.0,57.6551,0.9961,1.0,1.48,1.38
+FOODS_3_498_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.7199,1,62.25,62.25,0.14,True,6.7212,6.7212,3.466,11.9328,,0.2,0.25,0.2
+FOODS_3_498_WI_2_validation,FOODS_3,hold,possible stockout,0.25,0.25,0.0,-1.7199,1,122.5,122.5,0.14,True,13.7205,13.7205,5.7215,23.6989,,0.2,0.25,0.2
+FOODS_3_498_WI_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.7199,1,127.0,127.0,0.14,True,14.0975,14.0975,5.8238,26.7677,,0.2,0.25,0.2
+FOODS_3_499_CA_3_validation,FOODS_3,hold,not enough evidence,2.56,2.56,0.0,-1.7711,0,260.5,260.5,1.75,True,210.3082,210.3082,93.1525,303.5441,,2.5,2.56,2.5
+FOODS_3_501_CA_1_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,192.0,176.8038,0.56,True,46.6033,50.0762,16.2871,89.3716,0.9868,0.78,0.88,0.8
+FOODS_3_501_CA_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,118.25,108.8909,0.56,True,28.1572,30.249,17.5357,38.0906,0.9889,0.78,0.88,0.8
+FOODS_3_501_TX_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,83.25,76.661,0.56,True,19.8644,21.3357,11.8321,32.8897,0.9895,0.38,0.88,0.8
+FOODS_3_501_WI_2_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,48.0,44.201,0.56,True,11.5682,12.432,7.6328,18.3283,0.9896,0.78,0.88,0.8
+FOODS_3_501_WI_3_validation,FOODS_3,raise,limited by volume floor,0.8,0.84,0.05,-1.69,2,60.75,55.9418,0.56,True,14.6483,15.7321,9.6331,21.1324,0.9932,0.78,0.88,0.8
+FOODS_3_516_TX_2_validation,FOODS_3,raise,limited by price history,3.78,3.94,0.0423,-1.4874,1,65.0,61.113,2.646,True,73.7582,79.1031,54.5061,107.5869,0.9975,2.98,3.78,3.78
+FOODS_3_524_CA_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7711,0,3.25,3.25,0.7,True,0.9774,0.9774,0.2956,1.8321,,0.88,1.18,1.0
+FOODS_3_526_CA_3_validation,FOODS_3,hold,not enough evidence,1.98,1.98,0.0,-1.7711,0,42.75,42.75,1.386,True,25.3584,25.3584,12.9966,50.2126,,1.98,1.98,1.98
+FOODS_3_541_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,0.25,0.25,0.7,True,0.0753,0.0753,0.0,0.1291,,1.0,1.06,1.0
+FOODS_3_541_CA_2_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,13.5,13.5,0.7,True,4.0548,4.0548,0.0,6.0634,,1.0,1.18,1.0
+FOODS_3_541_CA_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,15.25,15.25,0.7,True,4.5758,4.5758,0.0,6.9574,,0.88,1.18,1.0
+FOODS_3_541_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7273,1,0.0,0.0,0.7,True,0.0,0.0,0.0,0.0,,1.0,1.18,1.0
+FOODS_3_541_TX_1_validation,FOODS_3,hold,possible stockout,0.69,0.69,0.0,-1.7273,1,4.0,4.0,0.658,True,0.127,0.127,0.0,0.2284,,0.66,1.0,0.94
+FOODS_3_541_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7273,1,4.5,4.5,0.658,True,1.289,1.289,0.0,2.9006,,0.94,1.0,0.94
+FOODS_3_541_TX_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7273,1,2.0,2.0,0.658,True,0.5306,0.5306,0.0,1.0299,,0.66,1.18,0.94
+FOODS_3_541_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7273,1,1.25,1.25,0.658,True,0.3528,0.3528,0.0,0.6996,,0.94,1.18,0.94
+FOODS_3_547_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,60.5,60.5,0.14,True,6.7552,6.7552,2.3286,12.6818,,0.2,0.25,0.2
+FOODS_3_547_TX_1_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,25.25,25.25,0.14,True,2.7639,2.7639,0.4187,5.3089,,0.05,0.25,0.2
+FOODS_3_547_TX_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,54.25,54.25,0.14,True,6.0734,6.0734,2.4004,12.958,,0.05,0.25,0.2
+FOODS_3_547_TX_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,47.25,47.25,0.14,True,5.142,5.142,1.7527,8.6053,,0.05,0.25,0.2
+FOODS_3_547_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,79.75,79.75,0.14,True,8.7923,8.7923,0.0,19.5121,,0.2,0.25,0.2
+FOODS_3_547_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,82.0,82.0,0.14,True,8.9595,8.9595,4.5932,15.6179,,0.2,0.25,0.2
+FOODS_3_555_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,134.0,126.337,1.176,True,67.7017,71.4287,59.0565,87.753,0.9935,1.48,1.68,1.68
+FOODS_3_555_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,141.5,133.4081,1.176,True,72.0985,76.1192,56.8295,95.2741,0.998,1.48,1.68,1.68
+FOODS_3_555_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,216.0,203.6476,1.176,True,109.0632,115.1568,93.0896,135.0187,0.9915,1.48,1.68,1.68
+FOODS_3_555_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,201.0,189.5054,1.176,True,101.3216,106.9728,80.83,132.9857,0.9945,1.48,1.68,1.68
+FOODS_3_555_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,293.75,276.9514,1.176,True,148.7384,156.9681,124.5018,189.753,0.994,1.48,1.68,1.68
+FOODS_3_555_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,195.25,184.0843,1.176,True,98.4872,103.9255,76.2486,134.0494,0.992,1.48,1.68,1.68
+FOODS_3_555_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,66.0,62.2257,1.176,True,33.462,35.3137,27.6899,43.022,0.995,1.48,1.68,1.68
+FOODS_3_555_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,166.75,157.2141,1.176,True,83.4867,88.1447,70.6354,105.3337,0.9945,1.48,1.68,1.68
+FOODS_3_555_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6781,3,191.0,180.0773,1.176,True,96.0279,101.3635,77.181,118.6425,0.9965,1.48,1.68,1.68
+FOODS_3_570_CA_3_validation,FOODS_3,hold,not enough evidence,1.78,1.78,0.0,-1.7711,0,43.75,43.75,1.204,True,25.3025,25.3025,18.6317,33.4497,,1.5,1.78,1.72
+FOODS_3_574_TX_2_validation,FOODS_3,hold,not enough evidence,5.98,5.98,0.0,-1.7711,0,40.5,40.5,4.186,True,72.0172,72.0172,21.1337,102.7721,,5.98,6.48,5.98
+FOODS_3_580_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.322,1,46.75,46.75,0.14,True,5.1648,5.1648,1.9661,9.981,,0.2,0.25,0.2
+FOODS_3_580_TX_2_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.322,1,21.75,21.75,0.14,True,2.4276,2.4276,0.1503,4.6394,,0.05,0.25,0.2
+FOODS_3_580_WI_2_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.322,1,119.5,119.5,0.14,True,13.0482,13.0482,2.9605,20.7963,,0.2,0.25,0.2
+FOODS_3_580_WI_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.322,1,37.5,37.5,0.14,True,4.1523,4.1523,1.7591,7.0358,,0.2,0.25,0.2
+FOODS_3_586_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,268.75,253.8573,1.176,True,134.7971,142.5643,114.1908,168.932,0.9965,1.48,1.68,1.68
+FOODS_3_586_CA_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,229.25,216.5462,1.176,True,115.4057,122.0508,84.3327,139.4654,0.996,1.48,1.68,1.68
+FOODS_3_586_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,468.5,442.5382,1.176,True,235.6493,249.1375,205.6905,297.9089,0.994,1.48,1.68,1.68
+FOODS_3_586_CA_4_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,114.0,107.6827,1.176,True,56.9142,60.1757,43.2063,82.4933,0.9975,1.48,1.68,1.68
+FOODS_3_586_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,377.5,356.5809,1.176,True,188.4453,199.2596,161.2892,239.2439,0.9945,1.48,1.68,1.68
+FOODS_3_586_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,532.0,502.5193,1.176,True,266.2902,281.2703,220.3112,330.897,0.9925,1.48,1.68,1.68
+FOODS_3_586_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,407.75,385.1546,1.176,True,206.0315,217.8948,164.8449,265.7701,0.9965,1.48,1.68,1.68
+FOODS_3_586_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,100.75,95.167,1.176,True,50.9775,53.8781,41.8416,62.965,0.9945,1.48,1.68,1.68
+FOODS_3_586_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,112.25,106.0297,1.176,True,56.6568,59.912,49.7244,72.889,0.998,1.48,1.68,1.68
+FOODS_3_586_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6246,3,219.5,207.3365,1.176,True,110.6323,117.0067,91.1049,144.3218,0.997,1.48,1.68,1.68
+FOODS_3_587_CA_1_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,160.75,144.8438,1.736,True,119.7354,139.7075,106.9827,179.4015,1.0,2.48,2.68,2.48
+FOODS_3_587_CA_2_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,106.75,96.1871,1.736,True,79.2966,92.6474,59.623,124.5539,0.999,2.48,2.68,2.48
+FOODS_3_587_CA_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,248.75,224.1363,1.736,True,187.0891,218.7437,162.6759,262.5138,0.999,1.98,2.68,2.48
+FOODS_3_587_CA_4_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,109.75,98.8903,1.736,True,82.0329,95.9489,74.4947,120.6686,1.0,2.48,2.68,2.48
+FOODS_3_587_TX_1_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,163.25,147.0965,1.736,True,121.9427,142.5658,100.7773,200.1701,1.0,1.87,2.68,2.48
+FOODS_3_587_TX_2_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,198.75,179.0837,1.736,True,147.5085,172.3973,116.9758,250.937,1.0,1.87,2.68,2.48
+FOODS_3_587_TX_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,142.25,128.1744,1.736,True,105.8895,123.5015,89.9609,157.4473,1.0,1.87,2.68,2.48
+FOODS_3_587_WI_2_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,247.75,223.2352,1.736,True,185.0032,216.3455,132.5988,326.848,0.9995,2.48,2.68,2.48
+FOODS_3_587_WI_3_validation,FOODS_3,raise,limited by volume floor,2.48,2.7,0.0887,-1.2259,3,238.0,214.45,1.736,True,176.8505,206.5173,125.8225,281.8164,1.0,2.48,2.68,2.48
+FOODS_3_594_CA_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7711,0,2.25,2.25,0.7,True,0.6727,0.6727,0.0,1.2112,,0.88,1.18,1.0
+FOODS_3_607_CA_1_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,78.0,71.9045,1.736,True,58.357,62.4657,41.2373,82.0196,0.99,1.98,2.48,2.48
+FOODS_3_607_CA_3_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,91.5,84.3496,1.736,True,69.0319,73.9587,37.5429,111.452,0.9885,1.98,2.48,2.48
+FOODS_3_607_TX_1_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,102.25,94.2595,1.736,True,75.7136,81.1171,50.6417,106.2518,0.991,0.98,2.48,2.48
+FOODS_3_607_TX_2_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,104.5,96.3337,1.736,True,79.1158,84.7946,45.9251,121.4796,0.9915,0.98,2.48,2.48
+FOODS_3_607_TX_3_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,60.5,55.7721,1.736,True,45.2196,48.3371,28.1569,71.7369,0.988,0.98,2.48,2.48
+FOODS_3_607_WI_3_validation,FOODS_3,raise,limited by price history,2.48,2.6,0.0484,-1.722,1,55.0,50.7019,1.736,True,40.9379,43.9265,29.0925,60.7534,0.9905,1.94,2.48,2.48
+FOODS_3_635_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7251,1,2.75,2.75,0.7,True,0.8497,0.8497,0.0,2.6517,,1.0,1.06,1.0
+FOODS_3_635_CA_2_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7251,1,11.5,11.5,0.7,True,2.0683,2.0683,0.019,3.1062,,0.88,1.18,1.0
+FOODS_3_635_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7251,1,28.25,28.25,0.7,True,5.1092,5.1092,0.1125,7.7792,,0.78,1.18,1.0
+FOODS_3_635_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7251,1,3.25,3.25,0.7,True,0.9916,0.9916,0.0,1.7244,,1.0,1.18,1.0
+FOODS_3_635_TX_1_validation,FOODS_3,hold,possible stockout,0.69,0.69,0.0,-1.7251,1,7.0,7.0,0.658,True,0.2308,0.2308,0.0,0.449,,0.49,1.0,0.94
+FOODS_3_635_TX_2_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7251,1,5.25,5.25,0.658,True,1.4822,1.4822,0.0,2.9047,,0.94,1.0,0.94
+FOODS_3_635_TX_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7251,1,0.25,0.25,0.658,True,0.068,0.068,0.0,0.1336,,0.59,1.18,0.94
+FOODS_3_635_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7251,1,4.75,4.75,0.658,True,1.3353,1.3353,0.0,3.1474,,0.94,1.18,0.94
+FOODS_3_664_TX_1_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,39.5,39.5,1.344,True,21.5411,21.5411,6.8137,30.5619,,1.88,1.97,1.92
+FOODS_3_664_WI_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,88.75,88.75,1.526,True,31.77,31.77,12.4366,57.8333,,1.88,2.28,2.18
+FOODS_3_668_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,54.75,51.7671,1.176,True,27.3743,28.9671,21.3464,37.0609,0.9965,1.48,1.68,1.68
+FOODS_3_668_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,47.75,45.1484,1.176,True,23.9758,25.3835,19.0264,31.5399,0.9965,1.48,1.68,1.68
+FOODS_3_668_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,83.0,78.4779,1.176,True,41.8534,44.2965,37.4638,50.6664,0.9975,1.48,1.68,1.68
+FOODS_3_668_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.5965,3,64.25,60.7495,1.176,True,32.5571,34.4546,26.9613,42.131,0.997,1.48,1.68,1.68
+FOODS_3_672_TX_2_validation,FOODS_3,raise,limited by yearly drift,2.64,2.7,0.0227,-1.6163,1,71.25,68.7084,1.736,True,64.4747,66.2899,24.3699,112.2426,0.9775,1.97,2.64,2.48
+FOODS_3_681_CA_1_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,133.5,121.0953,0.7,True,40.7412,41.8828,22.1226,64.8163,0.9635,1.0,1.48,1.0
+FOODS_3_681_CA_3_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,241.75,219.2868,0.7,True,70.7021,72.7212,32.9064,101.8042,0.964,1.0,1.28,1.0
+FOODS_3_681_TX_1_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,300.25,272.3511,0.7,True,89.7043,92.2743,50.2078,148.8201,0.964,1.0,1.38,1.0
+FOODS_3_681_TX_2_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,100.75,91.3884,0.7,True,30.3917,31.2488,16.2012,53.5708,0.9685,1.0,1.38,1.0
+FOODS_3_681_TX_3_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,110.75,100.4592,0.7,True,32.8838,33.795,18.9635,51.8476,0.965,1.0,1.38,1.0
+FOODS_3_681_WI_3_validation,FOODS_3,raise,limited by volume floor,1.0,1.04,0.04,-2.4865,7,329.75,299.11,0.7,True,100.4732,103.2614,69.0265,150.128,0.9625,1.0,1.48,1.0
+FOODS_3_694_CA_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,77.0,72.5942,1.176,True,38.5206,40.6513,30.6206,49.8676,0.9955,1.48,1.68,1.68
+FOODS_3_694_CA_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,140.0,131.9894,1.176,True,70.4837,74.3699,62.7203,86.5098,0.9945,1.48,1.68,1.68
+FOODS_3_694_TX_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,135.5,127.7469,1.176,True,67.3675,71.0319,52.292,90.362,0.9945,1.48,1.68,1.68
+FOODS_3_694_TX_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,126.75,119.4975,1.176,True,63.8781,67.4176,49.9303,86.5801,0.992,1.48,1.68,1.68
+FOODS_3_694_TX_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,170.5,160.7442,1.176,True,85.44,90.1401,67.824,112.2005,0.9925,1.48,1.68,1.68
+FOODS_3_694_WI_1_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,143.25,135.0534,1.176,True,72.3259,76.3398,61.2675,92.0264,0.994,1.48,1.68,1.68
+FOODS_3_694_WI_2_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,258.0,243.2376,1.176,True,130.5432,137.7464,112.6371,165.8027,0.994,1.48,1.68,1.68
+FOODS_3_694_WI_3_validation,FOODS_3,raise,limited by price history,1.68,1.74,0.0357,-1.6791,3,312.75,294.8548,1.176,True,157.2203,165.9908,135.2382,191.8973,0.992,1.48,1.68,1.68
+FOODS_3_697_CA_3_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,81.0,81.0,2.1,True,72.3835,72.3835,53.0633,91.053,,2.98,3.58,3.0
+FOODS_3_702_CA_1_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,75.5,75.5,2.086,True,69.3168,69.3168,27.9222,99.0022,,2.98,3.28,2.98
+FOODS_3_702_CA_3_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,50.5,50.5,2.086,True,46.3156,46.3156,25.2999,74.0406,,2.98,3.28,2.98
+FOODS_3_711_CA_1_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,10.5,10.5,0.14,True,1.2143,1.2143,0.0181,2.7985,,0.2,0.25,0.2
+FOODS_3_711_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,65.5,65.5,0.14,True,7.2692,7.2692,2.7584,12.865,,0.2,0.25,0.2
+FOODS_3_711_TX_2_validation,FOODS_3,hold,possible stockout,0.25,0.25,0.0,-1.7711,0,28.5,28.5,0.14,True,3.1193,3.1193,1.0589,5.437,,0.05,0.25,0.2
+FOODS_3_711_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,62.5,62.5,0.14,True,6.6902,6.6902,0.1204,13.3105,,0.2,0.25,0.2
+FOODS_3_711_WI_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,79.0,79.0,0.14,True,8.7879,8.7879,2.3787,13.5664,,0.2,0.25,0.2
+FOODS_3_714_CA_1_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,131.25,131.25,1.106,True,61.6949,61.6949,46.9817,74.3408,,1.48,1.58,1.58
+FOODS_3_714_CA_2_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,116.75,116.75,1.106,True,55.2009,55.2009,36.827,84.1931,,1.48,1.58,1.58
+FOODS_3_714_CA_3_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,222.75,222.75,1.106,True,105.1712,105.1712,81.0025,135.1176,,1.48,1.58,1.58
+FOODS_3_714_CA_4_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,47.0,47.0,1.106,True,22.1912,22.1912,17.6886,27.4919,,1.48,1.58,1.58
+FOODS_3_714_TX_1_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,140.0,140.0,1.106,True,66.2214,66.2214,41.6802,94.819,,1.48,1.58,1.58
+FOODS_3_714_TX_2_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,157.0,157.0,1.106,True,74.9758,74.9758,54.6541,104.9512,,1.48,1.58,1.58
+FOODS_3_714_TX_3_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,158.25,158.25,1.106,True,75.8223,75.8223,50.0665,103.6649,,1.48,1.58,1.58
+FOODS_3_714_WI_1_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,119.5,119.5,1.106,True,56.7778,56.7778,40.1771,70.868,,1.48,1.58,1.58
+FOODS_3_714_WI_2_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,143.5,143.5,1.106,True,68.616,68.616,46.4204,86.8025,,1.48,1.58,1.58
+FOODS_3_714_WI_3_validation,FOODS_3,hold,not enough evidence,1.58,1.58,0.0,-1.7711,0,139.5,139.5,1.106,True,66.2924,66.2924,51.4736,89.9221,,1.48,1.58,1.58
+FOODS_3_723_CA_1_validation,FOODS_3,raise,limited by yearly drift,1.6,1.64,0.025,-2.314,10,79.5,75.0847,1.05,True,43.9335,44.5202,0.0,64.796,0.9463,1.0,1.6,1.5
+FOODS_3_723_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,1.6,1.6,0.0,-2.314,10,181.5,181.5,1.036,True,101.365,101.365,4.9736,165.3588,,1.0,1.6,1.48
+FOODS_3_723_TX_1_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,118.5,111.4988,1.05,True,53.2941,54.6107,12.8923,73.3751,0.9967,1.0,1.5,1.5
+FOODS_3_723_TX_2_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,139.75,131.4933,1.05,True,62.7099,64.2455,0.0,94.0305,0.9978,1.0,1.5,1.5
+FOODS_3_723_TX_3_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,114.25,107.4999,1.05,True,51.7799,53.0479,17.2803,71.9275,0.9978,1.0,1.5,1.5
+FOODS_3_723_WI_2_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,200.25,188.4188,1.05,True,91.5688,93.821,54.5588,143.9944,0.9989,1.0,1.5,1.5
+FOODS_3_723_WI_3_validation,FOODS_3,raise,limited by volume floor,1.5,1.54,0.0267,-2.314,10,193.75,182.3029,1.036,True,89.894,91.8784,0.0,126.2585,0.9933,1.0,1.5,1.48
+FOODS_3_734_CA_3_validation,FOODS_3,raise,limited by price history,1.78,1.84,0.0337,-1.7938,3,45.5,42.873,1.246,True,24.7176,25.876,18.5766,33.4139,0.9915,1.18,1.78,1.78
+FOODS_3_734_TX_2_validation,FOODS_3,raise,limited by price history,1.78,1.84,0.0337,-1.7938,3,26.25,24.7344,1.246,True,13.9224,14.6017,5.1299,22.5337,0.993,0.98,1.78,1.78
+FOODS_3_739_CA_1_validation,FOODS_3,hold,not enough evidence,1.5,1.5,0.0,-1.7711,0,101.5,101.5,1.05,True,45.8978,45.8978,22.6375,65.2706,,1.5,1.5,1.5
+FOODS_3_739_CA_3_validation,FOODS_3,hold,not enough evidence,1.5,1.5,0.0,-1.7711,0,170.75,170.75,1.05,True,75.9152,75.9152,42.3378,113.0344,,1.25,1.5,1.5
+FOODS_3_741_CA_1_validation,FOODS_3,hold,not enough evidence,1.35,1.35,0.0,-1.7711,0,116.0,116.0,0.945,True,47.2104,47.2104,34.3682,62.5992,,1.24,1.58,1.35
+FOODS_3_741_CA_3_validation,FOODS_3,hold,not enough evidence,1.35,1.35,0.0,-1.7711,0,100.5,100.5,0.945,True,41.0603,41.0603,24.2122,59.2044,,1.0,1.58,1.35
+FOODS_3_741_TX_2_validation,FOODS_3,hold,not enough evidence,1.35,1.35,0.0,-1.7711,0,24.75,24.75,0.945,True,10.1372,10.1372,5.3615,15.7069,,1.24,1.58,1.35
+FOODS_3_744_CA_1_validation,FOODS_3,raise,limited by price history,2.28,2.38,0.0439,-1.8401,1,66.75,61.6804,1.596,True,45.6332,48.3514,35.846,63.1739,0.993,1.98,2.28,2.28
+FOODS_3_744_CA_3_validation,FOODS_3,raise,limited by price history,2.28,2.38,0.0439,-1.8401,1,95.5,88.2469,1.596,True,65.2159,69.1314,49.275,87.0197,0.99,1.68,2.28,2.28
+FOODS_3_746_CA_3_validation,FOODS_3,hold,not enough evidence,1.98,1.98,0.0,-1.7711,0,90.0,90.0,1.386,True,53.3473,53.3473,39.298,66.2145,,1.68,1.98,1.98
+FOODS_3_752_CA_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5369,1,106.25,106.25,0.14,True,11.7764,11.7764,6.104,19.6319,,0.2,0.25,0.2
+FOODS_3_752_TX_1_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5369,1,26.0,26.0,0.14,True,2.8901,2.8901,1.1665,4.9456,,0.05,0.25,0.2
+FOODS_3_752_TX_2_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5369,1,62.5,62.5,0.14,True,6.9424,6.9424,3.9576,11.4514,,0.05,0.25,0.2
+FOODS_3_752_WI_2_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5369,1,192.5,192.5,0.14,True,20.9059,20.9059,11.6217,28.333,,0.2,0.25,0.2
+FOODS_3_752_WI_3_validation,FOODS_3,hold,already at limit: yearly drift,0.25,0.25,0.0,-1.5369,1,90.25,90.25,0.14,True,10.3326,10.3326,1.8266,20.4797,,0.2,0.25,0.2
+FOODS_3_755_CA_1_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.5153,3,78.75,71.7018,0.658,True,22.4095,24.7689,15.4194,36.3399,0.9984,0.94,1.18,0.94
+FOODS_3_755_CA_3_validation,FOODS_3,raise,limited by volume floor,0.94,1.0,0.0638,-1.5153,3,42.75,38.9238,0.658,True,11.9288,13.1774,7.867,21.0831,0.9989,0.8,1.18,0.94
+FOODS_3_756_CA_3_validation,FOODS_3,raise,limited by volume floor,2.5,2.68,0.072,-1.3812,3,93.0,84.4845,1.75,True,69.5299,78.3828,58.2917,101.3326,0.998,2.48,2.88,2.5
+FOODS_3_757_CA_3_validation,FOODS_3,raise,limited by volume floor,2.68,2.8,0.0448,-1.8472,1,61.75,56.9504,1.876,True,49.4776,52.4637,24.3103,81.7715,0.981,1.97,3.18,2.68
+FOODS_3_764_CA_1_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,59.5,59.5,2.086,True,53.0568,53.0568,26.9699,91.9852,,2.98,2.98,2.98
+FOODS_3_764_CA_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,104.0,104.0,2.086,True,91.0458,91.0458,55.9118,133.8481,,2.74,2.98,2.98
+FOODS_3_764_TX_1_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,40.75,40.75,2.086,True,36.5495,36.5495,18.2373,54.8857,,2.98,2.98,2.98
+FOODS_3_764_TX_2_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,49.0,49.0,2.086,True,44.1893,44.1893,25.0717,66.0296,,2.98,2.98,2.98
+FOODS_3_764_WI_3_validation,FOODS_3,hold,not enough evidence,2.98,2.98,0.0,-1.7711,0,50.5,50.5,2.086,True,45.6391,45.6391,25.0883,82.0946,,2.98,2.98,2.98
+FOODS_3_767_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7711,0,4.25,4.25,0.7,True,0.7601,0.7601,0.0654,1.5466,,0.88,1.18,1.0
+FOODS_3_769_CA_3_validation,FOODS_3,raise,limited by volume floor,1.25,1.3,0.04,-1.9767,2,33.5,31.001,0.966,True,9.6216,10.4734,7.5156,14.7665,0.9995,0.84,1.38,1.38
+FOODS_3_785_CA_1_validation,FOODS_3,hold,not enough evidence,3.0,3.0,0.0,-1.7711,0,27.0,27.0,2.1,True,24.4303,24.4303,0.0,44.2257,,2.98,3.98,3.0
+FOODS_3_785_CA_3_validation,FOODS_3,hold,recent price change,3.0,3.0,0.0,-1.7711,0,28.25,28.25,2.1,True,25.6027,25.6027,0.9018,51.8037,,2.5,3.98,3.0
+FOODS_3_800_TX_1_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,49.5,49.5,1.344,True,26.5179,26.5179,14.8238,42.719,,1.88,1.97,1.92
+FOODS_3_800_TX_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,33.25,33.25,1.344,True,17.9203,17.9203,14.327,27.1845,,1.88,1.97,1.92
+FOODS_3_800_WI_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,63.25,63.25,1.526,True,22.4318,22.4318,12.3629,28.4935,,1.88,2.28,2.18
+FOODS_3_804_CA_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,124.5,124.5,1.316,True,70.8991,70.8991,49.8085,91.9274,,1.88,1.88,1.88
+FOODS_3_804_CA_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,76.25,76.25,1.316,True,43.7282,43.7282,29.6092,56.7191,,1.88,1.88,1.88
+FOODS_3_804_TX_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,152.0,152.0,1.316,True,86.0766,86.0766,65.3354,111.3694,,1.88,1.88,1.88
+FOODS_3_804_TX_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,99.5,99.5,1.316,True,56.2189,56.2189,32.1149,84.9273,,1.88,1.88,1.88
+FOODS_3_804_WI_2_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,167.5,167.5,1.316,True,94.6128,94.6128,63.0978,133.1633,,1.88,1.88,1.88
+FOODS_3_804_WI_3_validation,FOODS_3,hold,not enough evidence,1.88,1.88,0.0,-1.7711,0,41.75,41.75,1.316,True,23.4835,23.4835,14.2754,35.4003,,1.88,1.88,1.88
+FOODS_3_808_CA_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,9.75,9.75,0.7,True,2.8953,2.8953,0.0,5.8184,,1.0,1.06,1.0
+FOODS_3_808_CA_2_validation,FOODS_3,hold,recent price change,0.88,0.88,0.0,-1.7277,1,12.75,12.75,0.7,True,2.2708,2.2708,0.0,3.7379,,0.88,1.18,1.0
+FOODS_3_808_CA_3_validation,FOODS_3,hold,possible stockout,0.88,0.88,0.0,-1.7277,1,28.0,28.0,0.7,True,5.1212,5.1212,0.0771,7.4767,,0.78,1.18,1.0
+FOODS_3_808_CA_4_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,3.75,3.75,0.7,True,1.1407,1.1407,0.0,1.6484,,1.0,1.18,1.0
+FOODS_3_808_TX_1_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,1.5,1.5,0.658,True,0.5167,0.5167,0.0,0.8982,,0.66,1.0,0.94
+FOODS_3_808_TX_2_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,6.75,6.75,0.658,True,2.2958,2.2958,0.0,5.2251,,0.94,1.0,0.94
+FOODS_3_808_TX_3_validation,FOODS_3,hold,possible stockout,1.0,1.0,0.0,-1.7277,1,0.0,0.0,0.658,True,0.0,0.0,0.0,0.0,,0.66,1.18,0.94
+FOODS_3_808_WI_3_validation,FOODS_3,hold,possible stockout,0.94,0.94,0.0,-1.7277,1,11.25,11.25,0.658,True,3.1941,3.1941,0.0,5.8449,,0.94,1.18,0.94
+FOODS_3_811_CA_3_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,98.25,90.2977,1.316,True,55.4656,59.1586,34.0092,85.6371,0.9895,1.78,1.88,1.88
+FOODS_3_811_TX_1_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,107.25,98.5692,1.316,True,59.7825,63.7079,18.4875,119.3527,0.9888,1.78,1.88,1.88
+FOODS_3_811_TX_2_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,163.75,150.4962,1.316,True,91.9695,97.9426,24.2388,152.8565,0.9853,1.78,1.88,1.88
+FOODS_3_811_TX_3_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,146.5,134.6424,1.316,True,82.9719,88.4432,36.5412,176.3441,0.9877,1.78,1.88,1.88
+FOODS_3_811_WI_2_validation,FOODS_3,raise,limited by price history,1.88,1.97,0.0479,-1.805,1,282.5,259.6346,1.316,True,155.9981,166.3901,56.4097,293.3823,0.9857,1.78,1.88,1.88
+FOODS_3_816_CA_3_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,47.75,47.75,0.14,True,5.2513,5.2513,1.7047,11.7535,,0.2,0.25,0.2
+FOODS_3_816_WI_2_validation,FOODS_3,hold,not enough evidence,0.25,0.25,0.0,-1.7711,0,56.25,56.25,0.14,True,6.2827,6.2827,0.3829,14.2061,,0.2,0.25,0.2
+HOBBIES_1_008_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,59.25,59.25,0.336,True,8.5358,8.5358,3.5381,11.6702,,0.42,0.5,0.48
+HOBBIES_1_015_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.7,0.7,0.0,-1.3238,0,38.0,38.0,0.49,True,7.9286,7.9286,4.2999,12.3203,,0.68,0.72,0.7
+HOBBIES_1_234_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.3,0.3,0.0,-1.3238,0,162.0,162.0,0.21,True,14.5241,14.5241,7.8662,20.4757,,0.3,0.3,0.3
+HOBBIES_1_254_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.7,0.7,0.0,-1.3238,0,103.75,103.75,0.49,True,21.8314,21.8314,12.9059,31.1509,,0.68,0.72,0.7
+HOBBIES_1_256_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,31.75,31.75,0.336,True,4.5382,4.5382,2.4192,7.2012,,0.42,0.5,0.48
+HOBBIES_1_268_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,91.0,91.0,0.336,True,13.2799,13.2799,7.3357,20.962,,0.42,0.5,0.48
+HOBBIES_1_268_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,26.25,26.25,0.336,True,3.8789,3.8789,2.2904,5.5678,,0.42,0.5,0.48
+HOBBIES_1_341_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,26.75,26.75,0.336,True,3.8965,3.8965,2.1041,5.9995,,0.42,0.5,0.48
+HOBBIES_1_348_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,46.25,46.25,0.336,True,6.7957,6.7957,3.2511,11.6403,,0.42,0.5,0.48
+HOBBIES_1_348_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,37.5,37.5,0.336,True,5.3718,5.3718,2.6907,8.2596,,0.39,0.5,0.48
+HOBBIES_1_371_CA_1_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,76.5,76.5,0.336,True,11.0203,11.0203,5.599,15.2501,,0.42,0.5,0.48
+HOBBIES_1_371_CA_3_validation,HOBBIES_1,hold,not enough evidence,0.48,0.48,0.0,-1.3238,0,42.25,42.25,0.336,True,6.1037,6.1037,3.6789,8.0873,,0.42,0.5,0.48
+HOUSEHOLD_1_019_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,113.5,113.5,0.679,True,32.8877,32.8877,23.3589,43.6585,,0.97,0.98,0.97
+HOUSEHOLD_1_040_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,4.94,4.94,0.0,-1.4477,0,57.25,57.25,3.388,True,88.9058,88.9058,68.147,108.5132,,3.97,4.94,4.84
+HOUSEHOLD_1_083_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,50.0,50.0,0.679,True,14.3957,14.3957,9.0922,20.3524,,0.97,0.98,0.97
+HOUSEHOLD_1_083_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,47.0,47.0,0.679,True,13.7462,13.7462,8.5726,21.551,,0.97,0.98,0.97
+HOUSEHOLD_1_083_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,39.5,39.5,0.679,True,11.5411,11.5411,8.1256,16.0506,,0.97,0.98,0.97
+HOUSEHOLD_1_083_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,38.5,38.5,0.679,True,11.2553,11.2553,7.1697,15.1496,,0.97,0.98,0.97
+HOUSEHOLD_1_110_CA_3_validation,HOUSEHOLD_1,raise,limited by price history,3.97,4.14,0.0428,-1.408,1,135.0,127.2609,2.688,True,172.5804,184.0478,151.1372,216.2115,0.9525,3.5,3.97,3.84
+HOUSEHOLD_1_110_WI_2_validation,HOUSEHOLD_1,raise,limited by price history,3.97,4.14,0.0428,-1.408,1,172.25,162.3755,2.688,True,221.8236,236.8358,174.7411,315.3368,0.9455,3.5,3.97,3.84
+HOUSEHOLD_1_114_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,23.25,23.25,0.679,True,6.7998,6.7998,0.7247,11.9257,,0.97,0.97,0.97
+HOUSEHOLD_1_118_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,162.75,162.75,0.679,True,47.1727,47.1727,37.2023,55.9279,,0.97,0.97,0.97
+HOUSEHOLD_1_118_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,45.0,45.0,0.679,True,13.1514,13.1514,9.9535,17.4187,,0.97,0.97,0.97
+HOUSEHOLD_1_151_CA_3_validation,HOUSEHOLD_1,hold,possible stockout,0.5,0.5,0.0,-1.3611,1,0.0,0.0,0.651,True,0.0,0.0,-0.0,0.0,,0.5,0.93,0.93
+HOUSEHOLD_1_173_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,88.75,88.75,0.679,True,26.0775,26.0775,14.9484,39.2699,,0.97,0.97,0.97
+HOUSEHOLD_1_179_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,46.75,46.75,0.679,True,14.4274,14.4274,6.1482,21.024,,0.84,0.98,0.97
+HOUSEHOLD_1_198_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,85.0,85.0,0.679,True,24.8745,24.8745,16.4518,35.114,,0.97,0.98,0.97
+HOUSEHOLD_1_234_CA_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,45.0,45.0,0.679,True,13.0799,13.0799,9.4983,17.8921,,0.97,0.97,0.97
+HOUSEHOLD_1_234_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,53.25,53.25,0.679,True,15.4005,15.4005,9.7241,20.6283,,0.97,0.97,0.97
+HOUSEHOLD_1_234_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,77.5,77.5,0.679,True,22.4775,22.4775,14.5139,32.307,,0.97,0.97,0.97
+HOUSEHOLD_1_234_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,17.75,17.75,0.679,True,5.1982,5.1982,2.387,7.3939,,0.97,0.97,0.97
+HOUSEHOLD_1_272_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,9.97,9.97,0.0,-1.4477,0,64.25,64.25,6.979,True,195.1191,195.1191,2.5497,304.7452,,8.94,9.97,9.97
+HOUSEHOLD_1_277_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,64.25,64.25,0.679,True,18.6871,18.6871,11.2342,26.3317,,0.97,0.98,0.97
+HOUSEHOLD_1_303_CA_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,56.25,56.25,0.679,True,16.8124,16.8124,7.843,23.7844,,0.94,0.98,0.97
+HOUSEHOLD_1_303_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,84.75,84.75,0.679,True,25.7088,25.7088,10.1964,42.4168,,0.84,0.98,0.97
+HOUSEHOLD_1_303_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,53.75,53.75,0.658,True,15.4018,15.4018,1.0643,30.5183,,0.94,0.94,0.94
+HOUSEHOLD_1_327_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,62.5,62.5,0.679,True,19.2271,19.2271,10.5808,28.4038,,0.84,0.98,0.97
+HOUSEHOLD_1_327_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,28.0,28.0,0.658,True,8.1111,8.1111,3.0846,16.5592,,0.94,0.94,0.94
+HOUSEHOLD_1_327_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,48.75,48.75,0.658,True,13.5471,13.5471,0.8166,27.9654,,0.94,0.94,0.94
+HOUSEHOLD_1_334_CA_3_validation,HOUSEHOLD_1,raise,limited by price history,0.97,1.0,0.0309,-1.4532,1,161.25,154.2684,0.679,True,47.1201,49.6737,35.2629,64.1836,0.971,0.97,0.98,0.97
+HOUSEHOLD_1_334_TX_1_validation,HOUSEHOLD_1,raise,limited by price history,0.96,1.0,0.0417,-1.4532,1,74.25,69.9735,0.672,True,21.3905,22.9368,13.7075,32.0738,0.967,0.96,0.98,0.96
+HOUSEHOLD_1_334_TX_2_validation,HOUSEHOLD_1,raise,limited by price history,0.96,1.0,0.0417,-1.4532,1,103.75,97.7745,0.672,True,29.5349,31.6953,17.0275,48.6483,0.975,0.96,0.98,0.96
+HOUSEHOLD_1_334_TX_3_validation,HOUSEHOLD_1,raise,limited by price history,0.96,1.0,0.0417,-1.4532,1,76.25,71.8583,0.672,True,22.1763,23.7505,12.9487,36.8044,0.9725,0.96,0.98,0.96
+HOUSEHOLD_1_334_WI_2_validation,HOUSEHOLD_1,raise,limited by price history,0.97,1.0,0.0309,-1.4532,1,149.75,143.2663,0.679,True,43.6497,46.0996,29.6577,66.2957,0.9795,0.97,0.98,0.97
+HOUSEHOLD_1_339_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,83.75,83.75,0.679,True,24.2315,24.2315,15.8314,32.5474,,0.97,0.98,0.97
+HOUSEHOLD_1_351_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,81.25,81.25,0.679,True,23.8057,23.8057,15.8857,31.538,,0.97,0.98,0.97
+HOUSEHOLD_1_373_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,3.42,3.42,0.0,-1.4477,0,52.75,52.75,2.394,True,54.448,54.448,37.0311,74.1431,,3.22,3.42,3.42
+HOUSEHOLD_1_409_WI_2_validation,HOUSEHOLD_1,hold,not enough evidence,2.94,2.94,0.0,-1.4477,0,86.75,86.75,2.058,True,75.6997,75.6997,48.1859,109.7227,,2.94,3.28,2.94
+HOUSEHOLD_1_418_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,143.25,143.25,0.679,True,41.9946,41.9946,22.222,68.82,,0.97,0.98,0.97
+HOUSEHOLD_1_427_WI_2_validation,HOUSEHOLD_1,hold,possible stockout,5.96,5.96,0.0,-1.4477,0,0.0,0.0,4.172,True,0.0,0.0,0.0,0.0,,5.96,5.96,5.96
+HOUSEHOLD_1_439_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,28.0,28.0,0.679,True,8.6439,8.6439,4.514,12.6624,,0.94,0.98,0.97
+HOUSEHOLD_1_441_WI_3_validation,HOUSEHOLD_1,raise,limited by volume floor,2.77,2.97,0.0722,-1.4839,1,40.75,36.745,1.939,True,33.2555,37.2116,11.6989,58.7052,0.9619,2.77,2.97,2.77
+HOUSEHOLD_1_447_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,133.25,133.25,0.679,True,38.9383,38.9383,26.0599,49.7811,,0.97,0.98,0.97
+HOUSEHOLD_1_459_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,190.0,190.0,0.679,True,55.367,55.367,40.9203,76.2712,,0.97,0.98,0.97
+HOUSEHOLD_1_459_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.96,0.96,0.0,-1.4477,0,18.5,18.5,0.672,True,5.342,5.342,1.5817,8.8846,,0.96,0.98,0.96
+HOUSEHOLD_1_459_WI_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,205.5,205.5,0.679,True,58.8968,58.8968,36.7002,81.4699,,0.97,0.98,0.97
+HOUSEHOLD_1_465_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,204.5,204.5,0.679,True,60.3861,60.3861,36.2827,86.2361,,0.97,0.98,0.97
+HOUSEHOLD_1_474_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.97,0.97,0.0,-1.4477,0,74.5,74.5,0.679,True,21.856,21.856,10.9429,31.943,,0.97,0.97,0.97
+HOUSEHOLD_1_506_CA_3_validation,HOUSEHOLD_1,raise,limited by price history,3.88,4.07,0.049,-1.7235,1,63.25,58.2473,2.716,True,73.5661,78.8591,54.3399,107.945,0.943,3.17,3.88,3.88
+HOUSEHOLD_1_521_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.98,0.98,0.0,-1.4477,0,63.0,63.0,0.679,True,18.951,18.951,8.8583,30.1772,,0.84,0.98,0.97
+HOUSEHOLD_1_521_TX_1_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,49.25,49.25,0.658,True,14.0726,14.0726,4.4759,24.6299,,0.94,0.94,0.94
+HOUSEHOLD_1_521_TX_2_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,48.5,48.5,0.658,True,13.5269,13.5269,4.1544,27.1644,,0.94,0.94,0.94
+HOUSEHOLD_1_521_TX_3_validation,HOUSEHOLD_1,hold,not enough evidence,0.94,0.94,0.0,-1.4477,0,53.25,53.25,0.658,True,14.8889,14.8889,6.7895,27.6025,,0.94,0.97,0.94
+HOUSEHOLD_1_535_CA_3_validation,HOUSEHOLD_1,hold,not enough evidence,6.97,6.97,0.0,-1.4477,0,133.75,133.75,4.879,True,278.1232,278.1232,200.7444,324.2971,,5.97,6.97,6.97

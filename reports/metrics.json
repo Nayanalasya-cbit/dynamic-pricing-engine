@@ -87,21 +87,23 @@
     "summary": {
       "products": 500,
       "actions": {
-        "raise": 258,
-        "hold": 242
+        "raise": 253,
+        "hold": 247
       },
       "reasons": {
-        "limited by price history": 180,
         "not enough evidence": 174,
-        "limited by volume floor": 74,
+        "limited by price history": 168,
+        "limited by volume floor": 72,
         "possible stockout": 46,
-        "current price is best": 17,
+        "already at limit: yearly drift": 20,
+        "limited by yearly drift": 10,
         "recent price change": 5,
-        "limited by max weekly change": 4
+        "limited by max weekly change": 3,
+        "already at limit: volume floor": 2
       },
-      "median_change_when_changed": 0.043859649122807154,
-      "expected_profit_change": 0.04960665652224372,
-      "expected_unit_change": -0.04705340664041313
+      "median_change_when_changed": 0.04282115869017611,
+      "expected_profit_change": 0.047174330452411484,
+      "expected_unit_change": -0.043776852007902045
     },
     "weekly_baseline": {
       "wape": 0.25748865170601826,
@@ -114,35 +116,35 @@
         "raise": 0.062,
         "hold": 0.868,
         "lower": 0.07,
-        "average_price_change": -0.001453290588049331
+        "average_price_change": -0.0015405389101969813
       },
       {
         "cost_ratio": 0.5,
-        "raise": 0.108,
+        "raise": 0.104,
         "hold": 0.876,
-        "lower": 0.016,
-        "average_price_change": 0.006773989933296813
+        "lower": 0.02,
+        "average_price_change": 0.006108170182577735
       },
       {
         "cost_ratio": 0.6,
-        "raise": 0.448,
-        "hold": 0.552,
+        "raise": 0.438,
+        "hold": 0.562,
         "lower": 0.0,
-        "average_price_change": 0.021475596625606153
+        "average_price_change": 0.020872167540088495
       },
       {
         "cost_ratio": 0.7,
-        "raise": 0.516,
-        "hold": 0.484,
+        "raise": 0.506,
+        "hold": 0.494,
         "lower": 0.0,
-        "average_price_change": 0.024334332538187602
+        "average_price_change": 0.023385697795443007
       },
       {
         "cost_ratio": 0.8,
-        "raise": 0.516,
-        "hold": 0.484,
+        "raise": 0.504,
+        "hold": 0.496,
         "lower": 0.0,
-        "average_price_change": 0.024334332538187602
+        "average_price_change": 0.023279314816719604
       }
     ],
     "legacy_optimizer": {
@@ -154,10 +156,88 @@
       "not everything at the price cap": true,
       "weekly change limit": true,
       "price history": true,
+      "yearly drift": true,
       "volume floor": true,
       "minimum margin": true,
       "every product has a reason": true,
       "held products keep their price": true
+    }
+  },
+  "simulate": {
+    "markets": 1000,
+    "products": 454,
+    "eligible_products": 278,
+    "engine": {
+      "Engine's assumptions hold": {
+        "profit": 0.08069060252310295,
+        "revenue": -0.03461124314450902,
+        "sales_volume": -0.0857707141610412,
+        "profit_low": 0.06094744587945774,
+        "profit_high": 0.10355917091266904,
+        "beats_hold": 1.0,
+        "captured": 0.5362294229839358,
+        "captured_eligible": 0.7828815293856473
+      },
+      "Shoppers leave faster at high prices": {
+        "profit": 0.07427388289547716,
+        "revenue": -0.04022710746578999,
+        "sales_volume": -0.09064697436829738,
+        "profit_low": 0.05344362360442887,
+        "profit_high": 0.09778305377758414,
+        "beats_hold": 1.0,
+        "captured": 0.5460838189591817,
+        "captured_eligible": 0.7977308066900027
+      },
+      "Shoppers 1.5x as price-sensitive": {
+        "profit": 0.034854758426569335,
+        "revenue": -0.07530962480659059,
+        "sales_volume": -0.12173323749003045,
+        "profit_low": 0.009044395851534982,
+        "profit_high": 0.06378375162836948,
+        "beats_hold": 0.994,
+        "captured": 0.29702921850196384,
+        "captured_eligible": 0.44192843153743194
+      },
+      "Shoppers half as price-sensitive": {
+        "profit": 0.1322531035454216,
+        "revenue": 0.011134150018309417,
+        "sales_volume": -0.04541776267064048,
+        "profit_low": 0.11795853237867242,
+        "profit_high": 0.14802950558158734,
+        "beats_hold": 1.0,
+        "captured": 0.4889303506135412,
+        "captured_eligible": 0.709579381464748
+      },
+      "Sensitivity rises 1.5x mid-year": {
+        "profit": 0.0491580617104532,
+        "revenue": -0.0617249057642642,
+        "sales_volume": -0.10920001206241879,
+        "profit_low": 0.02552975252210321,
+        "profit_high": 0.07587507175731648,
+        "beats_hold": 0.999,
+        "captured": 0.3978443523995424,
+        "captured_eligible": 0.5883246741402411
+      },
+      "Costs unknown, 70% assumed": {
+        "profit": 0.08718939261662359,
+        "revenue": -0.04972514193508154,
+        "sales_volume": -0.11664270827483487,
+        "profit_low": 0.05949097395719536,
+        "profit_high": 0.1173076663555219,
+        "beats_hold": 1.0,
+        "captured": 0.5794171344766654,
+        "captured_eligible": 0.8458294736708554
+      },
+      "All of it wrong": {
+        "profit": 0.005052825586884258,
+        "revenue": -0.11525131156601337,
+        "sales_volume": -0.17383338647253513,
+        "profit_low": -0.0331889788092909,
+        "profit_high": 0.04661345826743937,
+        "beats_hold": 0.568,
+        "captured": 0.05124968892332051,
+        "captured_eligible": 0.07716572025429635
+      }
     }
   }
 }

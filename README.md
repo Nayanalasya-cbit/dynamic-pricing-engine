@@ -48,9 +48,9 @@ reduction in RMSE compared with assuming price has no effect:
 
 | | Original optimizer | Current optimizer |
 |---|---|---|
-| Products sent to the maximum price change | 100% (limit 20%) | 0.2% (limit 10%) |
+| Products sent to the maximum price change | 100% (limit 20%) | 0% (limit 10%) |
 | Products whose demand falls when price rises 10% | 22% | 100% |
-| Products held, with a stated reason | none | 48% |
+| Products held, with a stated reason | none | 49% |
 
 The current model guarantees that demand falls when price rises, so that row is
 a safeguard rather than a finding. The original optimizer scored 99.6% at the cap
@@ -61,10 +61,47 @@ on the project's first product selection, and 100% on the current one.
 | Unit cost / price | Raise | Hold | Lower |
 |---|---|---|---|
 | 40% | 6% | 87% | 7% |
-| 50% | 11% | 88% | 2% |
-| 60% | 45% | 55% | 0% |
-| 70% (default) | 52% | 48% | 0% |
-| 80% | 52% | 48% | 0% |
+| 50% | 10% | 88% | 2% |
+| 60% | 44% | 56% | 0% |
+| 70% (default) | 51% | 49% | 0% |
+| 80% | 50% | 50% | 0% |
+
+## Does it beat doing nothing?
+
+M5 cannot show what would have sold at a different price, so policies are
+compared in a **simulated** store where the truth is known: 454 products, one
+year, 13 price reviews, 1,000 random markets per world. Elasticities are drawn
+around the M5 estimates; unit costs are invented (50-85% of price).
+
+Average profit compared with holding every price:
+
+| World | Engine | Best possible* | Cost-plus | Raise all 20% |
+|---|---|---|---|---|
+| Engine's assumptions hold | +8.1% | +15.0% | -3.7% | +18.7% |
+| Shoppers leave faster at high prices | +7.4% | +13.6% | -5.7% | +15.4% |
+| Shoppers 1.5x as price-sensitive | +3.5% | +11.7% | +3.7% | +2.7% |
+| Shoppers half as price-sensitive | +13.2% | +27.0% | -8.7% | +37.9% |
+| Sensitivity rises 1.5x mid-year | +4.9% | +12.4% | +0.5% | +10.1% |
+| Costs unknown, 70% assumed | +8.7% | +15.0% | -3.7% | +18.7% |
+| All of it wrong | +0.5% | +9.9% | 0.0% | -1.5% |
+
+*Knows the true demand curve and costs, but follows the engine's price limits.
+
+**What this shows**
+- The engine earns 54% of the best possible gain when its assumptions hold, and
+  78% on the products it has evidence for.
+- When everything is wrong, it is close to a coin flip: it beats holding in 57%
+  of markets, with a 5-95% range of -3.3% to +4.7%.
+- **Raising everything 20% often earns more.** It also loses 14-39% of sales
+  volume, against 5-17% for the engine. The engine trades profit for volume, and
+  this simulation puts no price on shoppers who never come back.
+- These are results about a simulated store, not a forecast for a real one.
+
+**What it changed.** The simulator exposed two faults in the first version of
+this optimizer. Small rises compounded all year, and the assumed cost rose with
+the price, which justified the next rise. That version lost 8.3% when everything
+was wrong. A yearly drift limit and a fixed reference price reduced that to a
+0.5% gain, at the cost of lower profit in the easier worlds.
 
 All numbers are written to `reports/metrics.json` by the pipeline.
 
@@ -88,6 +125,7 @@ files from Kaggle and place these three in `data/raw/m5/`:
     python -m src.pipeline                    # everything, from the raw files
     python -m src.pipeline --from response    # only the price-response stage
     python -m src.pipeline --from optimize    # only the recommendations
+    python -m src.pipeline --from simulate    # only the simulated store (about 1 minute)
     python -m src.response.demand             # demand curve for one product
     python -m src.optimizer.recommend --product FOODS_3_090_CA_3_validation
     python -m src.optimizer.recommend --costs costs.csv    # columns: id,unit_cost
@@ -113,6 +151,9 @@ not by file path.
 | `src/optimizer/rules.py` | Business rules and price limits, all in one place |
 | `src/optimizer/recommend.py` | Simulates profit at each allowed price and explains the choice |
 | `src/optimizer/health.py` | Fails when recommendations look like a broken model |
+| `src/simulation/market.py` | Simulated store: true demand curves and worlds |
+| `src/simulation/policies.py` | Engine, simple policies and the best possible one |
+| `src/simulation/run.py` | Compares them over 1,000 markets |
 | `src/uncertainty` | Interval calibration (to be rebuilt) |
 
 ## How price response is estimated
@@ -129,8 +170,9 @@ not by file path.
 
 1. **Hold first:** no change if the product may be out of stock, changed price in
    the last four weeks, or has no price changes of its own to learn from.
-2. **Limit the range:** at most 10% per change, 5% outside past prices, 10% of
-   expected units lost, and a 10% minimum margin.
+2. **Limit the range:** at most 10% per change, 10% from the median price of
+   the last year, 5% outside past prices, 10% of expected units lost, and a 10%
+   minimum margin.
 3. **Simulate:** 2,000 weeks per price, using uncertainty in the elasticity and
    the product's own past forecast errors.
 4. **Score:** half average profit, half the average of the worst 10% of weeks.
@@ -139,8 +181,9 @@ not by file path.
 
 ## Known limitations
 
-- Limits apply per change. Repeated small rises could still drift upwards, since
-  each new price becomes part of the history. This needs testing in a simulator.
+- The engine does not re-learn elasticities during the simulated year.
+- The yearly drift limit slows upward drift but does not end it, because the
+  one-year median eventually catches up with a new price.
 - Products are priced one at a time. Shoppers switching between similar products,
   and competitors' reactions, are ignored.
 - The weekly baseline is a 28-day average (typical error 26% of units).

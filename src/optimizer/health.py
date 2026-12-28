@@ -44,6 +44,10 @@ def check(result, rules=PricingRules()):
         (r["price"] > r["history_max"] * (1 + rules.history_tolerance) + 1e-6)
         | (r["price"] < r["history_min"] * (1 - rules.history_tolerance) - 1e-6)
     )
+    drift = (r["price"] / r["reference_price"] - 1).abs() > rules.max_drift + 1e-6
+    away = (r["price"] - r["reference_price"]).abs() > (
+        (r["current_price"] - r["reference_price"]).abs() + 1e-6
+    )
     volume = r["expected_units"] < (
         r["baseline_units"] * (1 - rules.max_volume_loss) - 1e-6
     )
@@ -62,6 +66,7 @@ def check(result, rules=PricingRules()):
         ),
         "weekly change limit": violations(changed & too_far),
         "price history": violations(changed & outside),
+        "yearly drift": violations(changed & drift & away),
         "volume floor": violations(changed & volume),
         "minimum margin": violations(changed & margin),
         "every product has a reason": violations(r["reason"].fillna("") == ""),

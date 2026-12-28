@@ -7,6 +7,7 @@ from src import config, dataio
 from src.response.demand import PriceResponse
 
 HISTORY_DAYS = 28
+REFERENCE_DAYS = 364
 DECISION_GAP = 5     # data ends on a Sunday; the next price week starts Saturday
 BACKTEST_WEEKS = 52
 MIN_HISTORY_SELLING_DAYS = 21
@@ -67,6 +68,7 @@ def build_inputs(costs=None):
             "dept_id": e["dept_id"],
             "current_price": prices[-1],
             "baseline_units": 7 * units[-HISTORY_DAYS:].mean(),
+            "reference_price": float(np.median(prices[-REFERENCE_DAYS:])),
             "history_min": prices.min(),
             "history_max": prices.max(),
             "days_at_price": trailing_run(np.abs(prices - prices[-1]) < 1e-9),
