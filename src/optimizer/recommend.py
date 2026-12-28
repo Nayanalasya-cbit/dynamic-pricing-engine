@@ -37,6 +37,17 @@ def reason_to_hold(p, rules):
     return None
 
 
+def cost_and_limits(p, rules):
+    """Unit cost, whether it is assumed, and the output of price_bounds."""
+    assumed = not np.isfinite(p.unit_cost)
+    cost = p.reference_price * rules.cost_ratio if assumed else p.unit_cost
+    limits = price_bounds(
+        p.current_price, cost, min(p.elasticity, 0.0), p.history_min,
+        p.history_max, p.reference_price, rules
+    )
+    return cost, assumed, limits
+
+
 def recommend_one(p, shocks, rules):
     """Recommendation for one product.
 
@@ -44,14 +55,8 @@ def recommend_one(p, shocks, rules):
     multiples of the forecast that average 1.
     """
     current = p.current_price
-    assumed = not np.isfinite(p.unit_cost)
-    cost = p.reference_price * rules.cost_ratio if assumed else p.unit_cost
     elasticity = min(p.elasticity, 0.0)
-
-    low, low_rule, high, high_rule = price_bounds(
-        current, cost, elasticity, p.history_min, p.history_max,
-        p.reference_price, rules
-    )
+    cost, assumed, (low, low_rule, high, high_rule) = cost_and_limits(p, rules)
     hold = reason_to_hold(p, rules)
     if hold is None and low > high + EPS:
         hold = "rules conflict"

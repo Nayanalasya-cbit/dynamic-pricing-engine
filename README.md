@@ -120,6 +120,14 @@ Download the [M5 Forecasting - Accuracy](https://www.kaggle.com/competitions/m5-
 files from Kaggle and place these three in `data/raw/m5/`:
 `sales_train_validation.csv`, `calendar.csv`, `sell_prices.csv`.
 
+### Dashboard
+
+    streamlit run src/dashboard/app.py
+
+Shows each product's recommendation and reason, its profit and sales curves, all
+500 decisions, and the simulated comparison. Moving the unit cost slider prices
+every product again. It needs the pipeline to have been run once.
+
 ### Commands
 
     python -m src.pipeline                    # everything, from the raw files
@@ -154,6 +162,7 @@ not by file path.
 | `src/simulation/market.py` | Simulated store: true demand curves and worlds |
 | `src/simulation/policies.py` | Engine, simple policies and the best possible one |
 | `src/simulation/run.py` | Compares them over 1,000 markets |
+| `src/dashboard/app.py`, `views.py` | Streamlit dashboard; its data and wording |
 | `src/uncertainty` | Interval calibration (to be rebuilt) |
 
 ## How price response is estimated
