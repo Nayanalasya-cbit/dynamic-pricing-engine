@@ -3,9 +3,9 @@
 Forecasts retail demand and estimates how it responds to price, using Walmart
 sales data from the M5 competition (500 item-store series, 2011-2016).
 
-> **Status:** forecasting and price response are working. The scripts in
-> `src/optimizer/` do **not** use the price-response model yet, so do not trust
-> their recommended prices. See [Known limitations](#known-limitations).
+> **Status:** forecasting, price response and constrained price recommendations
+> work end to end. Profit figures rest on an **assumed** unit cost, because M5 has
+> no cost data. Nothing here has been tested on a real store.
 
 ## The problem this project ran into
 
@@ -44,6 +44,28 @@ reduction in RMSE compared with assuming price has no effect:
 | Later price changes (30 changes, 16 items) | **16%** | 0.3% |
 | Items never seen in fitting (326 changes, 78 items) | **21%** | not tested |
 
+**Recommendations** for the week after the data ends, 500 products:
+
+| | Original optimizer | Current optimizer |
+|---|---|---|
+| Products sent to the maximum price change | 100% (limit 20%) | 0.2% (limit 10%) |
+| Products whose demand falls when price rises 10% | 22% | 100% |
+| Products held, with a stated reason | none | 48% |
+
+The current model guarantees that demand falls when price rises, so that row is
+a safeguard rather than a finding. The original optimizer scored 99.6% at the cap
+on the project's first product selection, and 100% on the current one.
+
+**The assumed cost decides the answer.** Same products, different cost:
+
+| Unit cost / price | Raise | Hold | Lower |
+|---|---|---|---|
+| 40% | 6% | 87% | 7% |
+| 50% | 11% | 88% | 2% |
+| 60% | 45% | 55% | 0% |
+| 70% (default) | 52% | 48% | 0% |
+| 80% | 52% | 48% | 0% |
+
 All numbers are written to `reports/metrics.json` by the pipeline.
 
 ## Run it
@@ -65,7 +87,11 @@ files from Kaggle and place these three in `data/raw/m5/`:
 
     python -m src.pipeline                    # everything, from the raw files
     python -m src.pipeline --from response    # only the price-response stage
+    python -m src.pipeline --from optimize    # only the recommendations
     python -m src.response.demand             # demand curve for one product
+    python -m src.optimizer.recommend --product FOODS_3_090_CA_3_validation
+    python -m src.optimizer.recommend --costs costs.csv    # columns: id,unit_cost
+    python -m src.optimizer.health            # check the saved recommendations
     pytest
 
 Run scripts as modules from the project root (`python -m src.models.lightgbm_demand`),
@@ -84,7 +110,10 @@ not by file path.
 | `src/response/validate.py` | Time holdout, new-item and placebo tests |
 | `src/response/demand.py` | Demand at a new price, with an uncertainty band |
 | `src/elasticity` | Earlier regressions, kept as diagnostics |
-| `src/uncertainty`, `src/optimizer` | Interval calibration and price search (to be rebuilt) |
+| `src/optimizer/rules.py` | Business rules and price limits, all in one place |
+| `src/optimizer/recommend.py` | Simulates profit at each allowed price and explains the choice |
+| `src/optimizer/health.py` | Fails when recommendations look like a broken model |
+| `src/uncertainty` | Interval calibration (to be rebuilt) |
 
 ## How price response is estimated
 
@@ -96,10 +125,27 @@ not by file path.
    pulled towards their department and then the overall average.
 4. **Keep uncertainty:** items without their own evidence get wider error bars.
 
+## How a price is chosen
+
+1. **Hold first:** no change if the product may be out of stock, changed price in
+   the last four weeks, or has no price changes of its own to learn from.
+2. **Limit the range:** at most 10% per change, 5% outside past prices, 10% of
+   expected units lost, and a 10% minimum margin.
+3. **Simulate:** 2,000 weeks per price, using uncertainty in the elasticity and
+   the product's own past forecast errors.
+4. **Score:** half average profit, half the average of the worst 10% of weeks.
+5. **Change only if it is worth it:** at least 1% better, with an 80% chance of
+   beating the current price.
+
 ## Known limitations
 
-- The optimizers still use the old demand response and hit the price cap.
-- The forecast needs yesterday's sales, but prices change weekly.
+- Limits apply per change. Repeated small rises could still drift upwards, since
+  each new price becomes part of the history. This needs testing in a simulator.
+- Products are priced one at a time. Shoppers switching between similar products,
+  and competitors' reactions, are ignored.
+- The weekly baseline is a 28-day average (typical error 26% of units).
+
+- LightGBM needs yesterday's sales, so the optimizer cannot use it for next week.
 - M5 does not say why prices changed. Promotions announced with a price cut
   would make the elasticity look larger than price alone.
 - Clean price changes come from products that sell almost every day, so slow

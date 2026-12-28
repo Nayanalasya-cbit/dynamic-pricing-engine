@@ -8,11 +8,11 @@
   },
   "baseline": {
     "linear_regression": {
-      "mae": 5.742321724053636,
-      "rmse": 9.771255753912103
+      "mae": 5.742321724053579,
+      "rmse": 9.771255753912142
     },
     "rolling_7": {
-      "mae": 5.910843499197433,
+      "mae": 5.910843499197431,
       "rmse": 10.322926271671449
     }
   },
@@ -21,24 +21,24 @@
     "rmse": 9.17777181813838
   },
   "quantiles": {
-    "pinball_p10": 0.9714244088308491,
-    "pinball_p50": 2.584195771656798,
+    "pinball_p10": 0.9714244088308495,
+    "pinball_p50": 2.5841957716567974,
     "pinball_p90": 1.5076162333602983,
     "coverage": 0.8286404494382023,
     "crossings": 1717
   },
   "response": {
     "before_after": {
-      "elasticity": -1.72776826582381,
-      "ci_low": -2.1275370392135873,
-      "ci_high": -1.3279994924340328,
+      "elasticity": -1.7277682658238112,
+      "ci_low": -2.127537039213588,
+      "ci_high": -1.327999492434034,
       "events": 326,
       "items": 78
     },
     "cross_store": {
-      "elasticity": -1.5127663629602621,
-      "ci_low": -2.055731843534561,
-      "ci_high": -0.9698008823859633,
+      "elasticity": -1.5127663629602222,
+      "ci_low": -2.055731843534499,
+      "ci_high": -0.9698008823859452,
       "events": 90713,
       "items": 98
     },
@@ -81,6 +81,83 @@
         "department": 174,
         "overall": 12
       }
+    }
+  },
+  "optimize": {
+    "summary": {
+      "products": 500,
+      "actions": {
+        "raise": 258,
+        "hold": 242
+      },
+      "reasons": {
+        "limited by price history": 180,
+        "not enough evidence": 174,
+        "limited by volume floor": 74,
+        "possible stockout": 46,
+        "current price is best": 17,
+        "recent price change": 5,
+        "limited by max weekly change": 4
+      },
+      "median_change_when_changed": 0.043859649122807154,
+      "expected_profit_change": 0.04960665652224372,
+      "expected_unit_change": -0.04705340664041313
+    },
+    "weekly_baseline": {
+      "wape": 0.25748865170601826,
+      "bias": 0.041188281321034026,
+      "weeks_tested": 20494
+    },
+    "cost_sensitivity": [
+      {
+        "cost_ratio": 0.4,
+        "raise": 0.062,
+        "hold": 0.868,
+        "lower": 0.07,
+        "average_price_change": -0.001453290588049331
+      },
+      {
+        "cost_ratio": 0.5,
+        "raise": 0.108,
+        "hold": 0.876,
+        "lower": 0.016,
+        "average_price_change": 0.006773989933296813
+      },
+      {
+        "cost_ratio": 0.6,
+        "raise": 0.448,
+        "hold": 0.552,
+        "lower": 0.0,
+        "average_price_change": 0.021475596625606153
+      },
+      {
+        "cost_ratio": 0.7,
+        "raise": 0.516,
+        "hold": 0.484,
+        "lower": 0.0,
+        "average_price_change": 0.024334332538187602
+      },
+      {
+        "cost_ratio": 0.8,
+        "raise": 0.516,
+        "hold": 0.484,
+        "lower": 0.0,
+        "average_price_change": 0.024334332538187602
+      }
+    ],
+    "legacy_optimizer": {
+      "share_at_cap": 1.0,
+      "responsive_share": 0.222
+    },
+    "health": {
+      "demand falls when price rises": true,
+      "not everything at the price cap": true,
+      "weekly change limit": true,
+      "price history": true,
+      "volume floor": true,
+      "minimum margin": true,
+      "every product has a reason": true,
+      "held products keep their price": true
     }
   }
 }

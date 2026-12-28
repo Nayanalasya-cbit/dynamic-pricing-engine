@@ -14,6 +14,7 @@ from src.features.build_features import build_features
 from src.models.baseline_demand import train_baseline
 from src.models.lightgbm_demand import train_lightgbm
 from src.models.quantile_demand import train_quantile_models
+from src.optimizer.run import optimize_prices
 from src.response.fit import fit_price_response
 
 STAGES = {
@@ -23,6 +24,7 @@ STAGES = {
     "models": train_lightgbm,
     "quantiles": train_quantile_models,
     "response": fit_price_response,
+    "optimize": optimize_prices,
 }
 
 METRICS_PATH = config.REPORTS_DIR / "metrics.json"
